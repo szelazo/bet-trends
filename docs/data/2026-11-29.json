@@ -1,10 +1,10 @@
 {
  "date": "2026-11-29",
- "generated_at": "2026-11-28T15:46:45.986063-03:00",
+ "generated_at": "2026-11-28T22:03:24.785823-03:00",
  "version": "0.1.0",
  "count": 5,
  "clear_count": 5,
- "day_total": 111,
+ "day_total": 110,
  "games": [
   {
    "id": 4743841,
@@ -392,23 +392,23 @@
     "expected_goals": 3.63,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.747,
-     "DRAW": 0.1488,
-     "AWAY": 0.1042,
-     "1X": 0.8958,
-     "X2": 0.253,
-     "12": 0.8512,
-     "OVER25": 0.7011,
-     "UNDER25": 0.2989,
-     "BTTS_YES": 0.5634,
-     "BTTS_NO": 0.4366
+     "HOME": 0.7477,
+     "DRAW": 0.1484,
+     "AWAY": 0.1039,
+     "1X": 0.8961,
+     "X2": 0.2523,
+     "12": 0.8516,
+     "OVER25": 0.7025,
+     "UNDER25": 0.2975,
+     "BTTS_YES": 0.5643,
+     "BTTS_NO": 0.4357
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do FC Magdeburg",
-    "model_prob": 0.747,
+    "model_prob": 0.7477,
     "trend_alignment": 1.0,
     "confidence": 80,
     "eligible": true,
@@ -420,7 +420,7 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: FC Magdeburg ou empate (1X)",
-     "model_prob": 0.8958,
+     "model_prob": 0.8961,
      "trend_alignment": 1.0,
      "confidence": 80,
      "eligible": true,
@@ -430,7 +430,7 @@
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.7011,
+     "model_prob": 0.7025,
      "trend_alignment": 0.513,
      "confidence": 44,
      "eligible": true,
@@ -440,7 +440,7 @@
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.5634,
+     "model_prob": 0.5643,
      "trend_alignment": 0.513,
      "confidence": 26,
      "eligible": false,
@@ -450,7 +450,7 @@
      "selection": "AWAY",
      "family": "1x2",
      "label": "Vitória do Energie Cottbus",
-     "model_prob": 0.1042,
+     "model_prob": 0.1039,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
@@ -705,28 +705,28 @@
    "home_score": -1.0,
    "away_score": -1.0,
    "model": {
-    "lambda_home": 1.71,
+    "lambda_home": 1.7,
     "lambda_away": 0.56,
     "expected_goals": 2.26,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.654,
-     "DRAW": 0.2292,
-     "AWAY": 0.1168,
-     "1X": 0.8832,
-     "X2": 0.346,
-     "12": 0.7708,
+     "HOME": 0.6514,
+     "DRAW": 0.2302,
+     "AWAY": 0.1185,
+     "1X": 0.8815,
+     "X2": 0.3486,
+     "12": 0.7698,
      "OVER25": 0.3942,
      "UNDER25": 0.6058,
-     "BTTS_YES": 0.3501,
-     "BTTS_NO": 0.6499
+     "BTTS_YES": 0.3521,
+     "BTTS_NO": 0.6479
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do Gil Vicente FC",
-    "model_prob": 0.654,
+    "model_prob": 0.6514,
     "trend_alignment": 1.0,
     "confidence": 78,
     "eligible": true,
@@ -738,7 +738,7 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: Gil Vicente FC ou empate (1X)",
-     "model_prob": 0.8832,
+     "model_prob": 0.8815,
      "trend_alignment": 1.0,
      "confidence": 78,
      "eligible": true,
@@ -748,7 +748,7 @@
      "selection": "BTTS_NO",
      "family": "btts",
      "label": "Ambos marcam: não",
-     "model_prob": 0.6499,
+     "model_prob": 0.6479,
      "trend_alignment": 0.0,
      "confidence": 19,
      "eligible": true,
@@ -1001,27 +1001,27 @@
     "expected_goals": 4.08,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.7259,
+     "HOME": 0.726,
      "DRAW": 0.148,
-     "AWAY": 0.1261,
-     "1X": 0.8739,
-     "X2": 0.2741,
+     "AWAY": 0.126,
+     "1X": 0.874,
+     "X2": 0.274,
      "12": 0.852,
-     "OVER25": 0.7723,
-     "UNDER25": 0.2277,
-     "BTTS_YES": 0.6536,
-     "BTTS_NO": 0.3464
+     "OVER25": 0.7722,
+     "UNDER25": 0.2278,
+     "BTTS_YES": 0.6534,
+     "BTTS_NO": 0.3466
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do AS Roma",
-    "model_prob": 0.7259,
+    "model_prob": 0.726,
     "trend_alignment": 1.0,
     "confidence": 77,
     "eligible": true,
-    "odd": 1.16,
+    "odd": 1.19,
     "low_conviction": false
    },
    "alt_markets": [
@@ -1029,17 +1029,17 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: AS Roma ou empate (1X)",
-     "model_prob": 0.8739,
+     "model_prob": 0.874,
      "trend_alignment": 1.0,
      "confidence": 77,
      "eligible": true,
-     "odd": 1.02
+     "odd": 1.04
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.7723,
+     "model_prob": 0.7722,
      "trend_alignment": 0.68,
      "confidence": 59,
      "eligible": true,
@@ -1049,7 +1049,7 @@
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.6536,
+     "model_prob": 0.6534,
      "trend_alignment": 0.68,
      "confidence": 44,
      "eligible": true,
@@ -1059,11 +1059,11 @@
      "selection": "AWAY",
      "family": "1x2",
      "label": "Vitória do Monza",
-     "model_prob": 0.1261,
+     "model_prob": 0.126,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 15.0
+     "odd": 12.0
     }
    ],
    "trends": [
@@ -1140,7 +1140,7 @@
      "kind": "def_rank"
     },
     {
-     "label": "AS Roma é 2º · Monza é 15º",
+     "label": "AS Roma é 3º · Monza é 15º",
      "strength": 0.0,
      "favors": null,
      "team": null,
@@ -1149,7 +1149,7 @@
      "kind": "positions"
     },
     {
-     "label": "AS Roma está 13 posições à frente",
+     "label": "AS Roma está 12 posições à frente",
      "strength": 0.8,
      "favors": "HOME",
      "team": null,
@@ -1214,7 +1214,7 @@
      "kind": "def_rank"
     },
     {
-     "label": "AS Roma está 13 posições à frente",
+     "label": "AS Roma está 12 posições à frente",
      "strength": 0.8,
      "favors": "HOME",
      "team": null,
@@ -1232,7 +1232,7 @@
    "home_team": {
     "id": 225,
     "name": "AS Roma",
-    "position": 2,
+    "position": 3,
     "played": 12,
     "points": 30.0,
     "record": "9V 3E 0D",
