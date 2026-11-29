@@ -1,156 +1,174 @@
 {
- "date": "2026-11-28",
- "generated_at": "2026-11-28T22:03:23.406144-03:00",
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T16:05:59.076220-03:00",
  "version": "0.1.0",
  "count": 5,
  "clear_count": 5,
- "day_total": 102,
+ "day_total": 110,
  "games": [
   {
-   "id": 4757205,
-   "s365_competition_id": 73,
-   "competition_name": "Liga Portugal",
-   "start_time": "2026-11-28T15:30:00+00:00",
+   "id": 4743841,
+   "s365_competition_id": 117,
+   "competition_name": "Chance Liga",
+   "start_time": "2026-11-29T12:00:00+00:00",
    "status_group": 2,
    "round": "Round",
    "home": {
-    "id": 927,
-    "name": "Arouca"
+    "id": 1789,
+    "name": "Slavia Praha"
    },
    "away": {
-    "id": 904,
-    "name": "Rio Ave"
+    "id": 1790,
+    "name": "Banik Ostrava"
    },
-   "home_score": 0.0,
-   "away_score": 0.0,
+   "home_score": 3.0,
+   "away_score": 2.0,
    "model": {
-    "lambda_home": 1.82,
-    "lambda_away": 0.6,
-    "expected_goals": 2.41,
+    "lambda_home": 2.72,
+    "lambda_away": 0.61,
+    "expected_goals": 3.33,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.6676,
-     "DRAW": 0.2165,
-     "AWAY": 0.116,
-     "1X": 0.884,
-     "X2": 0.3324,
-     "12": 0.7835,
-     "OVER25": 0.4341,
-     "UNDER25": 0.5659,
-     "BTTS_YES": 0.3773,
-     "BTTS_NO": 0.6227
+     "HOME": 0.815,
+     "DRAW": 0.1253,
+     "AWAY": 0.0597,
+     "1X": 0.9403,
+     "X2": 0.185,
+     "12": 0.8747,
+     "OVER25": 0.6465,
+     "UNDER25": 0.3535,
+     "BTTS_YES": 0.4279,
+     "BTTS_NO": 0.5721
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
-    "label": "Vitória do Arouca",
-    "model_prob": 0.6676,
+    "label": "Vitória do Slavia Praha",
+    "model_prob": 0.815,
     "trend_alignment": 1.0,
-    "confidence": 78,
+    "confidence": 86,
     "eligible": true,
-    "odd": 1.6,
+    "odd": 1.23,
     "low_conviction": false
    },
    "alt_markets": [
     {
      "selection": "1X",
      "family": "double_chance",
-     "label": "Dupla chance: Arouca ou empate (1X)",
-     "model_prob": 0.884,
+     "label": "Dupla chance: Slavia Praha ou empate (1X)",
+     "model_prob": 0.9403,
      "trend_alignment": 1.0,
-     "confidence": 78,
+     "confidence": 86,
      "eligible": true,
-     "odd": 1.18
+     "odd": 1.08
     },
     {
      "selection": "BTTS_NO",
      "family": "btts",
      "label": "Ambos marcam: não",
-     "model_prob": 0.6227,
-     "trend_alignment": 0.0,
-     "confidence": 16,
-     "eligible": true,
-     "odd": null
-    },
-    {
-     "selection": "UNDER25",
-     "family": "over_under",
-     "label": "Menos de 2.5 gols",
-     "model_prob": 0.5659,
-     "trend_alignment": 0.0,
-     "confidence": 9,
+     "model_prob": 0.5721,
+     "trend_alignment": 0.3,
+     "confidence": 20,
      "eligible": false,
-     "odd": 1.84
+     "odd": null
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.4341,
-     "trend_alignment": 0.211,
-     "confidence": 7,
+     "model_prob": 0.6465,
+     "trend_alignment": 0.0,
+     "confidence": 19,
+     "eligible": true,
+     "odd": 2.01
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.3535,
+     "trend_alignment": 0.3,
+     "confidence": 10,
      "eligible": false,
-     "odd": 1.94
+     "odd": 1.74
     }
    ],
    "trends": [
     {
-     "label": "Perdeu 4 dos últimos 5",
-     "strength": 0.61,
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
      "favors": "HOME",
-     "team": "Rio Ave",
+     "team": "Banik Ostrava",
      "side": "AWAY",
      "group": "geral",
      "kind": "losses"
     },
     {
-     "label": "Sofreu gol em todos os últimos 5",
-     "strength": 0.4,
-     "favors": "OVER",
-     "team": "Rio Ave",
+     "label": "Não marcou em 3 dos últimos 5",
+     "strength": 0.38,
+     "favors": "HOME",
+     "team": "Banik Ostrava",
      "side": "AWAY",
      "group": "geral",
-     "kind": "always_concede"
+     "kind": "no_score"
     },
     {
-     "label": "Invicto em 4 dos últimos 5",
-     "strength": 0.48,
+     "label": "Melhor defesa da liga (0.5 sofridos/jogo)",
+     "strength": 0.5,
      "favors": "HOME",
-     "team": "Arouca",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "unbeaten"
-    },
-    {
-     "label": "Menos de 2.5 gols em 4 dos últimos 5",
-     "strength": 0.47,
-     "favors": "UNDER",
-     "team": "Arouca",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "under"
-    },
-    {
-     "label": "3ª melhor defesa da liga (0.7 sofridos/jogo)",
-     "strength": 0.36,
-     "favors": "HOME",
-     "team": "Arouca",
+     "team": "Slavia Praha",
      "side": "HOME",
      "group": "temporada",
      "kind": "def_rank"
     },
     {
-     "label": "Pior defesa da liga (2.2 sofridos/jogo)",
-     "strength": 0.34,
-     "favors": "OVER",
-     "team": "Rio Ave",
-     "side": "AWAY",
+     "label": "Só 0 derrota(s) em 15 jogos no campeonato",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Slavia Praha",
+     "side": "HOME",
      "group": "temporada",
-     "kind": "def_bottom"
+     "kind": "few_losses"
     },
     {
-     "label": "Arouca é 5º · Rio Ave é 17º",
+     "label": "Melhor ataque da liga (2.5 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "HOME",
+     "team": "Slavia Praha",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Invicto em 5 dos últimos 6",
+     "strength": 0.492,
+     "favors": "HOME",
+     "team": "Slavia Praha",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Invicto em 3 dos últimos 4 em casa",
+     "strength": 0.462,
+     "favors": "HOME",
+     "team": "Slavia Praha",
+     "side": "HOME",
+     "group": "casa_fora",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Menos de 2.5 gols em 3 dos últimos 4 em casa",
+     "strength": 0.45,
+     "favors": "UNDER",
+     "team": "Slavia Praha",
+     "side": "HOME",
+     "group": "casa_fora",
+     "kind": "under"
+    },
+    {
+     "label": "Slavia Praha é 1º · Banik Ostrava é 14º",
      "strength": 0.0,
      "favors": null,
      "team": null,
@@ -159,7 +177,7 @@
      "kind": "positions"
     },
     {
-     "label": "Arouca está 12 posições à frente",
+     "label": "Slavia Praha está 13 posições à frente",
      "strength": 0.8,
      "favors": "HOME",
      "team": null,
@@ -170,10 +188,655 @@
    ],
    "aligned_trends": [
     {
-     "label": "Perdeu 4 dos últimos 5",
-     "strength": 0.61,
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
      "favors": "HOME",
-     "team": "Rio Ave",
+     "team": "Banik Ostrava",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Não marcou em 3 dos últimos 5",
+     "strength": 0.38,
+     "favors": "HOME",
+     "team": "Banik Ostrava",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "no_score"
+    },
+    {
+     "label": "Melhor defesa da liga (0.5 sofridos/jogo)",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Slavia Praha",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Só 0 derrota(s) em 15 jogos no campeonato",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Slavia Praha",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "Melhor ataque da liga (2.5 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "HOME",
+     "team": "Slavia Praha",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Invicto em 5 dos últimos 6",
+     "strength": 0.492,
+     "favors": "HOME",
+     "team": "Slavia Praha",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Invicto em 3 dos últimos 4 em casa",
+     "strength": 0.462,
+     "favors": "HOME",
+     "team": "Slavia Praha",
+     "side": "HOME",
+     "group": "casa_fora",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Slavia Praha está 13 posições à frente",
+     "strength": 0.8,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 86,
+   "league": {
+    "key": "czech",
+    "name": "Chance Liga",
+    "country": "Chéquia"
+   },
+   "home_team": {
+    "id": 1789,
+    "name": "Slavia Praha",
+    "position": 1,
+    "played": 15,
+    "points": 37.0,
+    "record": "11V 4E 0D",
+    "goals_for": 38,
+    "goals_against": 8,
+    "last5": "LWWWD",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": true,
+      "opponent": "Villarreal",
+      "date": "2026-11-25"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": false,
+      "opponent": "Sigma Olomouc",
+      "date": "2026-11-21"
+     },
+     {
+      "result": "W",
+      "score": "4-1",
+      "home": true,
+      "opponent": "Artis Brno",
+      "date": "2026-11-08"
+     },
+     {
+      "result": "W",
+      "score": "5-0",
+      "home": false,
+      "opponent": "FK Jablonec",
+      "date": "2026-10-31"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Mlada Boleslav",
+      "date": "2026-10-24"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 1790,
+    "name": "Banik Ostrava",
+    "position": 14,
+    "played": 14,
+    "points": 14.0,
+    "record": "4V 2E 8D",
+    "goals_for": 11,
+    "goals_against": 25,
+    "last5": "LWLDL",
+    "recent": [
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": true,
+      "opponent": "Teplice",
+      "date": "2026-11-21"
+     },
+     {
+      "result": "W",
+      "score": "3-1",
+      "home": false,
+      "opponent": "Zbrojovka Brno",
+      "date": "2026-11-07"
+     },
+     {
+      "result": "L",
+      "score": "0-4",
+      "home": true,
+      "opponent": "Viktoria Plzen",
+      "date": "2026-11-01"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": true,
+      "opponent": "Sparta Praha",
+      "date": "2026-10-18"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": false,
+      "opponent": "Bohemians Praha",
+      "date": "2026-10-10"
+     }
+    ]
+   },
+   "kickoff_local": "2026-11-29T09:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "hit",
+   "clear": true
+  },
+  {
+   "id": 4757605,
+   "s365_competition_id": 26,
+   "competition_name": "Bundesliga 2",
+   "start_time": "2026-11-29T12:30:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 400,
+    "name": "FC Magdeburg"
+   },
+   "away": {
+    "id": 9914,
+    "name": "Energie Cottbus"
+   },
+   "home_score": 2.0,
+   "away_score": 1.0,
+   "model": {
+    "lambda_home": 2.7,
+    "lambda_away": 0.93,
+    "expected_goals": 3.63,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.7477,
+     "DRAW": 0.1484,
+     "AWAY": 0.1039,
+     "1X": 0.8961,
+     "X2": 0.2523,
+     "12": 0.8516,
+     "OVER25": 0.7025,
+     "UNDER25": 0.2975,
+     "BTTS_YES": 0.5643,
+     "BTTS_NO": 0.4357
+    }
+   },
+   "pick": {
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do FC Magdeburg",
+    "model_prob": 0.7477,
+    "trend_alignment": 1.0,
+    "confidence": 80,
+    "eligible": true,
+    "odd": 1.54,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: FC Magdeburg ou empate (1X)",
+     "model_prob": 0.8961,
+     "trend_alignment": 1.0,
+     "confidence": 80,
+     "eligible": true,
+     "odd": 1.21
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.7025,
+     "trend_alignment": 0.513,
+     "confidence": 44,
+     "eligible": true,
+     "odd": 1.9
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.5643,
+     "trend_alignment": 0.513,
+     "confidence": 26,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Energie Cottbus",
+     "model_prob": 0.1039,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 4.46
+    }
+   ],
+   "trends": [
+    {
+     "label": "Não venceu nenhum dos últimos 5",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Energie Cottbus",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "winless"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "HOME",
+     "team": "FC Magdeburg",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Ambos marcaram em 4 dos últimos 5",
+     "strength": 0.43,
+     "favors": "BTTS_YES",
+     "team": "FC Magdeburg",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "btts"
+    },
+    {
+     "label": "Pior defesa da liga (2.0 sofridos/jogo)",
+     "strength": 0.34,
+     "favors": "OVER",
+     "team": "Energie Cottbus",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_bottom"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Energie Cottbus",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "3º melhor ataque da liga (2.2 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "HOME",
+     "team": "FC Magdeburg",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "FC Magdeburg é 3º · Energie Cottbus é 18º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "FC Magdeburg está 15 posições à frente",
+     "strength": 0.8,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Não venceu nenhum dos últimos 5",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Energie Cottbus",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "winless"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "HOME",
+     "team": "FC Magdeburg",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Energie Cottbus",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "3º melhor ataque da liga (2.2 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "HOME",
+     "team": "FC Magdeburg",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "FC Magdeburg está 15 posições à frente",
+     "strength": 0.8,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 80,
+   "league": {
+    "key": "bundesliga2",
+    "name": "2. Bundesliga",
+    "country": "Alemanha"
+   },
+   "home_team": {
+    "id": 400,
+    "name": "FC Magdeburg",
+    "position": 3,
+    "played": 12,
+    "points": 23.0,
+    "record": "7V 2E 3D",
+    "goals_for": 27,
+    "goals_against": 15,
+    "last5": "WWDWL",
+    "recent": [
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": false,
+      "opponent": "Arminia Bielefeld",
+      "date": "2026-11-20"
+     },
+     {
+      "result": "W",
+      "score": "4-1",
+      "home": true,
+      "opponent": "St. Pauli",
+      "date": "2026-11-08"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "SV Darmstadt 98",
+      "date": "2026-10-31"
+     },
+     {
+      "result": "W",
+      "score": "6-1",
+      "home": true,
+      "opponent": "Karlsruher",
+      "date": "2026-10-24"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": false,
+      "opponent": "Dynamo Dresden",
+      "date": "2026-10-18"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 9914,
+    "name": "Energie Cottbus",
+    "position": 18,
+    "played": 12,
+    "points": 11.0,
+    "record": "2V 5E 5D",
+    "goals_for": 18,
+    "goals_against": 24,
+    "last5": "LDLDD",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-4",
+      "home": true,
+      "opponent": "Hertha Berlin",
+      "date": "2026-11-22"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": false,
+      "opponent": "Eintracht Braunschweig",
+      "date": "2026-11-06"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": true,
+      "opponent": "VfL Bochum",
+      "date": "2026-10-30"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "FC Heidenheim",
+      "date": "2026-10-24"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "FC Nürnberg",
+      "date": "2026-10-16"
+     }
+    ]
+   },
+   "kickoff_local": "2026-11-29T09:30:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "hit",
+   "clear": true
+  },
+  {
+   "id": 4757207,
+   "s365_competition_id": 73,
+   "competition_name": "Liga Portugal",
+   "start_time": "2026-11-29T18:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 905,
+    "name": "Gil Vicente FC"
+   },
+   "away": {
+    "id": 909,
+    "name": "Estoril"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.7,
+    "lambda_away": 0.56,
+    "expected_goals": 2.26,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.6514,
+     "DRAW": 0.2302,
+     "AWAY": 0.1185,
+     "1X": 0.8815,
+     "X2": 0.3486,
+     "12": 0.7698,
+     "OVER25": 0.3942,
+     "UNDER25": 0.6058,
+     "BTTS_YES": 0.3521,
+     "BTTS_NO": 0.6479
+    }
+   },
+   "pick": {
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do Gil Vicente FC",
+    "model_prob": 0.6514,
+    "trend_alignment": 1.0,
+    "confidence": 78,
+    "eligible": true,
+    "odd": 1.75,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: Gil Vicente FC ou empate (1X)",
+     "model_prob": 0.8815,
+     "trend_alignment": 1.0,
+     "confidence": 78,
+     "eligible": true,
+     "odd": 1.22
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.6479,
+     "trend_alignment": 0.0,
+     "confidence": 19,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.6058,
+     "trend_alignment": 0.0,
+     "confidence": 14,
+     "eligible": true,
+     "odd": 1.87
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.3942,
+     "trend_alignment": 0.313,
+     "confidence": 11,
+     "eligible": false,
+     "odd": 1.97
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 5 dos últimos 5",
+     "strength": 0.7,
+     "favors": "HOME",
+     "team": "Estoril",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Mais de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "OVER",
+     "team": "Estoril",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "over"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "HOME",
+     "team": "Gil Vicente FC",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Estoril",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Gil Vicente FC é 7º · Estoril é 18º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Gil Vicente FC está 11 posições à frente",
+     "strength": 0.786,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 5 dos últimos 5",
+     "strength": 0.7,
+     "favors": "HOME",
+     "team": "Estoril",
      "side": "AWAY",
      "group": "geral",
      "kind": "losses"
@@ -182,23 +845,23 @@
      "label": "Invicto em 4 dos últimos 5",
      "strength": 0.48,
      "favors": "HOME",
-     "team": "Arouca",
+     "team": "Gil Vicente FC",
      "side": "HOME",
      "group": "geral",
      "kind": "unbeaten"
     },
     {
-     "label": "3ª melhor defesa da liga (0.7 sofridos/jogo)",
-     "strength": 0.36,
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
      "favors": "HOME",
-     "team": "Arouca",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "def_rank"
+     "team": "Estoril",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
     },
     {
-     "label": "Arouca está 12 posições à frente",
-     "strength": 0.8,
+     "label": "Gil Vicente FC está 11 posições à frente",
+     "strength": 0.786,
      "favors": "HOME",
      "team": null,
      "side": null,
@@ -213,571 +876,271 @@
     "country": "Portugal"
    },
    "home_team": {
-    "id": 927,
-    "name": "Arouca",
-    "position": 5,
+    "id": 905,
+    "name": "Gil Vicente FC",
+    "position": 7,
     "played": 11,
-    "points": 20.0,
-    "record": "6V 2E 3D",
-    "goals_for": 13,
+    "points": 18.0,
+    "record": "5V 3E 3D",
+    "goals_for": 10,
     "goals_against": 8,
-    "last5": "LWWWD",
+    "last5": "WDLWW",
     "recent": [
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": false,
+      "opponent": "Santa Clara",
+      "date": "2026-11-08"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": true,
+      "opponent": "Guimarães",
+      "date": "2026-11-02"
+     },
      {
       "result": "L",
       "score": "0-1",
-      "home": false,
-      "opponent": "Famalicão",
-      "date": "2026-11-06"
-     },
-     {
-      "result": "W",
-      "score": "1-0",
       "home": true,
-      "opponent": "Nacional Madeira",
-      "date": "2026-11-01"
-     },
-     {
-      "result": "W",
-      "score": "1-0",
-      "home": false,
-      "opponent": "Alverca",
+      "opponent": "FC Porto",
       "date": "2026-10-24"
      },
      {
       "result": "W",
-      "score": "1-0",
-      "home": true,
-      "opponent": "Estrela da Amadora",
-      "date": "2026-10-11"
+      "score": "2-1",
+      "home": false,
+      "opponent": "SC Braga",
+      "date": "2026-10-19"
      },
      {
-      "result": "D",
-      "score": "2-2",
+      "result": "W",
+      "score": "1-0",
       "home": false,
-      "opponent": "Sporting CP",
-      "date": "2026-09-19"
+      "opponent": "Moreirense",
+      "date": "2026-10-09"
      }
     ]
    },
    "away_team": {
-    "id": 904,
-    "name": "Rio Ave",
-    "position": 17,
-    "played": 11,
-    "points": 7.0,
-    "record": "2V 1E 8D",
-    "goals_for": 9,
-    "goals_against": 24,
-    "last5": "LLLWL",
+    "id": 909,
+    "name": "Estoril",
+    "position": 18,
+    "played": 10,
+    "points": 2.0,
+    "record": "0V 2E 8D",
+    "goals_for": 5,
+    "goals_against": 19,
+    "last5": "LLLLL",
     "recent": [
      {
       "result": "L",
-      "score": "0-1",
+      "score": "0-4",
+      "home": false,
+      "opponent": "FC Porto",
+      "date": "2026-10-31"
+     },
+     {
+      "result": "L",
+      "score": "1-3",
       "home": true,
-      "opponent": "SC Braga",
-      "date": "2026-11-08"
+      "opponent": "Moreirense",
+      "date": "2026-10-25"
      },
      {
       "result": "L",
       "score": "1-2",
       "home": false,
       "opponent": "Viseu",
-      "date": "2026-11-01"
-     },
-     {
-      "result": "L",
-      "score": "0-4",
-      "home": true,
-      "opponent": "Famalicão",
-      "date": "2026-10-25"
-     },
-     {
-      "result": "W",
-      "score": "3-2",
-      "home": true,
-      "opponent": "Nacional Madeira",
-      "date": "2026-10-11"
-     },
-     {
-      "result": "L",
-      "score": "0-1",
-      "home": false,
-      "opponent": "Alverca",
-      "date": "2026-09-19"
-     }
-    ]
-   },
-   "kickoff_local": "2026-11-28T12:30:00-03:00",
-   "has_odds": true,
-   "odds_bookmaker": "365Scores",
-   "is_cup": false,
-   "result": "miss",
-   "clear": true
-  },
-  {
-   "id": 4740680,
-   "s365_competition_id": 98,
-   "competition_name": "Jupiler Pro League",
-   "start_time": "2026-11-28T19:45:00+00:00",
-   "status_group": 2,
-   "round": "Round",
-   "home": {
-    "id": 1178,
-    "name": "Charleroi"
-   },
-   "away": {
-    "id": 1200,
-    "name": "SK Beveren"
-   },
-   "home_score": 0.0,
-   "away_score": 0.0,
-   "model": {
-    "lambda_home": 2.9,
-    "lambda_away": 1.13,
-    "expected_goals": 4.03,
-    "sample_factor": 1.0,
-    "probs": {
-     "HOME": 0.7346,
-     "DRAW": 0.1458,
-     "AWAY": 0.1196,
-     "1X": 0.8804,
-     "X2": 0.2654,
-     "12": 0.8542,
-     "OVER25": 0.766,
-     "UNDER25": 0.234,
-     "BTTS_YES": 0.6405,
-     "BTTS_NO": 0.3595
-    }
-   },
-   "pick": {
-    "selection": "HOME",
-    "family": "1x2",
-    "label": "Vitória do Charleroi",
-    "model_prob": 0.7346,
-    "trend_alignment": 1.0,
-    "confidence": 78,
-    "eligible": true,
-    "odd": 1.71,
-    "low_conviction": false
-   },
-   "alt_markets": [
-    {
-     "selection": "1X",
-     "family": "double_chance",
-     "label": "Dupla chance: Charleroi ou empate (1X)",
-     "model_prob": 0.8804,
-     "trend_alignment": 1.0,
-     "confidence": 78,
-     "eligible": true,
-     "odd": 1.21
-    },
-    {
-     "selection": "OVER25",
-     "family": "over_under",
-     "label": "Mais de 2.5 gols",
-     "model_prob": 0.766,
-     "trend_alignment": 0.627,
-     "confidence": 57,
-     "eligible": true,
-     "odd": 1.7
-    },
-    {
-     "selection": "BTTS_YES",
-     "family": "btts",
-     "label": "Ambos os times marcam",
-     "model_prob": 0.6405,
-     "trend_alignment": 0.627,
-     "confidence": 40,
-     "eligible": true,
-     "odd": null
-    },
-    {
-     "selection": "AWAY",
-     "family": "1x2",
-     "label": "Vitória do SK Beveren",
-     "model_prob": 0.1196,
-     "trend_alignment": 0.0,
-     "confidence": 0,
-     "eligible": false,
-     "odd": 4.54
-    }
-   ],
-   "trends": [
-    {
-     "label": "Perdeu 3 dos últimos 5",
-     "strength": 0.52,
-     "favors": "HOME",
-     "team": "SK Beveren",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Mais de 2.5 gols em 4 dos últimos 5",
-     "strength": 0.47,
-     "favors": "OVER",
-     "team": "SK Beveren",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "over"
-    },
-    {
-     "label": "Invicto em 4 dos últimos 5",
-     "strength": 0.48,
-     "favors": "HOME",
-     "team": "Charleroi",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "unbeaten"
-    },
-    {
-     "label": "Mais de 2.5 gols em 4 dos últimos 5",
-     "strength": 0.47,
-     "favors": "OVER",
-     "team": "Charleroi",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "over"
-    },
-    {
-     "label": "Só 2 derrota(s) em 12 jogos no campeonato",
-     "strength": 0.34,
-     "favors": "HOME",
-     "team": "Charleroi",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "few_losses"
-    },
-    {
-     "label": "3º melhor ataque da liga (2.3 marcados/jogo)",
-     "strength": 0.32,
-     "favors": "HOME",
-     "team": "Charleroi",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "atk_rank"
-    },
-    {
-     "label": "Charleroi é 3º · SK Beveren é 11º",
-     "strength": 0.0,
-     "favors": null,
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "positions"
-    },
-    {
-     "label": "Charleroi está 8 posições à frente",
-     "strength": 0.571,
-     "favors": "HOME",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "aligned_trends": [
-    {
-     "label": "Perdeu 3 dos últimos 5",
-     "strength": 0.52,
-     "favors": "HOME",
-     "team": "SK Beveren",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Invicto em 4 dos últimos 5",
-     "strength": 0.48,
-     "favors": "HOME",
-     "team": "Charleroi",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "unbeaten"
-    },
-    {
-     "label": "Só 2 derrota(s) em 12 jogos no campeonato",
-     "strength": 0.34,
-     "favors": "HOME",
-     "team": "Charleroi",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "few_losses"
-    },
-    {
-     "label": "3º melhor ataque da liga (2.3 marcados/jogo)",
-     "strength": 0.32,
-     "favors": "HOME",
-     "team": "Charleroi",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "atk_rank"
-    },
-    {
-     "label": "Charleroi está 8 posições à frente",
-     "strength": 0.571,
-     "favors": "HOME",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "confidence": 78,
-   "league": {
-    "key": "belgium",
-    "name": "Jupiler Pro League",
-    "country": "Bélgica"
-   },
-   "home_team": {
-    "id": 1178,
-    "name": "Charleroi",
-    "position": 3,
-    "played": 12,
-    "points": 28.0,
-    "record": "9V 1E 2D",
-    "goals_for": 28,
-    "goals_against": 15,
-    "last5": "DWWLW",
-    "recent": [
-     {
-      "result": "D",
-      "score": "2-2",
-      "home": true,
-      "opponent": "STVV",
-      "date": "2026-11-21"
-     },
-     {
-      "result": "W",
-      "score": "5-1",
-      "home": false,
-      "opponent": "KVC Westerlo",
-      "date": "2026-11-07"
-     },
-     {
-      "result": "W",
-      "score": "5-2",
-      "home": true,
-      "opponent": "La Louvière Centre",
-      "date": "2026-11-01"
-     },
-     {
-      "result": "L",
-      "score": "0-3",
-      "home": false,
-      "opponent": "Royal Antwerp FC",
-      "date": "2026-10-24"
-     },
-     {
-      "result": "W",
-      "score": "1-0",
-      "home": false,
-      "opponent": "Standard de Liège",
-      "date": "2026-10-11"
-     }
-    ]
-   },
-   "away_team": {
-    "id": 1200,
-    "name": "SK Beveren",
-    "position": 11,
-    "played": 12,
-    "points": 13.0,
-    "record": "4V 1E 7D",
-    "goals_for": 14,
-    "goals_against": 23,
-    "last5": "WLLDL",
-    "recent": [
-     {
-      "result": "W",
-      "score": "1-0",
-      "home": true,
-      "opponent": "KAA Gent",
-      "date": "2026-11-22"
-     },
-     {
-      "result": "L",
-      "score": "0-3",
-      "home": false,
-      "opponent": "Standard de Liège",
-      "date": "2026-11-06"
+      "date": "2026-10-10"
      },
      {
       "result": "L",
       "score": "1-2",
       "home": true,
-      "opponent": "Union St. Gilloise",
-      "date": "2026-10-31"
-     },
-     {
-      "result": "D",
-      "score": "4-4",
-      "home": false,
-      "opponent": "KVC Westerlo",
-      "date": "2026-10-24"
+      "opponent": "Casa Pia AC",
+      "date": "2026-09-20"
      },
      {
       "result": "L",
-      "score": "1-3",
-      "home": true,
-      "opponent": "Lommel United",
-      "date": "2026-10-09"
+      "score": "0-1",
+      "home": false,
+      "opponent": "SC Braga",
+      "date": "2026-09-14"
      }
     ]
    },
-   "kickoff_local": "2026-11-28T16:45:00-03:00",
+   "kickoff_local": "2026-11-29T15:00:00-03:00",
    "has_odds": true,
    "odds_bookmaker": "365Scores",
    "is_cup": false,
-   "result": "miss",
+   "result": "pending",
    "clear": true
   },
   {
-   "id": 4891973,
-   "s365_competition_id": 649,
-   "competition_name": "Saudi League",
-   "start_time": "2026-11-28T17:30:00+00:00",
+   "id": 4732615,
+   "s365_competition_id": 17,
+   "competition_name": "Serie A",
+   "start_time": "2026-11-29T17:00:00+00:00",
    "status_group": 2,
    "round": "Round",
    "home": {
-    "id": 8946,
-    "name": "Al Ahli Jeddah"
+    "id": 225,
+    "name": "AS Roma"
    },
    "away": {
-    "id": 8941,
-    "name": "Al Taawoun"
+    "id": 293,
+    "name": "Monza"
    },
-   "home_score": 3.0,
-   "away_score": 1.0,
+   "home_score": 4.0,
+   "away_score": 0.0,
    "model": {
-    "lambda_home": 2.69,
-    "lambda_away": 1.06,
-    "expected_goals": 3.75,
+    "lambda_home": 2.9,
+    "lambda_away": 1.18,
+    "expected_goals": 4.08,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.7182,
-     "DRAW": 0.1567,
-     "AWAY": 0.1251,
-     "1X": 0.8749,
-     "X2": 0.2818,
-     "12": 0.8433,
-     "OVER25": 0.7232,
-     "UNDER25": 0.2768,
-     "BTTS_YES": 0.6097,
-     "BTTS_NO": 0.3903
+     "HOME": 0.726,
+     "DRAW": 0.148,
+     "AWAY": 0.126,
+     "1X": 0.874,
+     "X2": 0.274,
+     "12": 0.852,
+     "OVER25": 0.7722,
+     "UNDER25": 0.2278,
+     "BTTS_YES": 0.6534,
+     "BTTS_NO": 0.3466
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
-    "label": "Vitória do Al Ahli Jeddah",
-    "model_prob": 0.7182,
+    "label": "Vitória do AS Roma",
+    "model_prob": 0.726,
     "trend_alignment": 1.0,
     "confidence": 77,
     "eligible": true,
-    "odd": 1.39,
+    "odd": 1.19,
     "low_conviction": false
    },
    "alt_markets": [
     {
      "selection": "1X",
      "family": "double_chance",
-     "label": "Dupla chance: Al Ahli Jeddah ou empate (1X)",
-     "model_prob": 0.8749,
+     "label": "Dupla chance: AS Roma ou empate (1X)",
+     "model_prob": 0.874,
      "trend_alignment": 1.0,
      "confidence": 77,
      "eligible": true,
-     "odd": 1.15
+     "odd": 1.04
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.7232,
-     "trend_alignment": 0.633,
-     "confidence": 51,
+     "model_prob": 0.7722,
+     "trend_alignment": 0.68,
+     "confidence": 59,
      "eligible": true,
-     "odd": 2.22
+     "odd": 1.79
     },
     {
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.6097,
-     "trend_alignment": 0.633,
-     "confidence": 36,
+     "model_prob": 0.6534,
+     "trend_alignment": 0.68,
+     "confidence": 44,
      "eligible": true,
      "odd": null
     },
     {
      "selection": "AWAY",
      "family": "1x2",
-     "label": "Vitória do Al Taawoun",
-     "model_prob": 0.1251,
+     "label": "Vitória do Monza",
+     "model_prob": 0.126,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 5.45
+     "odd": 12.0
     }
    ],
    "trends": [
     {
-     "label": "Venceu 4 dos últimos 5",
-     "strength": 0.65,
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
      "favors": "HOME",
-     "team": "Al Ahli Jeddah",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "wins"
-    },
-    {
-     "label": "Mais de 2.5 gols em 5 dos últimos 5",
-     "strength": 0.55,
-     "favors": "OVER",
-     "team": "Al Ahli Jeddah",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "over"
-    },
-    {
-     "label": "Perdeu 3 dos últimos 5",
-     "strength": 0.52,
-     "favors": "HOME",
-     "team": "Al Taawoun",
+     "team": "Monza",
      "side": "AWAY",
      "group": "geral",
      "kind": "losses"
     },
     {
-     "label": "Sofreu gol em todos os últimos 5",
-     "strength": 0.4,
+     "label": "Mais de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
      "favors": "OVER",
-     "team": "Al Taawoun",
+     "team": "Monza",
      "side": "AWAY",
      "group": "geral",
-     "kind": "always_concede"
+     "kind": "over"
     },
     {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
+     "label": "Invicto em 6 dos últimos 6",
+     "strength": 0.55,
      "favors": "HOME",
-     "team": "Al Taawoun",
-     "side": "AWAY",
+     "team": "AS Roma",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Mais de 2.5 gols em 6 dos últimos 6",
+     "strength": 0.55,
+     "favors": "OVER",
+     "team": "AS Roma",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "over"
+    },
+    {
+     "label": "Invicto há 6+ jogos",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "AS Roma",
+     "side": "HOME",
      "group": "sequencia",
-     "kind": "winless_streak"
+     "kind": "unbeaten_streak"
     },
     {
-     "label": "3º melhor ataque da liga (2.6 marcados/jogo)",
-     "strength": 0.32,
+     "label": "Só 0 derrota(s) em 12 jogos no campeonato",
+     "strength": 0.5,
      "favors": "HOME",
-     "team": "Al Ahli Jeddah",
+     "team": "AS Roma",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "Melhor ataque da liga (3.0 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "HOME",
+     "team": "AS Roma",
      "side": "HOME",
      "group": "temporada",
      "kind": "atk_rank"
     },
     {
-     "label": "Al Ahli Jeddah é 5º · Al Taawoun é 17º",
+     "label": "3ª melhor defesa da liga (0.9 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "HOME",
+     "team": "AS Roma",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "AS Roma é 3º · Monza é 15º",
      "strength": 0.0,
      "favors": null,
      "team": null,
@@ -786,7 +1149,7 @@
      "kind": "positions"
     },
     {
-     "label": "Al Ahli Jeddah está 12 posições à frente",
+     "label": "AS Roma está 12 posições à frente",
      "strength": 0.8,
      "favors": "HOME",
      "team": null,
@@ -797,43 +1160,61 @@
    ],
    "aligned_trends": [
     {
-     "label": "Venceu 4 dos últimos 5",
-     "strength": 0.65,
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
      "favors": "HOME",
-     "team": "Al Ahli Jeddah",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "wins"
-    },
-    {
-     "label": "Perdeu 3 dos últimos 5",
-     "strength": 0.52,
-     "favors": "HOME",
-     "team": "Al Taawoun",
+     "team": "Monza",
      "side": "AWAY",
      "group": "geral",
      "kind": "losses"
     },
     {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
+     "label": "Invicto em 6 dos últimos 6",
+     "strength": 0.55,
      "favors": "HOME",
-     "team": "Al Taawoun",
-     "side": "AWAY",
-     "group": "sequencia",
-     "kind": "winless_streak"
+     "team": "AS Roma",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
     },
     {
-     "label": "3º melhor ataque da liga (2.6 marcados/jogo)",
-     "strength": 0.32,
+     "label": "Invicto há 6+ jogos",
+     "strength": 0.5,
      "favors": "HOME",
-     "team": "Al Ahli Jeddah",
+     "team": "AS Roma",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Só 0 derrota(s) em 12 jogos no campeonato",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "AS Roma",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "Melhor ataque da liga (3.0 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "HOME",
+     "team": "AS Roma",
      "side": "HOME",
      "group": "temporada",
      "kind": "atk_rank"
     },
     {
-     "label": "Al Ahli Jeddah está 12 posições à frente",
+     "label": "3ª melhor defesa da liga (0.9 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "HOME",
+     "team": "AS Roma",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "AS Roma está 12 posições à frente",
      "strength": 0.8,
      "favors": "HOME",
      "team": null,
@@ -844,107 +1225,107 @@
    ],
    "confidence": 77,
    "league": {
-    "key": "saudi",
-    "name": "Saudi Pro League",
-    "country": "Arábia Saudita"
+    "key": "serie_a_ita",
+    "name": "Serie A",
+    "country": "Itália"
    },
    "home_team": {
-    "id": 8946,
-    "name": "Al Ahli Jeddah",
-    "position": 5,
+    "id": 225,
+    "name": "AS Roma",
+    "position": 3,
     "played": 12,
-    "points": 24.0,
-    "record": "8V 0E 4D",
-    "goals_for": 31,
-    "goals_against": 20,
-    "last5": "WLWWW",
+    "points": 30.0,
+    "record": "9V 3E 0D",
+    "goals_for": 36,
+    "goals_against": 11,
+    "last5": "DWWWW",
     "recent": [
      {
+      "result": "D",
+      "score": "2-2",
+      "home": false,
+      "opponent": "PSG",
+      "date": "2026-11-25"
+     },
+     {
       "result": "W",
-      "score": "3-1",
+      "score": "5-1",
+      "home": false,
+      "opponent": "Parma",
+      "date": "2026-11-21"
+     },
+     {
+      "result": "W",
+      "score": "3-0",
       "home": true,
-      "opponent": "Al Nassr FC Riyadh",
-      "date": "2026-11-20"
-     },
-     {
-      "result": "L",
-      "score": "1-6",
-      "home": false,
-      "opponent": "Al Shabab Riyadh",
-      "date": "2026-10-30"
+      "opponent": "Sassuolo",
+      "date": "2026-11-07"
      },
      {
       "result": "W",
-      "score": "4-1",
+      "score": "5-2",
+      "home": false,
+      "opponent": "Udinese",
+      "date": "2026-10-31"
+     },
+     {
+      "result": "W",
+      "score": "4-2",
       "home": true,
-      "opponent": "Al Khaleej Club",
-      "date": "2026-10-23"
-     },
-     {
-      "result": "W",
-      "score": "3-2",
-      "home": false,
-      "opponent": "Al Feiha",
-      "date": "2026-10-19"
-     },
-     {
-      "result": "W",
-      "score": "4-0",
-      "home": false,
-      "opponent": "Al Fateh",
-      "date": "2026-10-09"
+      "opponent": "Cagliari",
+      "date": "2026-10-27"
      }
     ]
    },
    "away_team": {
-    "id": 8941,
-    "name": "Al Taawoun",
-    "position": 17,
+    "id": 293,
+    "name": "Monza",
+    "position": 15,
     "played": 12,
-    "points": 5.0,
-    "record": "0V 5E 7D",
-    "goals_for": 6,
-    "goals_against": 20,
-    "last5": "DLLDL",
+    "points": 10.0,
+    "record": "3V 1E 8D",
+    "goals_for": 20,
+    "goals_against": 25,
+    "last5": "WLLLL",
     "recent": [
      {
-      "result": "D",
-      "score": "1-1",
+      "result": "W",
+      "score": "3-0",
       "home": true,
-      "opponent": "Al Ettifaq",
-      "date": "2026-10-31"
-     },
-     {
-      "result": "L",
-      "score": "1-2",
-      "home": false,
-      "opponent": "Al Riyadh SC",
-      "date": "2026-10-24"
+      "opponent": "Fiorentina",
+      "date": "2026-11-23"
      },
      {
       "result": "L",
       "score": "0-1",
       "home": true,
-      "opponent": "Qadisiya",
-      "date": "2026-10-20"
-     },
-     {
-      "result": "D",
-      "score": "1-1",
-      "home": false,
-      "opponent": "Diriyah",
-      "date": "2026-10-17"
+      "opponent": "Atalanta",
+      "date": "2026-11-08"
      },
      {
       "result": "L",
-      "score": "0-3",
+      "score": "1-2",
       "home": false,
-      "opponent": "Al Shabab Riyadh",
-      "date": "2026-10-11"
+      "opponent": "Bologna",
+      "date": "2026-10-31"
+     },
+     {
+      "result": "L",
+      "score": "1-4",
+      "home": true,
+      "opponent": "Napoli",
+      "date": "2026-10-28"
+     },
+     {
+      "result": "L",
+      "score": "2-3",
+      "home": false,
+      "opponent": "Torino",
+      "date": "2026-10-23"
      }
     ]
    },
-   "kickoff_local": "2026-11-28T14:30:00-03:00",
+   "kickoff_local": "2026-11-29T14:00:00-03:00",
    "has_odds": true,
    "odds_bookmaker": "365Scores",
    "is_cup": false,
@@ -952,391 +1333,91 @@
    "clear": true
   },
   {
-   "id": 4740678,
-   "s365_competition_id": 98,
-   "competition_name": "Jupiler Pro League",
-   "start_time": "2026-11-28T19:45:00+00:00",
+   "id": 4748381,
+   "s365_competition_id": 136,
+   "competition_name": "Liga 1",
+   "start_time": "2026-11-29T18:00:00+00:00",
    "status_group": 2,
    "round": "Round",
    "home": {
-    "id": 1190,
-    "name": "Lommel United"
+    "id": 2042,
+    "name": "Rapid Bucuresti"
    },
    "away": {
-    "id": 1175,
-    "name": "Zulte Waregem"
+    "id": 12365,
+    "name": "FC Botosani"
    },
-   "home_score": 0.0,
-   "away_score": 1.0,
+   "home_score": -1.0,
+   "away_score": -1.0,
    "model": {
-    "lambda_home": 2.48,
-    "lambda_away": 1.0,
-    "expected_goals": 3.47,
+    "lambda_home": 2.26,
+    "lambda_away": 0.99,
+    "expected_goals": 3.24,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.6968,
-     "DRAW": 0.1702,
-     "AWAY": 0.133,
-     "1X": 0.867,
-     "X2": 0.3032,
-     "12": 0.8298,
-     "OVER25": 0.674,
-     "UNDER25": 0.326,
-     "BTTS_YES": 0.5781,
-     "BTTS_NO": 0.4219
-    }
-   },
-   "pick": {
-    "selection": "1X",
-    "family": "double_chance",
-    "label": "Dupla chance: Lommel United ou empate (1X)",
-    "model_prob": 0.867,
-    "trend_alignment": 1.0,
-    "confidence": 76,
-    "eligible": true,
-    "odd": 1.71,
-    "low_conviction": false
-   },
-   "alt_markets": [
-    {
-     "selection": "HOME",
-     "family": "1x2",
-     "label": "Vitória do Lommel United",
-     "model_prob": 0.6968,
-     "trend_alignment": 1.0,
-     "confidence": 70,
-     "eligible": true,
-     "odd": 3.11
-    },
-    {
-     "selection": "OVER25",
-     "family": "over_under",
-     "label": "Mais de 2.5 gols",
-     "model_prob": 0.674,
-     "trend_alignment": 0.627,
-     "confidence": 45,
-     "eligible": true,
-     "odd": 1.74
-    },
-    {
-     "selection": "BTTS_YES",
-     "family": "btts",
-     "label": "Ambos os times marcam",
-     "model_prob": 0.5781,
-     "trend_alignment": 0.627,
-     "confidence": 32,
-     "eligible": false,
-     "odd": null
-    },
-    {
-     "selection": "AWAY",
-     "family": "1x2",
-     "label": "Vitória do Zulte Waregem",
-     "model_prob": 0.133,
-     "trend_alignment": 0.0,
-     "confidence": 0,
-     "eligible": false,
-     "odd": 2.1
-    }
-   ],
-   "trends": [
-    {
-     "label": "Perdeu 4 dos últimos 5",
-     "strength": 0.61,
-     "favors": "HOME",
-     "team": "Zulte Waregem",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Mais de 2.5 gols em 4 dos últimos 5",
-     "strength": 0.47,
-     "favors": "OVER",
-     "team": "Zulte Waregem",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "over"
-    },
-    {
-     "label": "Invicto em 4 dos últimos 5",
-     "strength": 0.48,
-     "favors": "HOME",
-     "team": "Lommel United",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "unbeaten"
-    },
-    {
-     "label": "Mais de 2.5 gols em 4 dos últimos 5",
-     "strength": 0.47,
-     "favors": "OVER",
-     "team": "Lommel United",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "over"
-    },
-    {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
-     "favors": "HOME",
-     "team": "Zulte Waregem",
-     "side": "AWAY",
-     "group": "sequencia",
-     "kind": "winless_streak"
-    },
-    {
-     "label": "Lommel United é 8º · Zulte Waregem é 15º",
-     "strength": 0.0,
-     "favors": null,
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "positions"
-    },
-    {
-     "label": "Lommel United está 7 posições à frente",
-     "strength": 0.5,
-     "favors": "HOME",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "aligned_trends": [
-    {
-     "label": "Perdeu 4 dos últimos 5",
-     "strength": 0.61,
-     "favors": "HOME",
-     "team": "Zulte Waregem",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Invicto em 4 dos últimos 5",
-     "strength": 0.48,
-     "favors": "HOME",
-     "team": "Lommel United",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "unbeaten"
-    },
-    {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
-     "favors": "HOME",
-     "team": "Zulte Waregem",
-     "side": "AWAY",
-     "group": "sequencia",
-     "kind": "winless_streak"
-    },
-    {
-     "label": "Lommel United está 7 posições à frente",
-     "strength": 0.5,
-     "favors": "HOME",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "confidence": 76,
-   "league": {
-    "key": "belgium",
-    "name": "Jupiler Pro League",
-    "country": "Bélgica"
-   },
-   "home_team": {
-    "id": 1190,
-    "name": "Lommel United",
-    "position": 8,
-    "played": 12,
-    "points": 16.0,
-    "record": "4V 4E 4D",
-    "goals_for": 16,
-    "goals_against": 15,
-    "last5": "LDWDW",
-    "recent": [
-     {
-      "result": "L",
-      "score": "1-2",
-      "home": true,
-      "opponent": "Standard de Liège",
-      "date": "2026-11-22"
-     },
-     {
-      "result": "D",
-      "score": "2-2",
-      "home": false,
-      "opponent": "Royal Antwerp FC",
-      "date": "2026-11-07"
-     },
-     {
-      "result": "W",
-      "score": "2-0",
-      "home": true,
-      "opponent": "KAA Gent",
-      "date": "2026-11-01"
-     },
-     {
-      "result": "D",
-      "score": "2-2",
-      "home": false,
-      "opponent": "Oud-Heverlee Leuven",
-      "date": "2026-10-24"
-     },
-     {
-      "result": "W",
-      "score": "3-1",
-      "home": false,
-      "opponent": "SK Beveren",
-      "date": "2026-10-09"
-     }
-    ]
-   },
-   "away_team": {
-    "id": 1175,
-    "name": "Zulte Waregem",
-    "position": 15,
-    "played": 12,
-    "points": 12.0,
-    "record": "3V 3E 6D",
-    "goals_for": 15,
-    "goals_against": 22,
-    "last5": "DLLLL",
-    "recent": [
-     {
-      "result": "D",
-      "score": "2-2",
-      "home": true,
-      "opponent": "Royal Antwerp FC",
-      "date": "2026-11-21"
-     },
-     {
-      "result": "L",
-      "score": "1-4",
-      "home": false,
-      "opponent": "STVV",
-      "date": "2026-11-08"
-     },
-     {
-      "result": "L",
-      "score": "2-4",
-      "home": true,
-      "opponent": "Club Brugge",
-      "date": "2026-10-30"
-     },
-     {
-      "result": "L",
-      "score": "0-3",
-      "home": false,
-      "opponent": "La Louvière Centre",
-      "date": "2026-10-24"
-     },
-     {
-      "result": "L",
-      "score": "0-2",
-      "home": true,
-      "opponent": "KAA Gent",
-      "date": "2026-10-10"
-     }
-    ]
-   },
-   "kickoff_local": "2026-11-28T16:45:00-03:00",
-   "has_odds": true,
-   "odds_bookmaker": "365Scores",
-   "is_cup": false,
-   "result": "miss",
-   "clear": true
-  },
-  {
-   "id": 4748650,
-   "s365_competition_id": 129,
-   "competition_name": "Premier League",
-   "start_time": "2026-11-28T11:00:00+00:00",
-   "status_group": 2,
-   "round": "Round",
-   "home": {
-    "id": 1956,
-    "name": "Dynamo Kyiv"
-   },
-   "away": {
-    "id": 1961,
-    "name": "Chornomorets Odesa"
-   },
-   "home_score": 0.0,
-   "away_score": 2.0,
-   "model": {
-    "lambda_home": 1.71,
-    "lambda_away": 0.71,
-    "expected_goals": 2.42,
-    "sample_factor": 1.0,
-    "probs": {
-     "HOME": 0.6147,
-     "DRAW": 0.234,
-     "AWAY": 0.1513,
-     "1X": 0.8487,
-     "X2": 0.3853,
-     "12": 0.766,
-     "OVER25": 0.4366,
-     "UNDER25": 0.5634,
-     "BTTS_YES": 0.417,
-     "BTTS_NO": 0.583
+     "HOME": 0.6607,
+     "DRAW": 0.188,
+     "AWAY": 0.1514,
+     "1X": 0.8486,
+     "X2": 0.3393,
+     "12": 0.812,
+     "OVER25": 0.629,
+     "UNDER25": 0.371,
+     "BTTS_YES": 0.5612,
+     "BTTS_NO": 0.4388
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
-    "label": "Vitória do Dynamo Kyiv",
-    "model_prob": 0.6147,
+    "label": "Vitória do Rapid Bucuresti",
+    "model_prob": 0.6607,
     "trend_alignment": 1.0,
     "confidence": 73,
     "eligible": true,
-    "odd": 1.2,
+    "odd": 1.55,
     "low_conviction": false
    },
    "alt_markets": [
     {
      "selection": "1X",
      "family": "double_chance",
-     "label": "Dupla chance: Dynamo Kyiv ou empate (1X)",
-     "model_prob": 0.8487,
+     "label": "Dupla chance: Rapid Bucuresti ou empate (1X)",
+     "model_prob": 0.8486,
      "trend_alignment": 1.0,
      "confidence": 73,
      "eligible": true,
-     "odd": 1.05
+     "odd": 1.16
     },
     {
-     "selection": "BTTS_NO",
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.629,
+     "trend_alignment": 0.487,
+     "confidence": 34,
+     "eligible": true,
+     "odd": 1.6
+    },
+    {
+     "selection": "BTTS_YES",
      "family": "btts",
-     "label": "Ambos marcam: não",
-     "model_prob": 0.583,
-     "trend_alignment": 0.0,
-     "confidence": 11,
+     "label": "Ambos os times marcam",
+     "model_prob": 0.5612,
+     "trend_alignment": 0.487,
+     "confidence": 25,
      "eligible": false,
      "odd": null
     },
     {
-     "selection": "UNDER25",
-     "family": "over_under",
-     "label": "Menos de 2.5 gols",
-     "model_prob": 0.5634,
-     "trend_alignment": 0.0,
-     "confidence": 8,
-     "eligible": false,
-     "odd": 2.33
-    },
-    {
      "selection": "AWAY",
      "family": "1x2",
-     "label": "Vitória do Chornomorets Odesa",
-     "model_prob": 0.1513,
+     "label": "Vitória do FC Botosani",
+     "model_prob": 0.1514,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 11.0
+     "odd": 5.3
     }
    ],
    "trends": [
@@ -1344,40 +1425,67 @@
      "label": "Perdeu 3 dos últimos 5",
      "strength": 0.52,
      "favors": "HOME",
-     "team": "Chornomorets Odesa",
+     "team": "FC Botosani",
      "side": "AWAY",
      "group": "geral",
      "kind": "losses"
     },
     {
-     "label": "Não marcou em 3 dos últimos 5",
-     "strength": 0.38,
-     "favors": "HOME",
-     "team": "Chornomorets Odesa",
+     "label": "Ambos marcaram em 4 dos últimos 5",
+     "strength": 0.43,
+     "favors": "BTTS_YES",
+     "team": "FC Botosani",
      "side": "AWAY",
      "group": "geral",
-     "kind": "no_score"
+     "kind": "btts"
     },
     {
      "label": "Invicto em 4 dos últimos 5",
      "strength": 0.48,
      "favors": "HOME",
-     "team": "Dynamo Kyiv",
+     "team": "Rapid Bucuresti",
      "side": "HOME",
      "group": "geral",
      "kind": "unbeaten"
     },
     {
-     "label": "Só 2 derrota(s) em 12 jogos no campeonato",
+     "label": "Marcou em todos os últimos 5",
+     "strength": 0.3,
+     "favors": "OVER",
+     "team": "Rapid Bucuresti",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "always_score"
+    },
+    {
+     "label": "3ª melhor defesa da liga (0.9 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "HOME",
+     "team": "Rapid Bucuresti",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Só 2 derrota(s) em 16 jogos no campeonato",
      "strength": 0.34,
      "favors": "HOME",
-     "team": "Dynamo Kyiv",
+     "team": "Rapid Bucuresti",
      "side": "HOME",
      "group": "temporada",
      "kind": "few_losses"
     },
     {
-     "label": "Dynamo Kyiv é 3º · Chornomorets Odesa é 13º",
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "FC Botosani",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Rapid Bucuresti é 2º · FC Botosani é 13º",
      "strength": 0.0,
      "favors": null,
      "team": null,
@@ -1386,8 +1494,8 @@
      "kind": "positions"
     },
     {
-     "label": "Dynamo Kyiv está 10 posições à frente",
-     "strength": 0.714,
+     "label": "Rapid Bucuresti está 11 posições à frente",
+     "strength": 0.786,
      "favors": "HOME",
      "team": null,
      "side": null,
@@ -1400,41 +1508,50 @@
      "label": "Perdeu 3 dos últimos 5",
      "strength": 0.52,
      "favors": "HOME",
-     "team": "Chornomorets Odesa",
+     "team": "FC Botosani",
      "side": "AWAY",
      "group": "geral",
      "kind": "losses"
     },
     {
-     "label": "Não marcou em 3 dos últimos 5",
-     "strength": 0.38,
-     "favors": "HOME",
-     "team": "Chornomorets Odesa",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "no_score"
-    },
-    {
      "label": "Invicto em 4 dos últimos 5",
      "strength": 0.48,
      "favors": "HOME",
-     "team": "Dynamo Kyiv",
+     "team": "Rapid Bucuresti",
      "side": "HOME",
      "group": "geral",
      "kind": "unbeaten"
     },
     {
-     "label": "Só 2 derrota(s) em 12 jogos no campeonato",
+     "label": "3ª melhor defesa da liga (0.9 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "HOME",
+     "team": "Rapid Bucuresti",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Só 2 derrota(s) em 16 jogos no campeonato",
      "strength": 0.34,
      "favors": "HOME",
-     "team": "Dynamo Kyiv",
+     "team": "Rapid Bucuresti",
      "side": "HOME",
      "group": "temporada",
      "kind": "few_losses"
     },
     {
-     "label": "Dynamo Kyiv está 10 posições à frente",
-     "strength": 0.714,
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "FC Botosani",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Rapid Bucuresti está 11 posições à frente",
+     "strength": 0.786,
      "favors": "HOME",
      "team": null,
      "side": null,
@@ -1444,111 +1561,111 @@
    ],
    "confidence": 73,
    "league": {
-    "key": "ukraine",
-    "name": "Premier League",
-    "country": "Ucrânia"
+    "key": "romania",
+    "name": "Liga 1",
+    "country": "Romênia"
    },
    "home_team": {
-    "id": 1956,
-    "name": "Dynamo Kyiv",
-    "position": 3,
-    "played": 12,
-    "points": 26.0,
-    "record": "8V 2E 2D",
-    "goals_for": 20,
-    "goals_against": 11,
-    "last5": "WDWWL",
+    "id": 2042,
+    "name": "Rapid Bucuresti",
+    "position": 2,
+    "played": 16,
+    "points": 34.0,
+    "record": "10V 4E 2D",
+    "goals_for": 27,
+    "goals_against": 15,
+    "last5": "WDWLW",
     "recent": [
-     {
-      "result": "W",
-      "score": "4-2",
-      "home": true,
-      "opponent": "Obolon Kyiv",
-      "date": "2026-11-22"
-     },
-     {
-      "result": "D",
-      "score": "0-0",
-      "home": false,
-      "opponent": "Shakhtar Donetsk",
-      "date": "2026-11-08"
-     },
-     {
-      "result": "W",
-      "score": "2-0",
-      "home": false,
-      "opponent": "Kryvbas",
-      "date": "2026-11-02"
-     },
      {
       "result": "W",
       "score": "3-1",
-      "home": true,
-      "opponent": "Kudrivka",
-      "date": "2026-10-23"
-     },
-     {
-      "result": "L",
-      "score": "1-3",
       "home": false,
-      "opponent": "Polissya",
-      "date": "2026-10-18"
-     }
-    ]
-   },
-   "away_team": {
-    "id": 1961,
-    "name": "Chornomorets Odesa",
-    "position": 13,
-    "played": 12,
-    "points": 9.0,
-    "record": "2V 3E 7D",
-    "goals_for": 8,
-    "goals_against": 14,
-    "last5": "LLWDL",
-    "recent": [
-     {
-      "result": "L",
-      "score": "0-1",
-      "home": true,
-      "opponent": "Epicentr",
+      "opponent": "Sepsi",
       "date": "2026-11-23"
      },
      {
-      "result": "L",
-      "score": "0-1",
+      "result": "D",
+      "score": "1-1",
       "home": false,
-      "opponent": "Kudrivka",
+      "opponent": "Farul Constanta",
       "date": "2026-11-07"
      },
      {
       "result": "W",
-      "score": "3-1",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Csíkszereda Miercurea Ciuc",
+      "date": "2026-10-30"
+     },
+     {
+      "result": "L",
+      "score": "1-4",
       "home": false,
-      "opponent": "Veres Rivne",
-      "date": "2026-10-31"
+      "opponent": "FCSB",
+      "date": "2026-10-24"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Hunedoara",
+      "date": "2026-10-17"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 12365,
+    "name": "FC Botosani",
+    "position": 13,
+    "played": 16,
+    "points": 16.0,
+    "record": "3V 7E 6D",
+    "goals_for": 22,
+    "goals_against": 23,
+    "last5": "DDLLL",
+    "recent": [
+     {
+      "result": "D",
+      "score": "3-3",
+      "home": true,
+      "opponent": "FC Voluntari",
+      "date": "2026-11-20"
      },
      {
       "result": "D",
-      "score": "0-0",
+      "score": "1-1",
       "home": true,
-      "opponent": "Karpaty Lviv",
-      "date": "2026-10-25"
+      "opponent": "Otelul Galati",
+      "date": "2026-11-09"
      },
      {
       "result": "L",
       "score": "1-2",
       "home": false,
-      "opponent": "Zorya Luhansk",
-      "date": "2026-10-17"
+      "opponent": "CS Universitatea Craiova",
+      "date": "2026-11-01"
+     },
+     {
+      "result": "L",
+      "score": "1-3",
+      "home": true,
+      "opponent": "Petrolul Ploiesti",
+      "date": "2026-10-23"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": false,
+      "opponent": "Dinamo Bucuresti",
+      "date": "2026-10-16"
      }
     ]
    },
-   "kickoff_local": "2026-11-28T08:00:00-03:00",
+   "kickoff_local": "2026-11-29T15:00:00-03:00",
    "has_odds": true,
    "odds_bookmaker": "365Scores",
    "is_cup": false,
-   "result": "miss",
+   "result": "pending",
    "clear": true
   }
  ]
