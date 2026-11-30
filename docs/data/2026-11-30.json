@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-29T16:05:59.825293-03:00",
+ "generated_at": "2026-11-29T22:49:02.449862-03:00",
  "version": "0.1.0",
  "count": 3,
  "clear_count": 0,
@@ -49,7 +49,7 @@
     "trend_alignment": 0.989,
     "confidence": 72,
     "eligible": true,
-    "odd": 1.68,
+    "odd": 1.81,
     "low_conviction": false
    },
    "alt_markets": [
@@ -61,7 +61,7 @@
      "trend_alignment": 0.989,
      "confidence": 72,
      "eligible": true,
-     "odd": 1.21
+     "odd": 1.24
     },
     {
      "selection": "OVER25",
@@ -71,7 +71,7 @@
      "trend_alignment": 0.6,
      "confidence": 42,
      "eligible": true,
-     "odd": 1.61
+     "odd": 1.71
     },
     {
      "selection": "BTTS_YES",
@@ -91,7 +91,7 @@
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 4.5
+     "odd": 4.2
     }
    ],
    "trends": [
@@ -339,12 +339,12 @@
     "expected_goals": 3.16,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.1908,
-     "DRAW": 0.2073,
-     "AWAY": 0.602,
-     "1X": 0.398,
-     "X2": 0.8092,
-     "12": 0.7927,
+     "HOME": 0.1907,
+     "DRAW": 0.2072,
+     "AWAY": 0.6021,
+     "1X": 0.3979,
+     "X2": 0.8093,
+     "12": 0.7928,
      "OVER25": 0.6107,
      "UNDER25": 0.3893,
      "BTTS_YES": 0.5778,
@@ -355,11 +355,11 @@
     "selection": "AWAY",
     "family": "1x2",
     "label": "Vitória do AC Milan",
-    "model_prob": 0.602,
+    "model_prob": 0.6021,
     "trend_alignment": 1.0,
     "confidence": 68,
     "eligible": true,
-    "odd": 1.7,
+    "odd": 1.73,
     "low_conviction": false
    },
    "alt_markets": [
@@ -367,11 +367,11 @@
      "selection": "X2",
      "family": "double_chance",
      "label": "Dupla chance: AC Milan ou empate (X2)",
-     "model_prob": 0.8092,
+     "model_prob": 0.8093,
      "trend_alignment": 1.0,
      "confidence": 68,
      "eligible": true,
-     "odd": 1.18
+     "odd": 1.2
     },
     {
      "selection": "OVER25",
@@ -397,11 +397,11 @@
      "selection": "HOME",
      "family": "1x2",
      "label": "Vitória do Cagliari",
-     "model_prob": 0.1908,
+     "model_prob": 0.1907,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 5.01
+     "odd": 4.76
     }
    ],
    "trends": [
@@ -460,7 +460,7 @@
      "kind": "atk_rank"
     },
     {
-     "label": "Cagliari é 10º · AC Milan é 4º",
+     "label": "Cagliari é 10º · AC Milan é 5º",
      "strength": 0.0,
      "favors": null,
      "team": null,
@@ -469,8 +469,8 @@
      "kind": "positions"
     },
     {
-     "label": "AC Milan está 6 posições à frente",
-     "strength": 0.429,
+     "label": "AC Milan está 5 posições à frente",
+     "strength": 0.357,
      "favors": "AWAY",
      "team": null,
      "side": null,
@@ -525,8 +525,8 @@
      "kind": "atk_rank"
     },
     {
-     "label": "AC Milan está 6 posições à frente",
-     "strength": 0.429,
+     "label": "AC Milan está 5 posições à frente",
+     "strength": 0.357,
      "favors": "AWAY",
      "team": null,
      "side": null,
@@ -591,7 +591,7 @@
    "away_team": {
     "id": 227,
     "name": "AC Milan",
-    "position": 4,
+    "position": 5,
     "played": 12,
     "points": 27.0,
     "record": "8V 3E 1D",
@@ -645,132 +645,150 @@
    "below_bar": true
   },
   {
-   "id": 4757212,
-   "s365_competition_id": 73,
-   "competition_name": "Liga Portugal",
-   "start_time": "2026-11-30T20:15:00+00:00",
+   "id": 4748642,
+   "s365_competition_id": 129,
+   "competition_name": "Premier League",
+   "start_time": "2026-11-30T11:00:00+00:00",
    "status_group": 2,
    "round": "Round",
    "home": {
-    "id": 888,
-    "name": "Benfica"
+    "id": 76458,
+    "name": "Kudrivka"
    },
    "away": {
-    "id": 11172,
-    "name": "Famalicão"
+    "id": 48815,
+    "name": "Kharkiv"
    },
    "home_score": -1.0,
    "away_score": -1.0,
    "model": {
-    "lambda_home": 2.21,
-    "lambda_away": 1.19,
-    "expected_goals": 3.41,
+    "lambda_home": 1.14,
+    "lambda_away": 2.13,
+    "expected_goals": 3.27,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.6048,
-     "DRAW": 0.1987,
-     "AWAY": 0.1965,
-     "1X": 0.8035,
-     "X2": 0.3952,
-     "12": 0.8013,
-     "OVER25": 0.6613,
-     "UNDER25": 0.3387,
-     "BTTS_YES": 0.6204,
-     "BTTS_NO": 0.3796
+     "HOME": 0.1957,
+     "DRAW": 0.2039,
+     "AWAY": 0.6004,
+     "1X": 0.3996,
+     "X2": 0.8043,
+     "12": 0.7961,
+     "OVER25": 0.6344,
+     "UNDER25": 0.3656,
+     "BTTS_YES": 0.5991,
+     "BTTS_NO": 0.4009
     }
    },
    "pick": {
-    "selection": "HOME",
+    "selection": "AWAY",
     "family": "1x2",
-    "label": "Vitória do Benfica",
-    "model_prob": 0.6048,
+    "label": "Vitória do Kharkiv",
+    "model_prob": 0.6004,
     "trend_alignment": 1.0,
     "confidence": 67,
     "eligible": true,
-    "odd": 1.15,
+    "odd": 1.26,
     "low_conviction": false
    },
    "alt_markets": [
     {
-     "selection": "1X",
+     "selection": "X2",
      "family": "double_chance",
-     "label": "Dupla chance: Benfica ou empate (1X)",
-     "model_prob": 0.8035,
+     "label": "Dupla chance: Kharkiv ou empate (X2)",
+     "model_prob": 0.8043,
      "trend_alignment": 1.0,
      "confidence": 67,
      "eligible": true,
-     "odd": 1.03
+     "odd": 1.07
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.6613,
-     "trend_alignment": 0.079,
-     "confidence": 24,
+     "model_prob": 0.6344,
+     "trend_alignment": 0.84,
+     "confidence": 47,
      "eligible": true,
-     "odd": 2.1
+     "odd": 1.58
     },
     {
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.6204,
-     "trend_alignment": 0.079,
-     "confidence": 18,
-     "eligible": true,
+     "model_prob": 0.5991,
+     "trend_alignment": 0.84,
+     "confidence": 42,
+     "eligible": false,
      "odd": null
     },
     {
-     "selection": "AWAY",
+     "selection": "HOME",
      "family": "1x2",
-     "label": "Vitória do Famalicão",
-     "model_prob": 0.1965,
+     "label": "Vitória do Kudrivka",
+     "model_prob": 0.1957,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 13.0
+     "odd": 9.0
     }
    ],
    "trends": [
     {
+     "label": "Venceu 4 dos últimos 5",
+     "strength": 0.65,
+     "favors": "AWAY",
+     "team": "Kharkiv",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
      "label": "Mais de 2.5 gols em 4 dos últimos 5",
      "strength": 0.47,
      "favors": "OVER",
-     "team": "Famalicão",
+     "team": "Kharkiv",
      "side": "AWAY",
      "group": "geral",
      "kind": "over"
     },
     {
-     "label": "Não sofreu gol em 3 dos últimos 5",
-     "strength": 0.39,
-     "favors": "UNDER",
-     "team": "Famalicão",
+     "label": "Venceu 3 dos últimos 4 fora de casa",
+     "strength": 0.625,
+     "favors": "AWAY",
+     "team": "Kharkiv",
      "side": "AWAY",
-     "group": "geral",
-     "kind": "clean_sheets"
+     "group": "casa_fora",
+     "kind": "wins"
     },
     {
-     "label": "Melhor ataque da liga (2.7 marcados/jogo)",
-     "strength": 0.44,
-     "favors": "HOME",
-     "team": "Benfica",
+     "label": "Mais de 2.5 gols em 3 dos últimos 4 fora de casa",
+     "strength": 0.45,
+     "favors": "OVER",
+     "team": "Kharkiv",
+     "side": "AWAY",
+     "group": "casa_fora",
+     "kind": "over"
+    },
+    {
+     "label": "Pior defesa da liga (2.2 sofridos/jogo)",
+     "strength": 0.34,
+     "favors": "OVER",
+     "team": "Kudrivka",
      "side": "HOME",
+     "group": "temporada",
+     "kind": "def_bottom"
+    },
+    {
+     "label": "2º melhor ataque da liga (1.9 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "AWAY",
+     "team": "Kharkiv",
+     "side": "AWAY",
      "group": "temporada",
      "kind": "atk_rank"
     },
     {
-     "label": "Só 1 derrota(s) em 11 jogos no campeonato",
-     "strength": 0.42,
-     "favors": "HOME",
-     "team": "Benfica",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "few_losses"
-    },
-    {
-     "label": "Benfica é 2º · Famalicão é 11º",
+     "label": "Kudrivka é 13º · Kharkiv é 4º",
      "strength": 0.0,
      "favors": null,
      "team": null,
@@ -779,9 +797,9 @@
      "kind": "positions"
     },
     {
-     "label": "Benfica está 9 posições à frente",
+     "label": "Kharkiv está 9 posições à frente",
      "strength": 0.643,
-     "favors": "HOME",
+     "favors": "AWAY",
      "team": null,
      "side": null,
      "group": "confronto",
@@ -790,27 +808,36 @@
    ],
    "aligned_trends": [
     {
-     "label": "Melhor ataque da liga (2.7 marcados/jogo)",
-     "strength": 0.44,
-     "favors": "HOME",
-     "team": "Benfica",
-     "side": "HOME",
+     "label": "Venceu 4 dos últimos 5",
+     "strength": 0.65,
+     "favors": "AWAY",
+     "team": "Kharkiv",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Venceu 3 dos últimos 4 fora de casa",
+     "strength": 0.625,
+     "favors": "AWAY",
+     "team": "Kharkiv",
+     "side": "AWAY",
+     "group": "casa_fora",
+     "kind": "wins"
+    },
+    {
+     "label": "2º melhor ataque da liga (1.9 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "AWAY",
+     "team": "Kharkiv",
+     "side": "AWAY",
      "group": "temporada",
      "kind": "atk_rank"
     },
     {
-     "label": "Só 1 derrota(s) em 11 jogos no campeonato",
-     "strength": 0.42,
-     "favors": "HOME",
-     "team": "Benfica",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "few_losses"
-    },
-    {
-     "label": "Benfica está 9 posições à frente",
+     "label": "Kharkiv está 9 posições à frente",
      "strength": 0.643,
-     "favors": "HOME",
+     "favors": "AWAY",
      "team": null,
      "side": null,
      "group": "confronto",
@@ -819,107 +846,107 @@
    ],
    "confidence": 67,
    "league": {
-    "key": "liga_pt",
-    "name": "Liga Portugal",
-    "country": "Portugal"
+    "key": "ukraine",
+    "name": "Premier League",
+    "country": "Ucrânia"
    },
    "home_team": {
-    "id": 888,
-    "name": "Benfica",
-    "position": 2,
-    "played": 11,
-    "points": 28.0,
-    "record": "9V 1E 1D",
-    "goals_for": 30,
-    "goals_against": 10,
-    "last5": "LWWWW",
+    "id": 76458,
+    "name": "Kudrivka",
+    "position": 13,
+    "played": 13,
+    "points": 11.0,
+    "record": "3V 2E 8D",
+    "goals_for": 13,
+    "goals_against": 29,
+    "last5": "WWLLW",
     "recent": [
      {
-      "result": "L",
-      "score": "0-4",
-      "home": false,
-      "opponent": "Viktoria Plzen",
-      "date": "2026-11-26"
-     },
-     {
       "result": "W",
-      "score": "3-2",
+      "score": "1-0",
       "home": false,
-      "opponent": "Estrela da Amadora",
-      "date": "2026-11-08"
+      "opponent": "Kryvbas",
+      "date": "2026-11-21"
      },
      {
       "result": "W",
       "score": "1-0",
       "home": true,
-      "opponent": "Alverca",
+      "opponent": "Chornomorets Odesa",
+      "date": "2026-11-07"
+     },
+     {
+      "result": "L",
+      "score": "0-5",
+      "home": false,
+      "opponent": "Karpaty Lviv",
       "date": "2026-11-02"
+     },
+     {
+      "result": "L",
+      "score": "1-3",
+      "home": false,
+      "opponent": "Dynamo Kyiv",
+      "date": "2026-10-23"
+     },
+     {
+      "result": "W",
+      "score": "4-1",
+      "home": true,
+      "opponent": "Bukovyna",
+      "date": "2026-10-17"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 48815,
+    "name": "Kharkiv",
+    "position": 4,
+    "played": 11,
+    "points": 24.0,
+    "record": "8V 0E 3D",
+    "goals_for": 21,
+    "goals_against": 9,
+    "last5": "WLWWW",
+    "recent": [
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": false,
+      "opponent": "Kryvbas",
+      "date": "2026-11-25"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": false,
+      "opponent": "Kolos Kovalivka",
+      "date": "2026-11-21"
      },
      {
       "result": "W",
       "score": "2-1",
       "home": false,
-      "opponent": "Santa Clara",
-      "date": "2026-10-26"
+      "opponent": "Epicentr",
+      "date": "2026-10-24"
      },
      {
       "result": "W",
-      "score": "2-0",
+      "score": "2-1",
       "home": true,
-      "opponent": "Guimarães",
-      "date": "2026-10-11"
+      "opponent": "Livyi Bereh",
+      "date": "2026-10-19"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": false,
+      "opponent": "Chornomorets Odesa",
+      "date": "2026-10-10"
      }
     ]
    },
-   "away_team": {
-    "id": 11172,
-    "name": "Famalicão",
-    "position": 11,
-    "played": 11,
-    "points": 13.0,
-    "record": "3V 4E 4D",
-    "goals_for": 15,
-    "goals_against": 14,
-    "last5": "WLWLW",
-    "recent": [
-     {
-      "result": "W",
-      "score": "1-0",
-      "home": true,
-      "opponent": "Arouca",
-      "date": "2026-11-06"
-     },
-     {
-      "result": "L",
-      "score": "0-3",
-      "home": false,
-      "opponent": "SC Braga",
-      "date": "2026-11-01"
-     },
-     {
-      "result": "W",
-      "score": "4-0",
-      "home": false,
-      "opponent": "Rio Ave",
-      "date": "2026-10-25"
-     },
-     {
-      "result": "L",
-      "score": "1-4",
-      "home": true,
-      "opponent": "Alverca",
-      "date": "2026-10-12"
-     },
-     {
-      "result": "W",
-      "score": "4-0",
-      "home": false,
-      "opponent": "Nacional Madeira",
-      "date": "2026-09-19"
-     }
-    ]
-   },
-   "kickoff_local": "2026-11-30T17:15:00-03:00",
+   "kickoff_local": "2026-11-30T08:00:00-03:00",
    "has_odds": true,
    "odds_bookmaker": "365Scores",
    "is_cup": false,

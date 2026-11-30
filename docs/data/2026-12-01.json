@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-11-29T16:06:00.611174-03:00",
+ "generated_at": "2026-11-29T22:49:03.178975-03:00",
  "version": "0.1.0",
  "count": 3,
  "clear_count": 0,
@@ -35,10 +35,10 @@
      "1X": 0.8607,
      "X2": 0.3098,
      "12": 0.8295,
-     "OVER25": 0.6882,
-     "UNDER25": 0.3118,
-     "BTTS_YES": 0.5962,
-     "BTTS_NO": 0.4038
+     "OVER25": 0.6883,
+     "UNDER25": 0.3117,
+     "BTTS_YES": 0.5963,
+     "BTTS_NO": 0.4037
     }
    },
    "pick": {
@@ -61,13 +61,13 @@
      "trend_alignment": 0.709,
      "confidence": 66,
      "eligible": true,
-     "odd": 1.06
+     "odd": 1.05
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.6882,
+     "model_prob": 0.6883,
      "trend_alignment": 0.0,
      "confidence": 24,
      "eligible": true,
@@ -77,7 +77,7 @@
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.5962,
+     "model_prob": 0.5963,
      "trend_alignment": 0.0,
      "confidence": 13,
      "eligible": false,
@@ -87,7 +87,7 @@
      "selection": "UNDER25",
      "family": "over_under",
      "label": "Menos de 2.5 gols",
-     "model_prob": 0.3118,
+     "model_prob": 0.3117,
      "trend_alignment": 0.278,
      "confidence": 10,
      "eligible": false,
@@ -280,28 +280,28 @@
    "home_score": -1.0,
    "away_score": -1.0,
    "model": {
-    "lambda_home": 1.47,
+    "lambda_home": 1.48,
     "lambda_away": 1.05,
-    "expected_goals": 2.52,
+    "expected_goals": 2.53,
     "sample_factor": 0.6,
     "probs": {
-     "HOME": 0.4703,
-     "DRAW": 0.2614,
-     "AWAY": 0.2683,
-     "1X": 0.7317,
-     "X2": 0.5297,
-     "12": 0.7386,
-     "OVER25": 0.4612,
-     "UNDER25": 0.5388,
-     "BTTS_YES": 0.5,
-     "BTTS_NO": 0.5
+     "HOME": 0.4714,
+     "DRAW": 0.2608,
+     "AWAY": 0.2678,
+     "1X": 0.7322,
+     "X2": 0.5286,
+     "12": 0.7392,
+     "OVER25": 0.4632,
+     "UNDER25": 0.5368,
+     "BTTS_YES": 0.5014,
+     "BTTS_NO": 0.4986
     }
    },
    "pick": {
     "selection": "1X",
     "family": "double_chance",
     "label": "Dupla chance: Atlético Bucaramanga ou empate (1X)",
-    "model_prob": 0.7317,
+    "model_prob": 0.7322,
     "trend_alignment": 0.909,
     "confidence": 33,
     "eligible": true,
@@ -313,17 +313,17 @@
      "selection": "HOME",
      "family": "1x2",
      "label": "Vitória do Atlético Bucaramanga",
-     "model_prob": 0.4703,
+     "model_prob": 0.4714,
      "trend_alignment": 0.909,
      "confidence": 27,
      "eligible": true,
-     "odd": 2.2
+     "odd": 2.25
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.4612,
+     "model_prob": 0.4632,
      "trend_alignment": 0.2,
      "confidence": 4,
      "eligible": false,
@@ -333,7 +333,7 @@
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.5,
+     "model_prob": 0.5014,
      "trend_alignment": 0.2,
      "confidence": 4,
      "eligible": false,
@@ -343,7 +343,7 @@
      "selection": "UNDER25",
      "family": "over_under",
      "label": "Menos de 2.5 gols",
-     "model_prob": 0.5388,
+     "model_prob": 0.5368,
      "trend_alignment": 0.0,
      "confidence": 3,
      "eligible": false,
@@ -579,7 +579,7 @@
     "trend_alignment": 0.277,
     "confidence": 26,
     "eligible": true,
-    "odd": 1.39,
+    "odd": 1.43,
     "low_conviction": true
    },
    "alt_markets": [
@@ -611,7 +611,7 @@
      "trend_alignment": 0.277,
      "confidence": 20,
      "eligible": false,
-     "odd": 2.18
+     "odd": 2.36
     },
     {
      "selection": "AWAY",
@@ -621,7 +621,7 @@
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 2.98
+     "odd": 2.85
     }
    ],
    "trends": [
