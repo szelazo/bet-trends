@@ -1,123 +1,635 @@
 {
- "date": "2026-11-30",
- "generated_at": "2026-11-30T20:59:07.307591-03:00",
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T06:16:16.400598-03:00",
  "version": "0.1.0",
  "count": 3,
  "clear_count": 0,
- "day_total": 15,
+ "day_total": 14,
  "games": [
   {
-   "id": 4898889,
-   "s365_competition_id": 141,
-   "competition_name": "Liga MX - Quarter Finals",
-   "start_time": "2026-11-30T03:00:00+00:00",
+   "id": 4856716,
+   "s365_competition_id": 20,
+   "competition_name": "Coppa Italia - Round of 16",
+   "start_time": "2026-12-01T20:00:00+00:00",
    "status_group": 2,
    "round": "Round",
    "home": {
-    "id": 1261,
-    "name": "Cruz Azul"
+    "id": 224,
+    "name": "Inter Milan"
    },
    "away": {
-    "id": 9339,
-    "name": "Leon"
+    "id": 231,
+    "name": "Genoa"
    },
-   "home_score": 2.0,
-   "away_score": 2.0,
+   "home_score": -1.0,
+   "away_score": -1.0,
    "model": {
-    "lambda_home": 2.34,
-    "lambda_away": 1.07,
-    "expected_goals": 3.41,
+    "lambda_home": 2.5,
+    "lambda_away": 1.05,
+    "expected_goals": 3.55,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.6566,
-     "DRAW": 0.1845,
-     "AWAY": 0.1589,
-     "1X": 0.8411,
-     "X2": 0.3434,
-     "12": 0.8155,
-     "OVER25": 0.662,
-     "UNDER25": 0.338,
-     "BTTS_YES": 0.5936,
-     "BTTS_NO": 0.4064
+     "HOME": 0.6902,
+     "DRAW": 0.1705,
+     "AWAY": 0.1393,
+     "1X": 0.8607,
+     "X2": 0.3098,
+     "12": 0.8295,
+     "OVER25": 0.6883,
+     "UNDER25": 0.3117,
+     "BTTS_YES": 0.5963,
+     "BTTS_NO": 0.4037
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
-    "label": "Vitória do Cruz Azul",
-    "model_prob": 0.6566,
-    "trend_alignment": 0.989,
-    "confidence": 72,
+    "label": "Vitória do Inter Milan",
+    "model_prob": 0.6902,
+    "trend_alignment": 0.709,
+    "confidence": 66,
     "eligible": true,
-    "odd": 1.81,
+    "odd": 1.22,
     "low_conviction": false
    },
    "alt_markets": [
     {
      "selection": "1X",
      "family": "double_chance",
-     "label": "Dupla chance: Cruz Azul ou empate (1X)",
-     "model_prob": 0.8411,
-     "trend_alignment": 0.989,
-     "confidence": 72,
+     "label": "Dupla chance: Inter Milan ou empate (1X)",
+     "model_prob": 0.8607,
+     "trend_alignment": 0.709,
+     "confidence": 66,
      "eligible": true,
-     "odd": 1.24
+     "odd": 1.05
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.662,
-     "trend_alignment": 0.6,
-     "confidence": 42,
+     "model_prob": 0.6883,
+     "trend_alignment": 0.0,
+     "confidence": 24,
      "eligible": true,
-     "odd": 1.71
+     "odd": 2.21
     },
     {
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.5936,
-     "trend_alignment": 0.6,
-     "confidence": 33,
+     "model_prob": 0.5963,
+     "trend_alignment": 0.0,
+     "confidence": 13,
      "eligible": false,
      "odd": null
     },
     {
-     "selection": "AWAY",
-     "family": "1x2",
-     "label": "Vitória do Leon",
-     "model_prob": 0.1589,
-     "trend_alignment": 0.0,
-     "confidence": 0,
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.3117,
+     "trend_alignment": 0.278,
+     "confidence": 10,
      "eligible": false,
-     "odd": 4.2
+     "odd": 1.62
     }
    ],
    "trends": [
     {
-     "label": "Venceu 4 dos últimos 5",
-     "strength": 0.65,
+     "label": "Invicto em 5 dos últimos 6",
+     "strength": 0.492,
      "favors": "HOME",
-     "team": "Cruz Azul",
+     "team": "Inter Milan",
      "side": "HOME",
      "group": "geral",
-     "kind": "wins"
+     "kind": "unbeaten"
     },
     {
-     "label": "Mais de 2.5 gols em 4 dos últimos 5",
-     "strength": 0.47,
-     "favors": "OVER",
-     "team": "Cruz Azul",
+     "label": "Não sofreu gol em 4 dos últimos 6",
+     "strength": 0.417,
+     "favors": "UNDER",
+     "team": "Inter Milan",
      "side": "HOME",
      "group": "geral",
-     "kind": "over"
+     "kind": "clean_sheets"
     },
     {
-     "label": "Só venceu 1 dos últimos 5",
+     "label": "Inter Milan é 3º · Genoa é 11º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Inter Milan está 8 posições à frente",
+     "strength": 0.571,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Invicto em 5 dos últimos 6",
+     "strength": 0.492,
+     "favors": "HOME",
+     "team": "Inter Milan",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Inter Milan está 8 posições à frente",
+     "strength": 0.571,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 66,
+   "league": {
+    "key": "coppa_ita",
+    "name": "Coppa Italia",
+    "country": "Itália"
+   },
+   "home_team": {
+    "id": 224,
+    "name": "Inter Milan",
+    "position": 3,
+    "played": 13,
+    "points": 32.0,
+    "record": "10V 2E 1D",
+    "goals_for": 36,
+    "goals_against": 17,
+    "last5": "WWDWL",
+    "recent": [
+     {
+      "result": "W",
+      "score": "4-0",
+      "home": true,
+      "opponent": "Genoa",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Stuttgart",
+      "date": "2026-11-25"
+     },
+     {
+      "result": "D",
+      "score": "4-4",
+      "home": false,
+      "opponent": "Atalanta",
+      "date": "2026-11-22"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Como",
+      "date": "2026-11-08"
+     },
+     {
+      "result": "L",
+      "score": "1-3",
+      "home": false,
+      "opponent": "AC Milan",
+      "date": "2026-10-31"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 231,
+    "name": "Genoa",
+    "position": 11,
+    "played": 13,
+    "points": 16.0,
+    "record": "5V 1E 7D",
+    "goals_for": 13,
+    "goals_against": 20,
+    "last5": "LWLWW",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-4",
+      "home": false,
+      "opponent": "Inter Milan",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": false,
+      "opponent": "Sassuolo",
+      "date": "2026-11-22"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": true,
+      "opponent": "AC Milan",
+      "date": "2026-11-08"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": false,
+      "opponent": "Lecce",
+      "date": "2026-11-01"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Juventus",
+      "date": "2026-10-28"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-01T17:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": true,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  },
+  {
+   "id": 4896646,
+   "s365_competition_id": 620,
+   "competition_name": "Liga BetPlay - Quadrangulars",
+   "start_time": "2026-12-01T23:20:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 10224,
+    "name": "Atlético Bucaramanga"
+   },
+   "away": {
+    "id": 8639,
+    "name": "Deportivo Cali"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.48,
+    "lambda_away": 1.05,
+    "expected_goals": 2.53,
+    "sample_factor": 0.6,
+    "probs": {
+     "HOME": 0.4714,
+     "DRAW": 0.2608,
+     "AWAY": 0.2678,
+     "1X": 0.7322,
+     "X2": 0.5286,
+     "12": 0.7392,
+     "OVER25": 0.4632,
+     "UNDER25": 0.5368,
+     "BTTS_YES": 0.5014,
+     "BTTS_NO": 0.4986
+    }
+   },
+   "pick": {
+    "selection": "1X",
+    "family": "double_chance",
+    "label": "Dupla chance: Atlético Bucaramanga ou empate (1X)",
+    "model_prob": 0.7322,
+    "trend_alignment": 0.909,
+    "confidence": 33,
+    "eligible": true,
+    "odd": 1.34,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "HOME",
+     "family": "1x2",
+     "label": "Vitória do Atlético Bucaramanga",
+     "model_prob": 0.4714,
+     "trend_alignment": 0.909,
+     "confidence": 27,
+     "eligible": true,
+     "odd": 2.25
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.4632,
+     "trend_alignment": 0.2,
+     "confidence": 4,
+     "eligible": false,
+     "odd": 2.13
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.5014,
+     "trend_alignment": 0.2,
+     "confidence": 4,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.5368,
+     "trend_alignment": 0.0,
+     "confidence": 3,
+     "eligible": false,
+     "odd": 1.66
+    }
+   ],
+   "trends": [
+    {
+     "label": "Não venceu nenhum dos últimos 5",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Deportivo Cali",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "winless"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
      "strength": 0.48,
      "favors": "HOME",
-     "team": "Leon",
+     "team": "Atlético Bucaramanga",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Marcou em todos os últimos 5",
+     "strength": 0.3,
+     "favors": "OVER",
+     "team": "Atlético Bucaramanga",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "always_score"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Deportivo Cali",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Atlético Bucaramanga é 4º · Deportivo Cali é 3º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Não venceu nenhum dos últimos 5",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Deportivo Cali",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "winless"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "HOME",
+     "team": "Atlético Bucaramanga",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Deportivo Cali",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    }
+   ],
+   "confidence": 33,
+   "league": {
+    "key": "co_primera",
+    "name": "Liga BetPlay",
+    "country": "Colômbia"
+   },
+   "home_team": {
+    "id": 10224,
+    "name": "Atlético Bucaramanga",
+    "position": 4,
+    "played": 3,
+    "points": 2.0,
+    "record": "0V 2E 1D",
+    "goals_for": 4,
+    "goals_against": 7,
+    "last5": "DLDWW",
+    "recent": [
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Deportivo Cali",
+      "date": "2026-11-27"
+     },
+     {
+      "result": "L",
+      "score": "1-4",
+      "home": false,
+      "opponent": "Millonarios",
+      "date": "2026-11-24"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": true,
+      "opponent": "America de Cali",
+      "date": "2026-11-20"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Fortaleza FC",
+      "date": "2026-11-14"
+     },
+     {
+      "result": "W",
+      "score": "4-0",
+      "home": false,
+      "opponent": "Jaguares de Córdoba",
+      "date": "2026-11-08"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 8639,
+    "name": "Deportivo Cali",
+    "position": 3,
+    "played": 3,
+    "points": 2.0,
+    "record": "0V 2E 1D",
+    "goals_for": 2,
+    "goals_against": 3,
+    "last5": "DLDDD",
+    "recent": [
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Atlético Bucaramanga",
+      "date": "2026-11-27"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": false,
+      "opponent": "America de Cali",
+      "date": "2026-11-25"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": true,
+      "opponent": "Millonarios",
+      "date": "2026-11-21"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": true,
+      "opponent": "Deportes Tolima",
+      "date": "2026-11-14"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": false,
+      "opponent": "America de Cali",
+      "date": "2026-11-08"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-01T20:20:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  },
+  {
+   "id": 4741977,
+   "s365_competition_id": 7,
+   "competition_name": "Premier League",
+   "start_time": "2026-12-01T20:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 24,
+    "name": "Coventry"
+   },
+   "away": {
+    "id": 9,
+    "name": "Ipswich"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.8,
+    "lambda_away": 1.52,
+    "expected_goals": 3.32,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.4463,
+     "DRAW": 0.2271,
+     "AWAY": 0.3265,
+     "1X": 0.6735,
+     "X2": 0.5537,
+     "12": 0.7729,
+     "OVER25": 0.6447,
+     "UNDER25": 0.3553,
+     "BTTS_YES": 0.6521,
+     "BTTS_NO": 0.3479
+    }
+   },
+   "pick": {
+    "selection": "1X",
+    "family": "double_chance",
+    "label": "Dupla chance: Coventry ou empate (1X)",
+    "model_prob": 0.6735,
+    "trend_alignment": 0.277,
+    "confidence": 26,
+    "eligible": true,
+    "odd": 1.45,
+    "low_conviction": true
+   },
+   "alt_markets": [
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.6521,
+     "trend_alignment": 0.827,
+     "confidence": 49,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.6447,
+     "trend_alignment": 0.827,
+     "confidence": 48,
+     "eligible": true,
+     "odd": 1.74
+    },
+    {
+     "selection": "HOME",
+     "family": "1x2",
+     "label": "Vitória do Coventry",
+     "model_prob": 0.4463,
+     "trend_alignment": 0.277,
+     "confidence": 20,
+     "eligible": false,
+     "odd": 2.43
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Ipswich",
+     "model_prob": 0.3265,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 2.78
+    }
+   ],
+   "trends": [
+    {
+     "label": "Não venceu nenhum dos últimos 5",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Ipswich",
      "side": "AWAY",
      "group": "geral",
      "kind": "winless"
@@ -126,831 +638,184 @@
      "label": "Ambos marcaram em 4 dos últimos 5",
      "strength": 0.43,
      "favors": "BTTS_YES",
-     "team": "Leon",
+     "team": "Ipswich",
      "side": "AWAY",
      "group": "geral",
      "kind": "btts"
     },
     {
-     "label": "3ª melhor defesa da liga (1.3 sofridos/jogo)",
-     "strength": 0.36,
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
      "favors": "AWAY",
-     "team": "Leon",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "def_rank"
-    },
-    {
-     "label": "2º melhor ataque da liga (2.2 marcados/jogo)",
-     "strength": 0.32,
-     "favors": "HOME",
-     "team": "Cruz Azul",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "atk_rank"
-    },
-    {
-     "label": "Cruz Azul é 2º · Leon é 7º",
-     "strength": 0.0,
-     "favors": null,
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "positions"
-    },
-    {
-     "label": "Cruz Azul está 5 posições à frente",
-     "strength": 0.357,
-     "favors": "HOME",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "aligned_trends": [
-    {
-     "label": "Venceu 4 dos últimos 5",
-     "strength": 0.65,
-     "favors": "HOME",
-     "team": "Cruz Azul",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "wins"
-    },
-    {
-     "label": "Só venceu 1 dos últimos 5",
-     "strength": 0.48,
-     "favors": "HOME",
-     "team": "Leon",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "winless"
-    },
-    {
-     "label": "2º melhor ataque da liga (2.2 marcados/jogo)",
-     "strength": 0.32,
-     "favors": "HOME",
-     "team": "Cruz Azul",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "atk_rank"
-    },
-    {
-     "label": "Cruz Azul está 5 posições à frente",
-     "strength": 0.357,
-     "favors": "HOME",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "confidence": 72,
-   "league": {
-    "key": "mx_ligamx",
-    "name": "Liga MX",
-    "country": "México"
-   },
-   "home_team": {
-    "id": 1261,
-    "name": "Cruz Azul",
-    "position": 2,
-    "played": 17,
-    "points": 32.0,
-    "record": "10V 2E 5D",
-    "goals_for": 37,
-    "goals_against": 27,
-    "last5": "WLWWW",
-    "recent": [
-     {
-      "result": "W",
-      "score": "4-0",
-      "home": false,
-      "opponent": "Leon",
-      "date": "2026-11-27"
-     },
-     {
-      "result": "L",
-      "score": "0-1",
-      "home": false,
-      "opponent": "Chivas",
-      "date": "2026-11-22"
-     },
-     {
-      "result": "W",
-      "score": "3-2",
-      "home": false,
-      "opponent": "Tigres UANL",
-      "date": "2026-11-08"
-     },
-     {
-      "result": "W",
-      "score": "2-1",
-      "home": true,
-      "opponent": "Leon",
-      "date": "2026-11-02"
-     },
-     {
-      "result": "W",
-      "score": "3-1",
-      "home": false,
-      "opponent": "Queretaro",
-      "date": "2026-10-26"
-     }
-    ]
-   },
-   "away_team": {
-    "id": 9339,
-    "name": "Leon",
-    "position": 7,
-    "played": 17,
-    "points": 26.0,
-    "record": "7V 5E 5D",
-    "goals_for": 25,
-    "goals_against": 22,
-    "last5": "LWDLD",
-    "recent": [
-     {
-      "result": "L",
-      "score": "0-4",
-      "home": true,
-      "opponent": "Cruz Azul",
-      "date": "2026-11-27"
-     },
-     {
-      "result": "W",
-      "score": "2-1",
-      "home": false,
-      "opponent": "Santos Laguna",
-      "date": "2026-11-21"
-     },
-     {
-      "result": "D",
-      "score": "1-1",
-      "home": true,
-      "opponent": "Chivas",
-      "date": "2026-11-09"
-     },
-     {
-      "result": "L",
-      "score": "1-2",
-      "home": false,
-      "opponent": "Cruz Azul",
-      "date": "2026-11-02"
-     },
-     {
-      "result": "D",
-      "score": "1-1",
-      "home": true,
-      "opponent": "Toluca",
-      "date": "2026-10-24"
-     }
-    ]
-   },
-   "kickoff_local": "2026-11-30T00:00:00-03:00",
-   "has_odds": true,
-   "odds_bookmaker": "365Scores",
-   "is_cup": false,
-   "result": "miss",
-   "clear": false,
-   "below_bar": true
-  },
-  {
-   "id": 4732620,
-   "s365_competition_id": 17,
-   "competition_name": "Serie A",
-   "start_time": "2026-11-30T19:45:00+00:00",
-   "status_group": 2,
-   "round": "Round",
-   "home": {
-    "id": 243,
-    "name": "Cagliari"
-   },
-   "away": {
-    "id": 227,
-    "name": "AC Milan"
-   },
-   "home_score": 0.0,
-   "away_score": 1.0,
-   "model": {
-    "lambda_home": 1.08,
-    "lambda_away": 2.07,
-    "expected_goals": 3.16,
-    "sample_factor": 1.0,
-    "probs": {
-     "HOME": 0.1907,
-     "DRAW": 0.2072,
-     "AWAY": 0.6021,
-     "1X": 0.3979,
-     "X2": 0.8093,
-     "12": 0.7928,
-     "OVER25": 0.6107,
-     "UNDER25": 0.3893,
-     "BTTS_YES": 0.5778,
-     "BTTS_NO": 0.4222
-    }
-   },
-   "pick": {
-    "selection": "AWAY",
-    "family": "1x2",
-    "label": "Vitória do AC Milan",
-    "model_prob": 0.6021,
-    "trend_alignment": 1.0,
-    "confidence": 68,
-    "eligible": true,
-    "odd": 1.73,
-    "low_conviction": false
-   },
-   "alt_markets": [
-    {
-     "selection": "X2",
-     "family": "double_chance",
-     "label": "Dupla chance: AC Milan ou empate (X2)",
-     "model_prob": 0.8093,
-     "trend_alignment": 1.0,
-     "confidence": 68,
-     "eligible": true,
-     "odd": 1.2
-    },
-    {
-     "selection": "OVER25",
-     "family": "over_under",
-     "label": "Mais de 2.5 gols",
-     "model_prob": 0.6107,
-     "trend_alignment": 0.322,
-     "confidence": 26,
-     "eligible": true,
-     "odd": 1.91
-    },
-    {
-     "selection": "BTTS_YES",
-     "family": "btts",
-     "label": "Ambos os times marcam",
-     "model_prob": 0.5778,
-     "trend_alignment": 0.322,
-     "confidence": 21,
-     "eligible": false,
-     "odd": null
-    },
-    {
-     "selection": "HOME",
-     "family": "1x2",
-     "label": "Vitória do Cagliari",
-     "model_prob": 0.1907,
-     "trend_alignment": 0.0,
-     "confidence": 0,
-     "eligible": false,
-     "odd": 4.76
-    }
-   ],
-   "trends": [
-    {
-     "label": "4 vitórias seguidas",
-     "strength": 0.75,
-     "favors": "AWAY",
-     "team": "AC Milan",
-     "side": "AWAY",
-     "group": "sequencia",
-     "kind": "win_streak"
-    },
-    {
-     "label": "Venceu 5 dos últimos 6",
-     "strength": 0.667,
-     "favors": "AWAY",
-     "team": "AC Milan",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "wins"
-    },
-    {
-     "label": "Mais de 2.5 gols em 5 dos últimos 6",
-     "strength": 0.483,
-     "favors": "OVER",
-     "team": "AC Milan",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "over"
-    },
-    {
-     "label": "Perdeu 4 dos últimos 5",
-     "strength": 0.61,
-     "favors": "AWAY",
-     "team": "Cagliari",
+     "team": "Coventry",
      "side": "HOME",
      "group": "geral",
      "kind": "losses"
-    },
-    {
-     "label": "Só 1 derrota(s) em 12 jogos no campeonato",
-     "strength": 0.42,
-     "favors": "AWAY",
-     "team": "AC Milan",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "few_losses"
-    },
-    {
-     "label": "3º melhor ataque da liga (2.3 marcados/jogo)",
-     "strength": 0.32,
-     "favors": "AWAY",
-     "team": "AC Milan",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "atk_rank"
-    },
-    {
-     "label": "Cagliari é 10º · AC Milan é 5º",
-     "strength": 0.0,
-     "favors": null,
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "positions"
-    },
-    {
-     "label": "AC Milan está 5 posições à frente",
-     "strength": 0.357,
-     "favors": "AWAY",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "aligned_trends": [
-    {
-     "label": "4 vitórias seguidas",
-     "strength": 0.75,
-     "favors": "AWAY",
-     "team": "AC Milan",
-     "side": "AWAY",
-     "group": "sequencia",
-     "kind": "win_streak"
-    },
-    {
-     "label": "Venceu 5 dos últimos 6",
-     "strength": 0.667,
-     "favors": "AWAY",
-     "team": "AC Milan",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "wins"
-    },
-    {
-     "label": "Perdeu 4 dos últimos 5",
-     "strength": 0.61,
-     "favors": "AWAY",
-     "team": "Cagliari",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Só 1 derrota(s) em 12 jogos no campeonato",
-     "strength": 0.42,
-     "favors": "AWAY",
-     "team": "AC Milan",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "few_losses"
-    },
-    {
-     "label": "3º melhor ataque da liga (2.3 marcados/jogo)",
-     "strength": 0.32,
-     "favors": "AWAY",
-     "team": "AC Milan",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "atk_rank"
-    },
-    {
-     "label": "AC Milan está 5 posições à frente",
-     "strength": 0.357,
-     "favors": "AWAY",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "confidence": 68,
-   "league": {
-    "key": "serie_a_ita",
-    "name": "Serie A",
-    "country": "Itália"
-   },
-   "home_team": {
-    "id": 243,
-    "name": "Cagliari",
-    "position": 10,
-    "played": 12,
-    "points": 16.0,
-    "record": "5V 1E 6D",
-    "goals_for": 10,
-    "goals_against": 17,
-    "last5": "LWLLL",
-    "recent": [
-     {
-      "result": "L",
-      "score": "0-2",
-      "home": false,
-      "opponent": "Como",
-      "date": "2026-11-21"
-     },
-     {
-      "result": "W",
-      "score": "1-0",
-      "home": true,
-      "opponent": "Frosinone",
-      "date": "2026-11-07"
-     },
-     {
-      "result": "L",
-      "score": "1-2",
-      "home": false,
-      "opponent": "Lazio",
-      "date": "2026-11-01"
-     },
-     {
-      "result": "L",
-      "score": "2-4",
-      "home": false,
-      "opponent": "AS Roma",
-      "date": "2026-10-27"
-     },
-     {
-      "result": "L",
-      "score": "0-2",
-      "home": true,
-      "opponent": "Bologna",
-      "date": "2026-10-24"
-     }
-    ]
-   },
-   "away_team": {
-    "id": 227,
-    "name": "AC Milan",
-    "position": 5,
-    "played": 12,
-    "points": 27.0,
-    "record": "8V 3E 1D",
-    "goals_for": 28,
-    "goals_against": 14,
-    "last5": "WWWWL",
-    "recent": [
-     {
-      "result": "W",
-      "score": "4-2",
-      "home": false,
-      "opponent": "Olympiacos",
-      "date": "2026-11-26"
-     },
-     {
-      "result": "W",
-      "score": "5-1",
-      "home": true,
-      "opponent": "Frosinone",
-      "date": "2026-11-22"
-     },
-     {
-      "result": "W",
-      "score": "2-1",
-      "home": false,
-      "opponent": "Genoa",
-      "date": "2026-11-08"
-     },
-     {
-      "result": "W",
-      "score": "3-1",
-      "home": true,
-      "opponent": "Inter Milan",
-      "date": "2026-10-31"
-     },
-     {
-      "result": "L",
-      "score": "2-4",
-      "home": true,
-      "opponent": "Bologna",
-      "date": "2026-10-28"
-     }
-    ]
-   },
-   "kickoff_local": "2026-11-30T16:45:00-03:00",
-   "has_odds": true,
-   "odds_bookmaker": "365Scores",
-   "is_cup": false,
-   "result": "hit",
-   "clear": false,
-   "below_bar": true
-  },
-  {
-   "id": 4748642,
-   "s365_competition_id": 129,
-   "competition_name": "Premier League",
-   "start_time": "2026-11-30T11:00:00+00:00",
-   "status_group": 2,
-   "round": "Round",
-   "home": {
-    "id": 76458,
-    "name": "Kudrivka"
-   },
-   "away": {
-    "id": 48815,
-    "name": "Kharkiv"
-   },
-   "home_score": 2.0,
-   "away_score": 2.0,
-   "model": {
-    "lambda_home": 1.14,
-    "lambda_away": 2.13,
-    "expected_goals": 3.27,
-    "sample_factor": 1.0,
-    "probs": {
-     "HOME": 0.1957,
-     "DRAW": 0.2039,
-     "AWAY": 0.6004,
-     "1X": 0.3996,
-     "X2": 0.8043,
-     "12": 0.7961,
-     "OVER25": 0.6344,
-     "UNDER25": 0.3656,
-     "BTTS_YES": 0.5991,
-     "BTTS_NO": 0.4009
-    }
-   },
-   "pick": {
-    "selection": "AWAY",
-    "family": "1x2",
-    "label": "Vitória do Kharkiv",
-    "model_prob": 0.6004,
-    "trend_alignment": 1.0,
-    "confidence": 67,
-    "eligible": true,
-    "odd": 1.26,
-    "low_conviction": false
-   },
-   "alt_markets": [
-    {
-     "selection": "X2",
-     "family": "double_chance",
-     "label": "Dupla chance: Kharkiv ou empate (X2)",
-     "model_prob": 0.8043,
-     "trend_alignment": 1.0,
-     "confidence": 67,
-     "eligible": true,
-     "odd": 1.07
-    },
-    {
-     "selection": "OVER25",
-     "family": "over_under",
-     "label": "Mais de 2.5 gols",
-     "model_prob": 0.6344,
-     "trend_alignment": 0.84,
-     "confidence": 47,
-     "eligible": true,
-     "odd": 1.58
-    },
-    {
-     "selection": "BTTS_YES",
-     "family": "btts",
-     "label": "Ambos os times marcam",
-     "model_prob": 0.5991,
-     "trend_alignment": 0.84,
-     "confidence": 42,
-     "eligible": false,
-     "odd": null
-    },
-    {
-     "selection": "HOME",
-     "family": "1x2",
-     "label": "Vitória do Kudrivka",
-     "model_prob": 0.1957,
-     "trend_alignment": 0.0,
-     "confidence": 0,
-     "eligible": false,
-     "odd": 9.0
-    }
-   ],
-   "trends": [
-    {
-     "label": "Venceu 4 dos últimos 5",
-     "strength": 0.65,
-     "favors": "AWAY",
-     "team": "Kharkiv",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "wins"
     },
     {
      "label": "Mais de 2.5 gols em 4 dos últimos 5",
      "strength": 0.47,
      "favors": "OVER",
-     "team": "Kharkiv",
-     "side": "AWAY",
+     "team": "Coventry",
+     "side": "HOME",
      "group": "geral",
      "kind": "over"
     },
     {
-     "label": "Venceu 3 dos últimos 4 fora de casa",
-     "strength": 0.625,
-     "favors": "AWAY",
-     "team": "Kharkiv",
-     "side": "AWAY",
-     "group": "casa_fora",
-     "kind": "wins"
-    },
-    {
-     "label": "Mais de 2.5 gols em 3 dos últimos 4 fora de casa",
-     "strength": 0.45,
-     "favors": "OVER",
-     "team": "Kharkiv",
-     "side": "AWAY",
-     "group": "casa_fora",
-     "kind": "over"
-    },
-    {
-     "label": "Pior defesa da liga (2.2 sofridos/jogo)",
+     "label": "Pior defesa da liga (2.0 sofridos/jogo)",
      "strength": 0.34,
      "favors": "OVER",
-     "team": "Kudrivka",
+     "team": "Coventry",
      "side": "HOME",
      "group": "temporada",
      "kind": "def_bottom"
     },
     {
-     "label": "2º melhor ataque da liga (1.9 marcados/jogo)",
-     "strength": 0.32,
-     "favors": "AWAY",
-     "team": "Kharkiv",
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Ipswich",
      "side": "AWAY",
-     "group": "temporada",
-     "kind": "atk_rank"
+     "group": "sequencia",
+     "kind": "winless_streak"
     },
     {
-     "label": "Kudrivka é 13º · Kharkiv é 4º",
+     "label": "Coventry é 16º · Ipswich é 15º",
      "strength": 0.0,
      "favors": null,
      "team": null,
      "side": null,
      "group": "confronto",
      "kind": "positions"
-    },
-    {
-     "label": "Kharkiv está 9 posições à frente",
-     "strength": 0.643,
-     "favors": "AWAY",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
     }
    ],
    "aligned_trends": [
     {
-     "label": "Venceu 4 dos últimos 5",
-     "strength": 0.65,
-     "favors": "AWAY",
-     "team": "Kharkiv",
+     "label": "Não venceu nenhum dos últimos 5",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Ipswich",
      "side": "AWAY",
      "group": "geral",
-     "kind": "wins"
+     "kind": "winless"
     },
     {
-     "label": "Venceu 3 dos últimos 4 fora de casa",
-     "strength": 0.625,
-     "favors": "AWAY",
-     "team": "Kharkiv",
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Ipswich",
      "side": "AWAY",
-     "group": "casa_fora",
-     "kind": "wins"
-    },
-    {
-     "label": "2º melhor ataque da liga (1.9 marcados/jogo)",
-     "strength": 0.32,
-     "favors": "AWAY",
-     "team": "Kharkiv",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "atk_rank"
-    },
-    {
-     "label": "Kharkiv está 9 posições à frente",
-     "strength": 0.643,
-     "favors": "AWAY",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
+     "group": "sequencia",
+     "kind": "winless_streak"
     }
    ],
-   "confidence": 67,
+   "confidence": 26,
    "league": {
-    "key": "ukraine",
+    "key": "epl",
     "name": "Premier League",
-    "country": "Ucrânia"
+    "country": "Inglaterra"
    },
    "home_team": {
-    "id": 76458,
-    "name": "Kudrivka",
-    "position": 13,
-    "played": 13,
-    "points": 11.0,
-    "record": "3V 2E 8D",
+    "id": 24,
+    "name": "Coventry",
+    "position": 16,
+    "played": 12,
+    "points": 12.0,
+    "record": "4V 0E 8D",
     "goals_for": 13,
-    "goals_against": 29,
-    "last5": "WWLLW",
+    "goals_against": 24,
+    "last5": "LWLWL",
     "recent": [
      {
-      "result": "W",
-      "score": "1-0",
-      "home": false,
-      "opponent": "Kryvbas",
-      "date": "2026-11-21"
-     },
-     {
-      "result": "W",
-      "score": "1-0",
-      "home": true,
-      "opponent": "Chornomorets Odesa",
-      "date": "2026-11-07"
-     },
-     {
       "result": "L",
-      "score": "0-5",
+      "score": "0-3",
       "home": false,
-      "opponent": "Karpaty Lviv",
-      "date": "2026-11-02"
+      "opponent": "Leeds United",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "W",
+      "score": "3-2",
+      "home": true,
+      "opponent": "Crystal Palace",
+      "date": "2026-11-21"
      },
      {
       "result": "L",
       "score": "1-3",
       "home": false,
-      "opponent": "Dynamo Kyiv",
-      "date": "2026-10-23"
+      "opponent": "Everton",
+      "date": "2026-11-06"
      },
      {
       "result": "W",
-      "score": "4-1",
+      "score": "3-1",
       "home": true,
-      "opponent": "Bukovyna",
-      "date": "2026-10-17"
+      "opponent": "Sunderland",
+      "date": "2026-10-31"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": true,
+      "opponent": "Fulham",
+      "date": "2026-10-24"
      }
     ]
    },
    "away_team": {
-    "id": 48815,
-    "name": "Kharkiv",
-    "position": 4,
-    "played": 11,
-    "points": 24.0,
-    "record": "8V 0E 3D",
-    "goals_for": 21,
-    "goals_against": 9,
-    "last5": "WLWWW",
+    "id": 9,
+    "name": "Ipswich",
+    "position": 15,
+    "played": 12,
+    "points": 12.0,
+    "record": "3V 3E 6D",
+    "goals_for": 17,
+    "goals_against": 24,
+    "last5": "DLLDD",
     "recent": [
      {
-      "result": "W",
-      "score": "2-0",
+      "result": "D",
+      "score": "2-2",
+      "home": true,
+      "opponent": "Aston Villa",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
       "home": false,
-      "opponent": "Kryvbas",
-      "date": "2026-11-25"
+      "opponent": "Tottenham",
+      "date": "2026-11-21"
      },
      {
       "result": "L",
       "score": "1-2",
-      "home": false,
-      "opponent": "Kolos Kovalivka",
-      "date": "2026-11-21"
-     },
-     {
-      "result": "W",
-      "score": "2-1",
-      "home": false,
-      "opponent": "Epicentr",
-      "date": "2026-10-24"
-     },
-     {
-      "result": "W",
-      "score": "2-1",
       "home": true,
-      "opponent": "Livyi Bereh",
-      "date": "2026-10-19"
+      "opponent": "Bournemouth",
+      "date": "2026-11-08"
      },
      {
-      "result": "W",
-      "score": "2-1",
+      "result": "D",
+      "score": "2-2",
       "home": false,
-      "opponent": "Chornomorets Odesa",
-      "date": "2026-10-10"
+      "opponent": "Hull City",
+      "date": "2026-10-31"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Nottingham Forest",
+      "date": "2026-10-23"
      }
     ]
    },
-   "kickoff_local": "2026-11-30T08:00:00-03:00",
+   "kickoff_local": "2026-12-01T17:00:00-03:00",
    "has_odds": true,
    "odds_bookmaker": "365Scores",
    "is_cup": false,
-   "result": "miss",
+   "result": "pending",
    "clear": false,
    "below_bar": true
   }

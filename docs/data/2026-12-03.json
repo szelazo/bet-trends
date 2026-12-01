@@ -1,0 +1,895 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-01T06:16:18.127038-03:00",
+ "version": "0.1.0",
+ "count": 3,
+ "clear_count": 0,
+ "day_total": 17,
+ "games": [
+  {
+   "id": 4789419,
+   "s365_competition_id": 649,
+   "competition_name": "Saudi League",
+   "start_time": "2026-12-03T17:30:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 5457,
+    "name": "Al Hilal Riyadh"
+   },
+   "away": {
+    "id": 13801,
+    "name": "Diriyah"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 2.27,
+    "lambda_away": 0.72,
+    "expected_goals": 2.99,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.7251,
+     "DRAW": 0.1726,
+     "AWAY": 0.1023,
+     "1X": 0.8977,
+     "X2": 0.2749,
+     "12": 0.8274,
+     "OVER25": 0.5753,
+     "UNDER25": 0.4247,
+     "BTTS_YES": 0.4608,
+     "BTTS_NO": 0.5392
+    }
+   },
+   "pick": {
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do Al Hilal Riyadh",
+    "model_prob": 0.7251,
+    "trend_alignment": 1.0,
+    "confidence": 80,
+    "eligible": true,
+    "odd": 1.26,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: Al Hilal Riyadh ou empate (1X)",
+     "model_prob": 0.8977,
+     "trend_alignment": 1.0,
+     "confidence": 80,
+     "eligible": true,
+     "odd": 1.07
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.5753,
+     "trend_alignment": 0.2,
+     "confidence": 17,
+     "eligible": false,
+     "odd": 1.84
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.4608,
+     "trend_alignment": 0.2,
+     "confidence": 7,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.5392,
+     "trend_alignment": 0.0,
+     "confidence": 5,
+     "eligible": false,
+     "odd": null
+    }
+   ],
+   "trends": [
+    {
+     "label": "5 vitórias seguidas",
+     "strength": 1.0,
+     "favors": "HOME",
+     "team": "Al Hilal Riyadh",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "win_streak"
+    },
+    {
+     "label": "Venceu 5 dos últimos 5",
+     "strength": 0.75,
+     "favors": "HOME",
+     "team": "Al Hilal Riyadh",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Marcou em todos os últimos 5",
+     "strength": 0.3,
+     "favors": "OVER",
+     "team": "Al Hilal Riyadh",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "always_score"
+    },
+    {
+     "label": "Melhor defesa da liga (0.8 sofridos/jogo)",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Al Hilal Riyadh",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Melhor ataque da liga (2.9 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "HOME",
+     "team": "Al Hilal Riyadh",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Só 1 derrota(s) em 12 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "HOME",
+     "team": "Al Hilal Riyadh",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "Só venceu 1 dos últimos 5",
+     "strength": 0.48,
+     "favors": "HOME",
+     "team": "Diriyah",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "winless"
+    },
+    {
+     "label": "Al Hilal Riyadh é 1º · Diriyah é 9º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Al Hilal Riyadh está 8 posições à frente",
+     "strength": 0.571,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "5 vitórias seguidas",
+     "strength": 1.0,
+     "favors": "HOME",
+     "team": "Al Hilal Riyadh",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "win_streak"
+    },
+    {
+     "label": "Venceu 5 dos últimos 5",
+     "strength": 0.75,
+     "favors": "HOME",
+     "team": "Al Hilal Riyadh",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Melhor defesa da liga (0.8 sofridos/jogo)",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Al Hilal Riyadh",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Melhor ataque da liga (2.9 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "HOME",
+     "team": "Al Hilal Riyadh",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Só 1 derrota(s) em 12 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "HOME",
+     "team": "Al Hilal Riyadh",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "Só venceu 1 dos últimos 5",
+     "strength": 0.48,
+     "favors": "HOME",
+     "team": "Diriyah",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "winless"
+    },
+    {
+     "label": "Al Hilal Riyadh está 8 posições à frente",
+     "strength": 0.571,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 80,
+   "league": {
+    "key": "saudi",
+    "name": "Saudi Pro League",
+    "country": "Arábia Saudita"
+   },
+   "home_team": {
+    "id": 5457,
+    "name": "Al Hilal Riyadh",
+    "position": 1,
+    "played": 12,
+    "points": 33.0,
+    "record": "11V 0E 1D",
+    "goals_for": 35,
+    "goals_against": 10,
+    "last5": "WWWWW",
+    "recent": [
+     {
+      "result": "W",
+      "score": "3-1",
+      "home": false,
+      "opponent": "Al Ettifaq",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Al Fateh",
+      "date": "2026-10-31"
+     },
+     {
+      "result": "W",
+      "score": "3-2",
+      "home": false,
+      "opponent": "Qadisiya",
+      "date": "2026-10-23"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Al Hazm",
+      "date": "2026-10-19"
+     },
+     {
+      "result": "W",
+      "score": "3-2",
+      "home": true,
+      "opponent": "Ittihad Jeddah",
+      "date": "2026-10-10"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 13801,
+    "name": "Diriyah",
+    "position": 9,
+    "played": 13,
+    "points": 16.0,
+    "record": "4V 4E 5D",
+    "goals_for": 12,
+    "goals_against": 15,
+    "last5": "DLLWD",
+    "recent": [
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": false,
+      "opponent": "Al Faysaly",
+      "date": "2026-11-26"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": true,
+      "opponent": "NEOM SC",
+      "date": "2026-10-30"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": false,
+      "opponent": "Ittihad Jeddah",
+      "date": "2026-10-23"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Al Riyadh SC",
+      "date": "2026-10-20"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Al Taawoun",
+      "date": "2026-10-17"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-03T14:30:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  },
+  {
+   "id": 4789413,
+   "s365_competition_id": 649,
+   "competition_name": "Saudi League",
+   "start_time": "2026-12-03T14:40:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 8945,
+    "name": "Al Shabab Riyadh"
+   },
+   "away": {
+    "id": 8943,
+    "name": "Al Ettifaq"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 2.41,
+    "lambda_away": 1.01,
+    "expected_goals": 3.41,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.6821,
+     "DRAW": 0.1765,
+     "AWAY": 0.1414,
+     "1X": 0.8586,
+     "X2": 0.3179,
+     "12": 0.8235,
+     "OVER25": 0.6627,
+     "UNDER25": 0.3373,
+     "BTTS_YES": 0.5779,
+     "BTTS_NO": 0.4221
+    }
+   },
+   "pick": {
+    "selection": "1X",
+    "family": "double_chance",
+    "label": "Dupla chance: Al Shabab Riyadh ou empate (1X)",
+    "model_prob": 0.8586,
+    "trend_alignment": 0.767,
+    "confidence": 67,
+    "eligible": true,
+    "odd": 1.29,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "HOME",
+     "family": "1x2",
+     "label": "Vitória do Al Shabab Riyadh",
+     "model_prob": 0.6821,
+     "trend_alignment": 0.767,
+     "confidence": 61,
+     "eligible": true,
+     "odd": 1.84
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.6627,
+     "trend_alignment": 0.513,
+     "confidence": 39,
+     "eligible": true,
+     "odd": 1.58
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.5779,
+     "trend_alignment": 0.513,
+     "confidence": 28,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Al Ettifaq",
+     "model_prob": 0.1414,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 3.61
+    }
+   ],
+   "trends": [
+    {
+     "label": "Venceu 4 dos últimos 5",
+     "strength": 0.65,
+     "favors": "HOME",
+     "team": "Al Shabab Riyadh",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Mais de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "OVER",
+     "team": "Al Shabab Riyadh",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "over"
+    },
+    {
+     "label": "3 vitórias seguidas",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Al Shabab Riyadh",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "win_streak"
+    },
+    {
+     "label": "Marcou em todos os últimos 5",
+     "strength": 0.3,
+     "favors": "OVER",
+     "team": "Al Ettifaq",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "always_score"
+    },
+    {
+     "label": "Al Shabab Riyadh é 8º · Al Ettifaq é 7º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Venceu 4 dos últimos 5",
+     "strength": 0.65,
+     "favors": "HOME",
+     "team": "Al Shabab Riyadh",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "3 vitórias seguidas",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Al Shabab Riyadh",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "win_streak"
+    }
+   ],
+   "confidence": 67,
+   "league": {
+    "key": "saudi",
+    "name": "Saudi Pro League",
+    "country": "Arábia Saudita"
+   },
+   "home_team": {
+    "id": 8945,
+    "name": "Al Shabab Riyadh",
+    "position": 8,
+    "played": 12,
+    "points": 17.0,
+    "record": "4V 5E 3D",
+    "goals_for": 21,
+    "goals_against": 15,
+    "last5": "WWWDW",
+    "recent": [
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": false,
+      "opponent": "Abha Club",
+      "date": "2026-11-26"
+     },
+     {
+      "result": "W",
+      "score": "6-1",
+      "home": true,
+      "opponent": "Al Ahli Jeddah",
+      "date": "2026-10-30"
+     },
+     {
+      "result": "W",
+      "score": "3-1",
+      "home": false,
+      "opponent": "Al Fateh",
+      "date": "2026-10-22"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": true,
+      "opponent": "Al Faysaly",
+      "date": "2026-10-19"
+     },
+     {
+      "result": "W",
+      "score": "3-0",
+      "home": true,
+      "opponent": "Al Taawoun",
+      "date": "2026-10-11"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 8943,
+    "name": "Al Ettifaq",
+    "position": 7,
+    "played": 13,
+    "points": 19.0,
+    "record": "5V 4E 4D",
+    "goals_for": 19,
+    "goals_against": 20,
+    "last5": "LDWLW",
+    "recent": [
+     {
+      "result": "L",
+      "score": "1-3",
+      "home": true,
+      "opponent": "Al Hilal Riyadh",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Al Taawoun",
+      "date": "2026-10-31"
+     },
+     {
+      "result": "W",
+      "score": "3-0",
+      "home": false,
+      "opponent": "Al-Kholood",
+      "date": "2026-10-24"
+     },
+     {
+      "result": "L",
+      "score": "1-4",
+      "home": true,
+      "opponent": "Ittihad Jeddah",
+      "date": "2026-10-20"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": false,
+      "opponent": "NEOM SC",
+      "date": "2026-10-17"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-03T11:40:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  },
+  {
+   "id": 4741972,
+   "s365_competition_id": 7,
+   "competition_name": "Premier League",
+   "start_time": "2026-12-03T20:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 114,
+    "name": "Tottenham"
+   },
+   "away": {
+    "id": 120,
+    "name": "Fulham"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.36,
+    "lambda_away": 0.7,
+    "expected_goals": 2.05,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.5275,
+     "DRAW": 0.2812,
+     "AWAY": 0.1912,
+     "1X": 0.8088,
+     "X2": 0.4725,
+     "12": 0.7188,
+     "OVER25": 0.3378,
+     "UNDER25": 0.6622,
+     "BTTS_YES": 0.3722,
+     "BTTS_NO": 0.6278
+    }
+   },
+   "pick": {
+    "selection": "1X",
+    "family": "double_chance",
+    "label": "Dupla chance: Tottenham ou empate (1X)",
+    "model_prob": 0.8088,
+    "trend_alignment": 0.574,
+    "confidence": 54,
+    "eligible": true,
+    "odd": 1.18,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.6622,
+     "trend_alignment": 0.68,
+     "confidence": 45,
+     "eligible": true,
+     "odd": 2.1
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.6278,
+     "trend_alignment": 0.68,
+     "confidence": 40,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "HOME",
+     "family": "1x2",
+     "label": "Vitória do Tottenham",
+     "model_prob": 0.5275,
+     "trend_alignment": 0.574,
+     "confidence": 39,
+     "eligible": true,
+     "odd": 1.73
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Fulham",
+     "model_prob": 0.1912,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 5.0
+    }
+   ],
+   "trends": [
+    {
+     "label": "Venceu 4 dos últimos 5",
+     "strength": 0.65,
+     "favors": "HOME",
+     "team": "Tottenham",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Menos de 2.5 gols em 5 dos últimos 5",
+     "strength": 0.55,
+     "favors": "UNDER",
+     "team": "Tottenham",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "under"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "Fulham",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Menos de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "UNDER",
+     "team": "Fulham",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "under"
+    },
+    {
+     "label": "Tottenham é 8º · Fulham é 17º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Tottenham está 9 posições à frente",
+     "strength": 0.643,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Venceu 4 dos últimos 5",
+     "strength": 0.65,
+     "favors": "HOME",
+     "team": "Tottenham",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Tottenham está 9 posições à frente",
+     "strength": 0.643,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 54,
+   "league": {
+    "key": "epl",
+    "name": "Premier League",
+    "country": "Inglaterra"
+   },
+   "home_team": {
+    "id": 114,
+    "name": "Tottenham",
+    "position": 8,
+    "played": 12,
+    "points": 18.0,
+    "record": "5V 3E 4D",
+    "goals_for": 14,
+    "goals_against": 11,
+    "last5": "WWLWW",
+    "recent": [
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": false,
+      "opponent": "Sunderland",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Ipswich",
+      "date": "2026-11-21"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": false,
+      "opponent": "Leeds United",
+      "date": "2026-11-07"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Crystal Palace",
+      "date": "2026-10-31"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": false,
+      "opponent": "Chelsea",
+      "date": "2026-10-24"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 120,
+    "name": "Fulham",
+    "position": 17,
+    "played": 12,
+    "points": 11.0,
+    "record": "2V 5E 5D",
+    "goals_for": 12,
+    "goals_against": 15,
+    "last5": "LDDDW",
+    "recent": [
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": true,
+      "opponent": "Bournemouth",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Manchester City",
+      "date": "2026-11-21"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Newcastle United",
+      "date": "2026-11-07"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Aston Villa",
+      "date": "2026-10-31"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": false,
+      "opponent": "Coventry",
+      "date": "2026-10-24"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-03T17:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  }
+ ]
+}
