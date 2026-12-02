@@ -1,11 +1,293 @@
 {
  "date": "2026-12-03",
- "generated_at": "2026-12-01T06:16:18.127038-03:00",
+ "generated_at": "2026-12-02T05:41:35.313967-03:00",
  "version": "0.1.0",
  "count": 3,
- "clear_count": 0,
- "day_total": 17,
+ "clear_count": 1,
+ "day_total": 16,
  "games": [
+  {
+   "id": 4844734,
+   "s365_competition_id": 20,
+   "competition_name": "Coppa Italia - Round of 16",
+   "start_time": "2026-12-03T20:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 226,
+    "name": "Juventus"
+   },
+   "away": {
+    "id": 266,
+    "name": "Sassuolo"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 2.57,
+    "lambda_away": 0.91,
+    "expected_goals": 3.48,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.7297,
+     "DRAW": 0.1583,
+     "AWAY": 0.1119,
+     "1X": 0.8881,
+     "X2": 0.2703,
+     "12": 0.8417,
+     "OVER25": 0.6756,
+     "UNDER25": 0.3244,
+     "BTTS_YES": 0.5534,
+     "BTTS_NO": 0.4466
+    }
+   },
+   "pick": {
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do Juventus",
+    "model_prob": 0.7297,
+    "trend_alignment": 1.0,
+    "confidence": 79,
+    "eligible": true,
+    "odd": 1.28,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: Juventus ou empate (1X)",
+     "model_prob": 0.8881,
+     "trend_alignment": 1.0,
+     "confidence": 79,
+     "eligible": true,
+     "odd": 1.06
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.6756,
+     "trend_alignment": 0.0,
+     "confidence": 23,
+     "eligible": true,
+     "odd": 2.27
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.5534,
+     "trend_alignment": 0.0,
+     "confidence": 7,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Sassuolo",
+     "model_prob": 0.1119,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 10.0
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "HOME",
+     "team": "Sassuolo",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Não marcou em 3 dos últimos 5",
+     "strength": 0.38,
+     "favors": "HOME",
+     "team": "Sassuolo",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "no_score"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Sassuolo",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Juventus é 7º · Sassuolo é 18º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Juventus está 11 posições à frente",
+     "strength": 0.786,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "HOME",
+     "team": "Sassuolo",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Não marcou em 3 dos últimos 5",
+     "strength": 0.38,
+     "favors": "HOME",
+     "team": "Sassuolo",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "no_score"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Sassuolo",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Juventus está 11 posições à frente",
+     "strength": 0.786,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 79,
+   "league": {
+    "key": "coppa_ita",
+    "name": "Coppa Italia",
+    "country": "Itália"
+   },
+   "home_team": {
+    "id": 226,
+    "name": "Juventus",
+    "position": 7,
+    "played": 13,
+    "points": 21.0,
+    "record": "6V 3E 4D",
+    "goals_for": 19,
+    "goals_against": 15,
+    "last5": "LWWDW",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-3",
+      "home": false,
+      "opponent": "Como",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "W",
+      "score": "4-1",
+      "home": true,
+      "opponent": "Omonia",
+      "date": "2026-11-26"
+     },
+     {
+      "result": "W",
+      "score": "4-0",
+      "home": true,
+      "opponent": "Venezia",
+      "date": "2026-11-22"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": false,
+      "opponent": "Fiorentina",
+      "date": "2026-11-08"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Napoli",
+      "date": "2026-11-01"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 266,
+    "name": "Sassuolo",
+    "position": 18,
+    "played": 13,
+    "points": 9.0,
+    "record": "2V 3E 8D",
+    "goals_for": 16,
+    "goals_against": 31,
+    "last5": "DLLLL",
+    "recent": [
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": true,
+      "opponent": "Napoli",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": true,
+      "opponent": "Genoa",
+      "date": "2026-11-22"
+     },
+     {
+      "result": "L",
+      "score": "0-3",
+      "home": false,
+      "opponent": "AS Roma",
+      "date": "2026-11-07"
+     },
+     {
+      "result": "L",
+      "score": "2-4",
+      "home": true,
+      "opponent": "Fiorentina",
+      "date": "2026-11-02"
+     },
+     {
+      "result": "L",
+      "score": "2-6",
+      "home": true,
+      "opponent": "Lazio",
+      "date": "2026-10-27"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-03T17:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": true,
+   "result": "pending",
+   "clear": true
+  },
   {
    "id": 4789419,
    "s365_competition_id": 649,
@@ -610,280 +892,6 @@
     ]
    },
    "kickoff_local": "2026-12-03T11:40:00-03:00",
-   "has_odds": true,
-   "odds_bookmaker": "365Scores",
-   "is_cup": false,
-   "result": "pending",
-   "clear": false,
-   "below_bar": true
-  },
-  {
-   "id": 4741972,
-   "s365_competition_id": 7,
-   "competition_name": "Premier League",
-   "start_time": "2026-12-03T20:00:00+00:00",
-   "status_group": 2,
-   "round": "Round",
-   "home": {
-    "id": 114,
-    "name": "Tottenham"
-   },
-   "away": {
-    "id": 120,
-    "name": "Fulham"
-   },
-   "home_score": -1.0,
-   "away_score": -1.0,
-   "model": {
-    "lambda_home": 1.36,
-    "lambda_away": 0.7,
-    "expected_goals": 2.05,
-    "sample_factor": 1.0,
-    "probs": {
-     "HOME": 0.5275,
-     "DRAW": 0.2812,
-     "AWAY": 0.1912,
-     "1X": 0.8088,
-     "X2": 0.4725,
-     "12": 0.7188,
-     "OVER25": 0.3378,
-     "UNDER25": 0.6622,
-     "BTTS_YES": 0.3722,
-     "BTTS_NO": 0.6278
-    }
-   },
-   "pick": {
-    "selection": "1X",
-    "family": "double_chance",
-    "label": "Dupla chance: Tottenham ou empate (1X)",
-    "model_prob": 0.8088,
-    "trend_alignment": 0.574,
-    "confidence": 54,
-    "eligible": true,
-    "odd": 1.18,
-    "low_conviction": false
-   },
-   "alt_markets": [
-    {
-     "selection": "UNDER25",
-     "family": "over_under",
-     "label": "Menos de 2.5 gols",
-     "model_prob": 0.6622,
-     "trend_alignment": 0.68,
-     "confidence": 45,
-     "eligible": true,
-     "odd": 2.1
-    },
-    {
-     "selection": "BTTS_NO",
-     "family": "btts",
-     "label": "Ambos marcam: não",
-     "model_prob": 0.6278,
-     "trend_alignment": 0.68,
-     "confidence": 40,
-     "eligible": true,
-     "odd": null
-    },
-    {
-     "selection": "HOME",
-     "family": "1x2",
-     "label": "Vitória do Tottenham",
-     "model_prob": 0.5275,
-     "trend_alignment": 0.574,
-     "confidence": 39,
-     "eligible": true,
-     "odd": 1.73
-    },
-    {
-     "selection": "AWAY",
-     "family": "1x2",
-     "label": "Vitória do Fulham",
-     "model_prob": 0.1912,
-     "trend_alignment": 0.0,
-     "confidence": 0,
-     "eligible": false,
-     "odd": 5.0
-    }
-   ],
-   "trends": [
-    {
-     "label": "Venceu 4 dos últimos 5",
-     "strength": 0.65,
-     "favors": "HOME",
-     "team": "Tottenham",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "wins"
-    },
-    {
-     "label": "Menos de 2.5 gols em 5 dos últimos 5",
-     "strength": 0.55,
-     "favors": "UNDER",
-     "team": "Tottenham",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "under"
-    },
-    {
-     "label": "Invicto em 4 dos últimos 5",
-     "strength": 0.48,
-     "favors": "AWAY",
-     "team": "Fulham",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "unbeaten"
-    },
-    {
-     "label": "Menos de 2.5 gols em 4 dos últimos 5",
-     "strength": 0.47,
-     "favors": "UNDER",
-     "team": "Fulham",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "under"
-    },
-    {
-     "label": "Tottenham é 8º · Fulham é 17º",
-     "strength": 0.0,
-     "favors": null,
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "positions"
-    },
-    {
-     "label": "Tottenham está 9 posições à frente",
-     "strength": 0.643,
-     "favors": "HOME",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "aligned_trends": [
-    {
-     "label": "Venceu 4 dos últimos 5",
-     "strength": 0.65,
-     "favors": "HOME",
-     "team": "Tottenham",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "wins"
-    },
-    {
-     "label": "Tottenham está 9 posições à frente",
-     "strength": 0.643,
-     "favors": "HOME",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "confidence": 54,
-   "league": {
-    "key": "epl",
-    "name": "Premier League",
-    "country": "Inglaterra"
-   },
-   "home_team": {
-    "id": 114,
-    "name": "Tottenham",
-    "position": 8,
-    "played": 12,
-    "points": 18.0,
-    "record": "5V 3E 4D",
-    "goals_for": 14,
-    "goals_against": 11,
-    "last5": "WWLWW",
-    "recent": [
-     {
-      "result": "W",
-      "score": "2-0",
-      "home": false,
-      "opponent": "Sunderland",
-      "date": "2026-11-29"
-     },
-     {
-      "result": "W",
-      "score": "2-0",
-      "home": true,
-      "opponent": "Ipswich",
-      "date": "2026-11-21"
-     },
-     {
-      "result": "L",
-      "score": "0-1",
-      "home": false,
-      "opponent": "Leeds United",
-      "date": "2026-11-07"
-     },
-     {
-      "result": "W",
-      "score": "2-0",
-      "home": true,
-      "opponent": "Crystal Palace",
-      "date": "2026-10-31"
-     },
-     {
-      "result": "W",
-      "score": "2-0",
-      "home": false,
-      "opponent": "Chelsea",
-      "date": "2026-10-24"
-     }
-    ]
-   },
-   "away_team": {
-    "id": 120,
-    "name": "Fulham",
-    "position": 17,
-    "played": 12,
-    "points": 11.0,
-    "record": "2V 5E 5D",
-    "goals_for": 12,
-    "goals_against": 15,
-    "last5": "LDDDW",
-    "recent": [
-     {
-      "result": "L",
-      "score": "1-2",
-      "home": true,
-      "opponent": "Bournemouth",
-      "date": "2026-11-29"
-     },
-     {
-      "result": "D",
-      "score": "1-1",
-      "home": false,
-      "opponent": "Manchester City",
-      "date": "2026-11-21"
-     },
-     {
-      "result": "D",
-      "score": "1-1",
-      "home": true,
-      "opponent": "Newcastle United",
-      "date": "2026-11-07"
-     },
-     {
-      "result": "D",
-      "score": "1-1",
-      "home": false,
-      "opponent": "Aston Villa",
-      "date": "2026-10-31"
-     },
-     {
-      "result": "W",
-      "score": "1-0",
-      "home": false,
-      "opponent": "Coventry",
-      "date": "2026-10-24"
-     }
-    ]
-   },
-   "kickoff_local": "2026-12-03T17:00:00-03:00",
    "has_odds": true,
    "odds_bookmaker": "365Scores",
    "is_cup": false,
