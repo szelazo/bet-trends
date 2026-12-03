@@ -1,10 +1,10 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-03T10:14:13.549535-03:00",
+ "generated_at": "2026-12-03T17:26:16.716483-03:00",
  "version": "0.1.0",
  "count": 3,
  "clear_count": 2,
- "day_total": 36,
+ "day_total": 38,
  "games": [
   {
    "id": 4894480,
@@ -25,31 +25,31 @@
    "away_score": -1.0,
    "model": {
     "lambda_home": 1.06,
-    "lambda_away": 2.68,
-    "expected_goals": 3.74,
+    "lambda_away": 2.69,
+    "expected_goals": 3.75,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.1259,
-     "DRAW": 0.1574,
-     "AWAY": 0.7167,
-     "1X": 0.2833,
-     "X2": 0.8741,
-     "12": 0.8426,
-     "OVER25": 0.7213,
-     "UNDER25": 0.2787,
-     "BTTS_YES": 0.609,
-     "BTTS_NO": 0.391
+     "HOME": 0.1253,
+     "DRAW": 0.157,
+     "AWAY": 0.7177,
+     "1X": 0.2823,
+     "X2": 0.8747,
+     "12": 0.843,
+     "OVER25": 0.7219,
+     "UNDER25": 0.2781,
+     "BTTS_YES": 0.6088,
+     "BTTS_NO": 0.3912
     }
    },
    "pick": {
     "selection": "AWAY",
     "family": "1x2",
     "label": "Vitória do Al Duhail",
-    "model_prob": 0.7167,
+    "model_prob": 0.7177,
     "trend_alignment": 1.0,
     "confidence": 77,
     "eligible": true,
-    "odd": 1.19,
+    "odd": 1.17,
     "low_conviction": false
    },
    "alt_markets": [
@@ -57,17 +57,17 @@
      "selection": "X2",
      "family": "double_chance",
      "label": "Dupla chance: Al Duhail ou empate (X2)",
-     "model_prob": 0.8741,
+     "model_prob": 0.8747,
      "trend_alignment": 1.0,
      "confidence": 77,
      "eligible": true,
-     "odd": 1.07
+     "odd": 1.06
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.7213,
+     "model_prob": 0.7219,
      "trend_alignment": 0.907,
      "confidence": 61,
      "eligible": true,
@@ -77,7 +77,7 @@
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.609,
+     "model_prob": 0.6088,
      "trend_alignment": 0.907,
      "confidence": 46,
      "eligible": true,
@@ -87,11 +87,11 @@
      "selection": "HOME",
      "family": "1x2",
      "label": "Vitória do Al Sailiya",
-     "model_prob": 0.1259,
+     "model_prob": 0.1253,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 9.0
+     "odd": 9.5
     }
    ],
    "trends": [
