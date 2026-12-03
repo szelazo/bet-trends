@@ -1,9 +1,9 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-02T12:57:42.256784-03:00",
+ "generated_at": "2026-12-03T10:14:13.549535-03:00",
  "version": "0.1.0",
  "count": 3,
- "clear_count": 3,
+ "clear_count": 2,
  "day_total": 36,
  "games": [
   {
@@ -25,59 +25,59 @@
    "away_score": -1.0,
    "model": {
     "lambda_home": 1.06,
-    "lambda_away": 2.7,
-    "expected_goals": 3.75,
+    "lambda_away": 2.68,
+    "expected_goals": 3.74,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.1244,
-     "DRAW": 0.1563,
-     "AWAY": 0.7193,
-     "1X": 0.2807,
-     "X2": 0.8756,
-     "12": 0.8437,
-     "OVER25": 0.7229,
-     "UNDER25": 0.2771,
-     "BTTS_YES": 0.6086,
-     "BTTS_NO": 0.3914
+     "HOME": 0.1259,
+     "DRAW": 0.1574,
+     "AWAY": 0.7167,
+     "1X": 0.2833,
+     "X2": 0.8741,
+     "12": 0.8426,
+     "OVER25": 0.7213,
+     "UNDER25": 0.2787,
+     "BTTS_YES": 0.609,
+     "BTTS_NO": 0.391
     }
    },
    "pick": {
-    "selection": "X2",
-    "family": "double_chance",
-    "label": "Dupla chance: Al Duhail ou empate (X2)",
-    "model_prob": 0.8756,
+    "selection": "AWAY",
+    "family": "1x2",
+    "label": "Vitória do Al Duhail",
+    "model_prob": 0.7167,
     "trend_alignment": 1.0,
     "confidence": 77,
     "eligible": true,
-    "odd": null,
+    "odd": 1.19,
     "low_conviction": false
    },
    "alt_markets": [
     {
-     "selection": "AWAY",
-     "family": "1x2",
-     "label": "Vitória do Al Duhail",
-     "model_prob": 0.7193,
+     "selection": "X2",
+     "family": "double_chance",
+     "label": "Dupla chance: Al Duhail ou empate (X2)",
+     "model_prob": 0.8741,
      "trend_alignment": 1.0,
-     "confidence": 72,
+     "confidence": 77,
      "eligible": true,
-     "odd": null
+     "odd": 1.07
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.7229,
+     "model_prob": 0.7213,
      "trend_alignment": 0.907,
      "confidence": 61,
      "eligible": true,
-     "odd": null
+     "odd": 1.85
     },
     {
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.6086,
+     "model_prob": 0.609,
      "trend_alignment": 0.907,
      "confidence": 46,
      "eligible": true,
@@ -87,11 +87,11 @@
      "selection": "HOME",
      "family": "1x2",
      "label": "Vitória do Al Sailiya",
-     "model_prob": 0.1244,
+     "model_prob": 0.1259,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": null
+     "odd": 9.0
     }
    ],
    "trends": [
@@ -345,8 +345,8 @@
     ]
    },
    "kickoff_local": "2026-12-04T12:30:00-03:00",
-   "has_odds": false,
-   "odds_bookmaker": null,
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
    "is_cup": false,
    "result": "pending",
    "clear": true
@@ -394,7 +394,7 @@
     "trend_alignment": 1.0,
     "confidence": 60,
     "eligible": true,
-    "odd": 1.57,
+    "odd": 1.64,
     "low_conviction": false
    },
    "alt_markets": [
@@ -406,7 +406,7 @@
      "trend_alignment": 1.0,
      "confidence": 44,
      "eligible": false,
-     "odd": 2.97
+     "odd": 3.22
     },
     {
      "selection": "UNDER25",
@@ -416,7 +416,7 @@
      "trend_alignment": 0.0,
      "confidence": 28,
      "eligible": true,
-     "odd": 2.48
+     "odd": 2.36
     },
     {
      "selection": "BTTS_NO",
@@ -436,7 +436,7 @@
      "trend_alignment": 0.163,
      "confidence": 6,
      "eligible": false,
-     "odd": 1.49
+     "odd": 1.52
     }
    ],
    "trends": [
@@ -679,141 +679,150 @@
    "clear": true
   },
   {
-   "id": 4894481,
-   "s365_competition_id": 408,
-   "competition_name": "Doha Bank Stars League",
-   "start_time": "2026-12-04T13:00:00+00:00",
+   "id": 4757222,
+   "s365_competition_id": 73,
+   "competition_name": "Liga Portugal",
+   "start_time": "2026-12-04T20:15:00+00:00",
    "status_group": 2,
    "round": "Round",
    "home": {
-    "id": 16647,
-    "name": "Shahaniya SC"
+    "id": 890,
+    "name": "Sporting CP"
    },
    "away": {
-    "id": 6993,
-    "name": "Al Gharafa"
+    "id": 892,
+    "name": "Maritimo"
    },
    "home_score": -1.0,
    "away_score": -1.0,
    "model": {
-    "lambda_home": 1.62,
-    "lambda_away": 1.97,
-    "expected_goals": 3.59,
+    "lambda_home": 2.59,
+    "lambda_away": 0.71,
+    "expected_goals": 3.29,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.3222,
-     "DRAW": 0.2166,
-     "AWAY": 0.4611,
-     "1X": 0.5389,
-     "X2": 0.6778,
-     "12": 0.7834,
-     "OVER25": 0.6956,
-     "UNDER25": 0.3044,
-     "BTTS_YES": 0.6906,
-     "BTTS_NO": 0.3094
+     "HOME": 0.7777,
+     "DRAW": 0.1432,
+     "AWAY": 0.0791,
+     "1X": 0.9209,
+     "X2": 0.2223,
+     "12": 0.8568,
+     "OVER25": 0.6384,
+     "UNDER25": 0.3616,
+     "BTTS_YES": 0.4679,
+     "BTTS_NO": 0.5321
     }
    },
    "pick": {
-    "selection": "X2",
-    "family": "double_chance",
-    "label": "Dupla chance: Al Gharafa ou empate (X2)",
-    "model_prob": 0.6778,
-    "trend_alignment": 0.905,
-    "confidence": 47,
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do Sporting CP",
+    "model_prob": 0.7777,
+    "trend_alignment": 1.0,
+    "confidence": 83,
     "eligible": true,
-    "odd": null,
+    "odd": 1.14,
     "low_conviction": false
    },
    "alt_markets": [
     {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: Sporting CP ou empate (1X)",
+     "model_prob": 0.9209,
+     "trend_alignment": 1.0,
+     "confidence": 83,
+     "eligible": true,
+     "odd": 1.02
+    },
+    {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.6956,
-     "trend_alignment": 0.793,
-     "confidence": 53,
+     "model_prob": 0.6384,
+     "trend_alignment": 0.493,
+     "confidence": 35,
      "eligible": true,
-     "odd": null
+     "odd": 2.01
     },
     {
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.6906,
-     "trend_alignment": 0.793,
-     "confidence": 53,
-     "eligible": true,
+     "model_prob": 0.4679,
+     "trend_alignment": 0.493,
+     "confidence": 17,
+     "eligible": false,
      "odd": null
     },
     {
-     "selection": "AWAY",
-     "family": "1x2",
-     "label": "Vitória do Al Gharafa",
-     "model_prob": 0.4611,
-     "trend_alignment": 0.905,
-     "confidence": 44,
-     "eligible": true,
-     "odd": null
-    },
-    {
-     "selection": "HOME",
-     "family": "1x2",
-     "label": "Vitória do Shahaniya SC",
-     "model_prob": 0.3222,
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.5321,
      "trend_alignment": 0.0,
-     "confidence": 0,
+     "confidence": 4,
      "eligible": false,
      "odd": null
     }
    ],
    "trends": [
     {
-     "label": "Mais de 2.5 gols em 5 dos últimos 5",
-     "strength": 0.55,
-     "favors": "OVER",
-     "team": "Shahaniya SC",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "over"
-    },
-    {
-     "label": "Perdeu 3 dos últimos 5",
-     "strength": 0.52,
-     "favors": "AWAY",
-     "team": "Shahaniya SC",
-     "side": "HOME",
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "HOME",
+     "team": "Maritimo",
+     "side": "AWAY",
      "group": "geral",
      "kind": "losses"
     },
     {
-     "label": "Invicto em 4 dos últimos 5",
-     "strength": 0.48,
-     "favors": "AWAY",
-     "team": "Al Gharafa",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "unbeaten"
-    },
-    {
-     "label": "Marcou em todos os últimos 5",
-     "strength": 0.3,
+     "label": "Sofreu gol em todos os últimos 5",
+     "strength": 0.4,
      "favors": "OVER",
-     "team": "Al Gharafa",
+     "team": "Maritimo",
      "side": "AWAY",
      "group": "geral",
-     "kind": "always_score"
+     "kind": "always_concede"
     },
     {
-     "label": "Pior defesa da liga (2.5 sofridos/jogo)",
+     "label": "Só 2 derrota(s) em 12 jogos no campeonato",
+     "strength": 0.34,
+     "favors": "HOME",
+     "team": "Sporting CP",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "3º melhor ataque da liga (2.0 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "HOME",
+     "team": "Sporting CP",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Pior defesa da liga (2.1 sofridos/jogo)",
      "strength": 0.34,
      "favors": "OVER",
-     "team": "Shahaniya SC",
-     "side": "HOME",
+     "team": "Maritimo",
+     "side": "AWAY",
      "group": "temporada",
      "kind": "def_bottom"
     },
     {
-     "label": "Shahaniya SC é 10º · Al Gharafa é 5º",
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Maritimo",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Sporting CP é 3º · Maritimo é 16º",
      "strength": 0.0,
      "favors": null,
      "team": null,
@@ -822,9 +831,9 @@
      "kind": "positions"
     },
     {
-     "label": "Al Gharafa está 5 posições à frente",
-     "strength": 0.357,
-     "favors": "AWAY",
+     "label": "Sporting CP está 13 posições à frente",
+     "strength": 0.8,
+     "favors": "HOME",
      "team": null,
      "side": null,
      "group": "confronto",
@@ -833,141 +842,160 @@
    ],
    "aligned_trends": [
     {
-     "label": "Perdeu 3 dos últimos 5",
-     "strength": 0.52,
-     "favors": "AWAY",
-     "team": "Shahaniya SC",
-     "side": "HOME",
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "HOME",
+     "team": "Maritimo",
+     "side": "AWAY",
      "group": "geral",
      "kind": "losses"
     },
     {
-     "label": "Invicto em 4 dos últimos 5",
-     "strength": 0.48,
-     "favors": "AWAY",
-     "team": "Al Gharafa",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "unbeaten"
+     "label": "Só 2 derrota(s) em 12 jogos no campeonato",
+     "strength": 0.34,
+     "favors": "HOME",
+     "team": "Sporting CP",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
     },
     {
-     "label": "Al Gharafa está 5 posições à frente",
-     "strength": 0.357,
-     "favors": "AWAY",
+     "label": "3º melhor ataque da liga (2.0 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "HOME",
+     "team": "Sporting CP",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Maritimo",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Sporting CP está 13 posições à frente",
+     "strength": 0.8,
+     "favors": "HOME",
      "team": null,
      "side": null,
      "group": "confronto",
      "kind": "table_gap"
     }
    ],
-   "confidence": 47,
+   "confidence": 83,
    "league": {
-    "key": "qatar",
-    "name": "Qatar Stars League",
-    "country": "Catar"
+    "key": "liga_pt",
+    "name": "Liga Portugal",
+    "country": "Portugal"
    },
    "home_team": {
-    "id": 16647,
-    "name": "Shahaniya SC",
-    "position": 10,
-    "played": 11,
-    "points": 11.0,
-    "record": "3V 2E 6D",
-    "goals_for": 17,
-    "goals_against": 28,
-    "last5": "DLWLL",
+    "id": 890,
+    "name": "Sporting CP",
+    "position": 3,
+    "played": 12,
+    "points": 24.0,
+    "record": "7V 3E 2D",
+    "goals_for": 24,
+    "goals_against": 13,
+    "last5": "LDWWL",
     "recent": [
      {
-      "result": "D",
-      "score": "2-2",
+      "result": "L",
+      "score": "0-2",
       "home": false,
-      "opponent": "Qatar SC",
+      "opponent": "FC Porto",
       "date": "2026-11-29"
      },
      {
-      "result": "L",
-      "score": "3-5",
+      "result": "D",
+      "score": "2-2",
       "home": true,
-      "opponent": "Al Rayyan",
-      "date": "2026-11-21"
+      "opponent": "Manchester United",
+      "date": "2026-11-25"
      },
      {
       "result": "W",
-      "score": "3-0",
-      "home": false,
-      "opponent": "Al Wakrah",
-      "date": "2026-11-06"
-     },
-     {
-      "result": "L",
-      "score": "1-2",
+      "score": "1-0",
       "home": true,
-      "opponent": "Al-Ahli Doha",
-      "date": "2026-10-30"
-     },
-     {
-      "result": "L",
-      "score": "0-4",
-      "home": true,
-      "opponent": "Al Sadd",
-      "date": "2026-10-22"
-     }
-    ]
-   },
-   "away_team": {
-    "id": 6993,
-    "name": "Al Gharafa",
-    "position": 5,
-    "played": 11,
-    "points": 15.0,
-    "record": "4V 3E 4D",
-    "goals_for": 16,
-    "goals_against": 17,
-    "last5": "WWLWD",
-    "recent": [
-     {
-      "result": "W",
-      "score": "2-0",
-      "home": false,
-      "opponent": "Al Sailiya",
-      "date": "2026-11-27"
-     },
-     {
-      "result": "W",
-      "score": "3-2",
-      "home": true,
-      "opponent": "Al Arabi Doha",
-      "date": "2026-11-20"
-     },
-     {
-      "result": "L",
-      "score": "1-2",
-      "home": true,
-      "opponent": "Al Duhail",
+      "opponent": "Moreirense",
       "date": "2026-11-07"
      },
      {
       "result": "W",
       "score": "2-0",
-      "home": true,
-      "opponent": "Qatar SC",
+      "home": false,
+      "opponent": "Casa Pia AC",
       "date": "2026-10-30"
      },
      {
-      "result": "D",
-      "score": "2-2",
+      "result": "L",
+      "score": "1-2",
       "home": true,
-      "opponent": "Al-Ahli Doha",
-      "date": "2026-10-22"
+      "opponent": "Viseu",
+      "date": "2026-10-25"
      }
     ]
    },
-   "kickoff_local": "2026-12-04T10:00:00-03:00",
-   "has_odds": false,
-   "odds_bookmaker": null,
+   "away_team": {
+    "id": 892,
+    "name": "Maritimo",
+    "position": 16,
+    "played": 11,
+    "points": 8.0,
+    "record": "2V 2E 7D",
+    "goals_for": 10,
+    "goals_against": 23,
+    "last5": "LLLLD",
+    "recent": [
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": true,
+      "opponent": "Nacional Madeira",
+      "date": "2026-11-27"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": true,
+      "opponent": "Santa Clara",
+      "date": "2026-11-01"
+     },
+     {
+      "result": "L",
+      "score": "0-5",
+      "home": false,
+      "opponent": "Guimarães",
+      "date": "2026-10-23"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": true,
+      "opponent": "FC Porto",
+      "date": "2026-10-10"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Gil Vicente FC",
+      "date": "2026-09-19"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-04T17:15:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
    "is_cup": false,
    "result": "pending",
-   "clear": true
+   "clear": false,
+   "below_bar": true
   }
  ]
 }
