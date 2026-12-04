@@ -1,129 +1,174 @@
 {
- "date": "2026-12-03",
- "generated_at": "2026-12-03T17:26:15.958868-03:00",
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T16:40:31.868803-03:00",
  "version": "0.1.0",
  "count": 3,
- "clear_count": 1,
- "day_total": 16,
+ "clear_count": 2,
+ "day_total": 38,
  "games": [
   {
-   "id": 4844734,
-   "s365_competition_id": 20,
-   "competition_name": "Coppa Italia - Round of 16",
-   "start_time": "2026-12-03T20:00:00+00:00",
+   "id": 4894480,
+   "s365_competition_id": 408,
+   "competition_name": "Doha Bank Stars League",
+   "start_time": "2026-12-04T15:30:00+00:00",
    "status_group": 2,
    "round": "Round",
    "home": {
-    "id": 226,
-    "name": "Juventus"
+    "id": 6991,
+    "name": "Al Sailiya"
    },
    "away": {
-    "id": 266,
-    "name": "Sassuolo"
+    "id": 8329,
+    "name": "Al Duhail"
    },
-   "home_score": -1.0,
-   "away_score": -1.0,
+   "home_score": 1.0,
+   "away_score": 2.0,
    "model": {
-    "lambda_home": 2.57,
-    "lambda_away": 0.91,
-    "expected_goals": 3.48,
+    "lambda_home": 1.06,
+    "lambda_away": 2.69,
+    "expected_goals": 3.75,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.7297,
-     "DRAW": 0.1583,
-     "AWAY": 0.1119,
-     "1X": 0.8881,
-     "X2": 0.2703,
-     "12": 0.8417,
-     "OVER25": 0.6756,
-     "UNDER25": 0.3244,
-     "BTTS_YES": 0.5534,
-     "BTTS_NO": 0.4466
+     "HOME": 0.1253,
+     "DRAW": 0.157,
+     "AWAY": 0.7177,
+     "1X": 0.2823,
+     "X2": 0.8747,
+     "12": 0.843,
+     "OVER25": 0.7219,
+     "UNDER25": 0.2781,
+     "BTTS_YES": 0.6088,
+     "BTTS_NO": 0.3912
     }
    },
    "pick": {
-    "selection": "HOME",
+    "selection": "AWAY",
     "family": "1x2",
-    "label": "Vitória do Juventus",
-    "model_prob": 0.7297,
+    "label": "Vitória do Al Duhail",
+    "model_prob": 0.7177,
     "trend_alignment": 1.0,
-    "confidence": 79,
+    "confidence": 77,
     "eligible": true,
-    "odd": 1.34,
+    "odd": 1.17,
     "low_conviction": false
    },
    "alt_markets": [
     {
-     "selection": "1X",
+     "selection": "X2",
      "family": "double_chance",
-     "label": "Dupla chance: Juventus ou empate (1X)",
-     "model_prob": 0.8881,
+     "label": "Dupla chance: Al Duhail ou empate (X2)",
+     "model_prob": 0.8747,
      "trend_alignment": 1.0,
-     "confidence": 79,
+     "confidence": 77,
      "eligible": true,
-     "odd": 1.11
+     "odd": 1.06
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.6756,
-     "trend_alignment": 0.0,
-     "confidence": 23,
+     "model_prob": 0.7219,
+     "trend_alignment": 0.907,
+     "confidence": 61,
      "eligible": true,
-     "odd": 2.27
+     "odd": 1.85
     },
     {
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.5534,
-     "trend_alignment": 0.0,
-     "confidence": 7,
-     "eligible": false,
+     "model_prob": 0.6088,
+     "trend_alignment": 0.907,
+     "confidence": 46,
+     "eligible": true,
      "odd": null
     },
     {
-     "selection": "AWAY",
+     "selection": "HOME",
      "family": "1x2",
-     "label": "Vitória do Sassuolo",
-     "model_prob": 0.1119,
+     "label": "Vitória do Al Sailiya",
+     "model_prob": 0.1253,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 7.0
+     "odd": 9.5
     }
    ],
    "trends": [
     {
+     "label": "Venceu 4 dos últimos 5",
+     "strength": 0.65,
+     "favors": "AWAY",
+     "team": "Al Duhail",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Mais de 2.5 gols em 5 dos últimos 5",
+     "strength": 0.55,
+     "favors": "OVER",
+     "team": "Al Duhail",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "over"
+    },
+    {
      "label": "Perdeu 4 dos últimos 5",
      "strength": 0.61,
-     "favors": "HOME",
-     "team": "Sassuolo",
-     "side": "AWAY",
+     "favors": "AWAY",
+     "team": "Al Sailiya",
+     "side": "HOME",
      "group": "geral",
      "kind": "losses"
     },
     {
-     "label": "Não marcou em 3 dos últimos 5",
-     "strength": 0.38,
-     "favors": "HOME",
-     "team": "Sassuolo",
-     "side": "AWAY",
+     "label": "Mais de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "OVER",
+     "team": "Al Sailiya",
+     "side": "HOME",
      "group": "geral",
-     "kind": "no_score"
+     "kind": "over"
     },
     {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
-     "favors": "HOME",
-     "team": "Sassuolo",
+     "label": "Só 1 derrota(s) em 11 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "AWAY",
+     "team": "Al Duhail",
      "side": "AWAY",
-     "group": "sequencia",
-     "kind": "winless_streak"
+     "group": "temporada",
+     "kind": "few_losses"
     },
     {
-     "label": "Juventus é 7º · Sassuolo é 18º",
+     "label": "2ª melhor defesa da liga (1.0 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "AWAY",
+     "team": "Al Duhail",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "3º melhor ataque da liga (2.1 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "AWAY",
+     "team": "Al Duhail",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Pior defesa da liga (3.4 sofridos/jogo)",
+     "strength": 0.34,
+     "favors": "OVER",
+     "team": "Al Sailiya",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_bottom"
+    },
+    {
+     "label": "Al Sailiya é 12º · Al Duhail é 2º",
      "strength": 0.0,
      "favors": null,
      "team": null,
@@ -132,9 +177,345 @@
      "kind": "positions"
     },
     {
-     "label": "Juventus está 11 posições à frente",
-     "strength": 0.786,
-     "favors": "HOME",
+     "label": "Al Duhail está 10 posições à frente",
+     "strength": 0.714,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Venceu 4 dos últimos 5",
+     "strength": 0.65,
+     "favors": "AWAY",
+     "team": "Al Duhail",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "AWAY",
+     "team": "Al Sailiya",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Só 1 derrota(s) em 11 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "AWAY",
+     "team": "Al Duhail",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "2ª melhor defesa da liga (1.0 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "AWAY",
+     "team": "Al Duhail",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "3º melhor ataque da liga (2.1 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "AWAY",
+     "team": "Al Duhail",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Al Duhail está 10 posições à frente",
+     "strength": 0.714,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 77,
+   "league": {
+    "key": "qatar",
+    "name": "Qatar Stars League",
+    "country": "Catar"
+   },
+   "home_team": {
+    "id": 6991,
+    "name": "Al Sailiya",
+    "position": 12,
+    "played": 11,
+    "points": 4.0,
+    "record": "1V 1E 9D",
+    "goals_for": 12,
+    "goals_against": 37,
+    "last5": "LWLLL",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": true,
+      "opponent": "Al Gharafa",
+      "date": "2026-11-27"
+     },
+     {
+      "result": "W",
+      "score": "3-2",
+      "home": false,
+      "opponent": "Al Wakrah",
+      "date": "2026-11-21"
+     },
+     {
+      "result": "L",
+      "score": "0-5",
+      "home": false,
+      "opponent": "Al Shamal",
+      "date": "2026-11-07"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": true,
+      "opponent": "Lusail Sports Club",
+      "date": "2026-10-31"
+     },
+     {
+      "result": "L",
+      "score": "1-6",
+      "home": true,
+      "opponent": "Al Rayyan",
+      "date": "2026-10-23"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 8329,
+    "name": "Al Duhail",
+    "position": 2,
+    "played": 11,
+    "points": 24.0,
+    "record": "7V 3E 1D",
+    "goals_for": 23,
+    "goals_against": 11,
+    "last5": "WLWWW",
+    "recent": [
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": false,
+      "opponent": "Al-Ahli Doha",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": true,
+      "opponent": "Qatar SC",
+      "date": "2026-11-20"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": false,
+      "opponent": "Al Gharafa",
+      "date": "2026-11-07"
+     },
+     {
+      "result": "W",
+      "score": "3-1",
+      "home": true,
+      "opponent": "Al Wakrah",
+      "date": "2026-10-31"
+     },
+     {
+      "result": "W",
+      "score": "3-1",
+      "home": true,
+      "opponent": "Lusail Sports Club",
+      "date": "2026-10-24"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-04T12:30:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "hit",
+   "clear": true
+  },
+  {
+   "id": 4795376,
+   "s365_competition_id": 414,
+   "competition_name": "Premier League",
+   "start_time": "2026-12-04T17:30:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 51137,
+    "name": "Marumo Gallants"
+   },
+   "away": {
+    "id": 9813,
+    "name": "Chippa United"
+   },
+   "home_score": 1.0,
+   "away_score": 0.0,
+   "model": {
+    "lambda_home": 0.75,
+    "lambda_away": 1.09,
+    "expected_goals": 1.85,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.2502,
+     "DRAW": 0.3172,
+     "AWAY": 0.4326,
+     "1X": 0.5674,
+     "X2": 0.7498,
+     "12": 0.6828,
+     "OVER25": 0.2816,
+     "UNDER25": 0.7184,
+     "BTTS_YES": 0.3517,
+     "BTTS_NO": 0.6483
+    }
+   },
+   "pick": {
+    "selection": "X2",
+    "family": "double_chance",
+    "label": "Dupla chance: Chippa United ou empate (X2)",
+    "model_prob": 0.7498,
+    "trend_alignment": 1.0,
+    "confidence": 60,
+    "eligible": true,
+    "odd": 1.64,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Chippa United",
+     "model_prob": 0.4326,
+     "trend_alignment": 1.0,
+     "confidence": 44,
+     "eligible": false,
+     "odd": 3.22
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.7184,
+     "trend_alignment": 0.0,
+     "confidence": 28,
+     "eligible": true,
+     "odd": 2.36
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.6483,
+     "trend_alignment": 0.0,
+     "confidence": 19,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.2816,
+     "trend_alignment": 0.163,
+     "confidence": 6,
+     "eligible": false,
+     "odd": 1.52
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "AWAY",
+     "team": "Marumo Gallants",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Sofreu gol em todos os últimos 5",
+     "strength": 0.4,
+     "favors": "OVER",
+     "team": "Marumo Gallants",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "always_concede"
+    },
+    {
+     "label": "Menos de 2.5 gols em 5 dos últimos 5",
+     "strength": 0.55,
+     "favors": "UNDER",
+     "team": "Chippa United",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "under"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "Chippa United",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "3ª melhor defesa da liga (0.7 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "AWAY",
+     "team": "Chippa United",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Só 2 derrota(s) em 10 jogos no campeonato",
+     "strength": 0.34,
+     "favors": "AWAY",
+     "team": "Chippa United",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "Pior defesa da liga (1.8 sofridos/jogo)",
+     "strength": 0.34,
+     "favors": "OVER",
+     "team": "Marumo Gallants",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_bottom"
+    },
+    {
+     "label": "Marumo Gallants é 16º · Chippa United é 7º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Chippa United está 9 posições à frente",
+     "strength": 0.643,
+     "favors": "AWAY",
      "team": null,
      "side": null,
      "group": "confronto",
@@ -145,223 +526,232 @@
     {
      "label": "Perdeu 4 dos últimos 5",
      "strength": 0.61,
-     "favors": "HOME",
-     "team": "Sassuolo",
-     "side": "AWAY",
+     "favors": "AWAY",
+     "team": "Marumo Gallants",
+     "side": "HOME",
      "group": "geral",
      "kind": "losses"
     },
     {
-     "label": "Não marcou em 3 dos últimos 5",
-     "strength": 0.38,
-     "favors": "HOME",
-     "team": "Sassuolo",
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "Chippa United",
      "side": "AWAY",
      "group": "geral",
-     "kind": "no_score"
+     "kind": "unbeaten"
     },
     {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
-     "favors": "HOME",
-     "team": "Sassuolo",
+     "label": "3ª melhor defesa da liga (0.7 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "AWAY",
+     "team": "Chippa United",
      "side": "AWAY",
-     "group": "sequencia",
-     "kind": "winless_streak"
+     "group": "temporada",
+     "kind": "def_rank"
     },
     {
-     "label": "Juventus está 11 posições à frente",
-     "strength": 0.786,
-     "favors": "HOME",
+     "label": "Só 2 derrota(s) em 10 jogos no campeonato",
+     "strength": 0.34,
+     "favors": "AWAY",
+     "team": "Chippa United",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "Chippa United está 9 posições à frente",
+     "strength": 0.643,
+     "favors": "AWAY",
      "team": null,
      "side": null,
      "group": "confronto",
      "kind": "table_gap"
     }
    ],
-   "confidence": 79,
+   "confidence": 60,
    "league": {
-    "key": "coppa_ita",
-    "name": "Coppa Italia",
-    "country": "Itália"
+    "key": "south_africa",
+    "name": "Premier League",
+    "country": "África do Sul"
    },
    "home_team": {
-    "id": 226,
-    "name": "Juventus",
-    "position": 7,
-    "played": 13,
-    "points": 21.0,
-    "record": "6V 3E 4D",
-    "goals_for": 19,
-    "goals_against": 15,
-    "last5": "LWWDW",
+    "id": 51137,
+    "name": "Marumo Gallants",
+    "position": 16,
+    "played": 10,
+    "points": 5.0,
+    "record": "1V 2E 7D",
+    "goals_for": 9,
+    "goals_against": 18,
+    "last5": "LWLLL",
     "recent": [
      {
       "result": "L",
-      "score": "0-3",
-      "home": false,
-      "opponent": "Como",
+      "score": "0-1",
+      "home": true,
+      "opponent": "Richards Bay",
       "date": "2026-11-29"
      },
      {
       "result": "W",
-      "score": "4-1",
+      "score": "3-2",
       "home": true,
-      "opponent": "Omonia",
-      "date": "2026-11-26"
+      "opponent": "Siwelele",
+      "date": "2026-10-30"
      },
      {
-      "result": "W",
-      "score": "4-0",
-      "home": true,
-      "opponent": "Venezia",
-      "date": "2026-11-22"
-     },
-     {
-      "result": "D",
-      "score": "2-2",
+      "result": "L",
+      "score": "1-2",
       "home": false,
-      "opponent": "Fiorentina",
-      "date": "2026-11-08"
-     },
-     {
-      "result": "W",
-      "score": "2-0",
-      "home": true,
-      "opponent": "Napoli",
-      "date": "2026-11-01"
-     }
-    ]
-   },
-   "away_team": {
-    "id": 266,
-    "name": "Sassuolo",
-    "position": 18,
-    "played": 13,
-    "points": 9.0,
-    "record": "2V 3E 8D",
-    "goals_for": 16,
-    "goals_against": 31,
-    "last5": "DLLLL",
-    "recent": [
-     {
-      "result": "D",
-      "score": "0-0",
-      "home": true,
-      "opponent": "Napoli",
-      "date": "2026-11-29"
+      "opponent": "Sekhukhune United",
+      "date": "2026-10-17"
      },
      {
       "result": "L",
       "score": "0-2",
       "home": true,
-      "opponent": "Genoa",
-      "date": "2026-11-22"
+      "opponent": "Orlando Pirates",
+      "date": "2026-09-20"
      },
      {
       "result": "L",
-      "score": "0-3",
+      "score": "0-1",
       "home": false,
-      "opponent": "AS Roma",
-      "date": "2026-11-07"
-     },
-     {
-      "result": "L",
-      "score": "2-4",
-      "home": true,
-      "opponent": "Fiorentina",
-      "date": "2026-11-02"
-     },
-     {
-      "result": "L",
-      "score": "2-6",
-      "home": true,
-      "opponent": "Lazio",
-      "date": "2026-10-27"
+      "opponent": "AmaZulu",
+      "date": "2026-09-12"
      }
     ]
    },
-   "kickoff_local": "2026-12-03T17:00:00-03:00",
+   "away_team": {
+    "id": 9813,
+    "name": "Chippa United",
+    "position": 7,
+    "played": 10,
+    "points": 14.0,
+    "record": "3V 5E 2D",
+    "goals_for": 7,
+    "goals_against": 7,
+    "last5": "WWLWD",
+    "recent": [
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Kaizer Chiefs",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": false,
+      "opponent": "Stellenbosch FC",
+      "date": "2026-10-31"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": true,
+      "opponent": "Kruger United",
+      "date": "2026-10-17"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": false,
+      "opponent": "TS Galaxy",
+      "date": "2026-09-20"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Mamelodi Sundowns",
+      "date": "2026-09-12"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-04T14:30:00-03:00",
    "has_odds": true,
    "odds_bookmaker": "365Scores",
-   "is_cup": true,
-   "result": "pending",
+   "is_cup": false,
+   "result": "miss",
    "clear": true
   },
   {
-   "id": 4789419,
-   "s365_competition_id": 649,
-   "competition_name": "Saudi League",
-   "start_time": "2026-12-03T17:30:00+00:00",
+   "id": 4757222,
+   "s365_competition_id": 73,
+   "competition_name": "Liga Portugal",
+   "start_time": "2026-12-04T20:15:00+00:00",
    "status_group": 2,
    "round": "Round",
    "home": {
-    "id": 5457,
-    "name": "Al Hilal Riyadh"
+    "id": 890,
+    "name": "Sporting CP"
    },
    "away": {
-    "id": 13801,
-    "name": "Diriyah"
+    "id": 892,
+    "name": "Maritimo"
    },
-   "home_score": 3.0,
-   "away_score": 0.0,
+   "home_score": -1.0,
+   "away_score": -1.0,
    "model": {
-    "lambda_home": 2.27,
-    "lambda_away": 0.72,
-    "expected_goals": 2.99,
+    "lambda_home": 2.59,
+    "lambda_away": 0.71,
+    "expected_goals": 3.29,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.7251,
-     "DRAW": 0.1726,
-     "AWAY": 0.1023,
-     "1X": 0.8977,
-     "X2": 0.2749,
-     "12": 0.8274,
-     "OVER25": 0.5753,
-     "UNDER25": 0.4247,
-     "BTTS_YES": 0.4608,
-     "BTTS_NO": 0.5392
+     "HOME": 0.7777,
+     "DRAW": 0.1432,
+     "AWAY": 0.0791,
+     "1X": 0.9209,
+     "X2": 0.2223,
+     "12": 0.8568,
+     "OVER25": 0.6384,
+     "UNDER25": 0.3616,
+     "BTTS_YES": 0.4679,
+     "BTTS_NO": 0.5321
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
-    "label": "Vitória do Al Hilal Riyadh",
-    "model_prob": 0.7251,
+    "label": "Vitória do Sporting CP",
+    "model_prob": 0.7777,
     "trend_alignment": 1.0,
-    "confidence": 80,
+    "confidence": 83,
     "eligible": true,
-    "odd": 1.21,
+    "odd": 1.19,
     "low_conviction": false
    },
    "alt_markets": [
     {
      "selection": "1X",
      "family": "double_chance",
-     "label": "Dupla chance: Al Hilal Riyadh ou empate (1X)",
-     "model_prob": 0.8977,
+     "label": "Dupla chance: Sporting CP ou empate (1X)",
+     "model_prob": 0.9209,
      "trend_alignment": 1.0,
-     "confidence": 80,
+     "confidence": 83,
      "eligible": true,
-     "odd": 1.04
+     "odd": 1.02
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.5753,
-     "trend_alignment": 0.2,
-     "confidence": 17,
-     "eligible": false,
-     "odd": 1.84
+     "model_prob": 0.6384,
+     "trend_alignment": 0.493,
+     "confidence": 35,
+     "eligible": true,
+     "odd": 2.21
     },
     {
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.4608,
-     "trend_alignment": 0.2,
-     "confidence": 7,
+     "model_prob": 0.4679,
+     "trend_alignment": 0.493,
+     "confidence": 17,
      "eligible": false,
      "odd": null
     },
@@ -369,79 +759,70 @@
      "selection": "BTTS_NO",
      "family": "btts",
      "label": "Ambos marcam: não",
-     "model_prob": 0.5392,
+     "model_prob": 0.5321,
      "trend_alignment": 0.0,
-     "confidence": 5,
+     "confidence": 4,
      "eligible": false,
      "odd": null
     }
    ],
    "trends": [
     {
-     "label": "5 vitórias seguidas",
-     "strength": 1.0,
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
      "favors": "HOME",
-     "team": "Al Hilal Riyadh",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "win_streak"
-    },
-    {
-     "label": "Venceu 5 dos últimos 5",
-     "strength": 0.75,
-     "favors": "HOME",
-     "team": "Al Hilal Riyadh",
-     "side": "HOME",
+     "team": "Maritimo",
+     "side": "AWAY",
      "group": "geral",
-     "kind": "wins"
+     "kind": "losses"
     },
     {
-     "label": "Marcou em todos os últimos 5",
-     "strength": 0.3,
+     "label": "Sofreu gol em todos os últimos 5",
+     "strength": 0.4,
      "favors": "OVER",
-     "team": "Al Hilal Riyadh",
-     "side": "HOME",
+     "team": "Maritimo",
+     "side": "AWAY",
      "group": "geral",
-     "kind": "always_score"
+     "kind": "always_concede"
     },
     {
-     "label": "Melhor defesa da liga (0.8 sofridos/jogo)",
-     "strength": 0.5,
+     "label": "Só 2 derrota(s) em 12 jogos no campeonato",
+     "strength": 0.34,
      "favors": "HOME",
-     "team": "Al Hilal Riyadh",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "def_rank"
-    },
-    {
-     "label": "Melhor ataque da liga (2.9 marcados/jogo)",
-     "strength": 0.44,
-     "favors": "HOME",
-     "team": "Al Hilal Riyadh",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "atk_rank"
-    },
-    {
-     "label": "Só 1 derrota(s) em 12 jogos no campeonato",
-     "strength": 0.42,
-     "favors": "HOME",
-     "team": "Al Hilal Riyadh",
+     "team": "Sporting CP",
      "side": "HOME",
      "group": "temporada",
      "kind": "few_losses"
     },
     {
-     "label": "Só venceu 1 dos últimos 5",
-     "strength": 0.48,
+     "label": "3º melhor ataque da liga (2.0 marcados/jogo)",
+     "strength": 0.32,
      "favors": "HOME",
-     "team": "Diriyah",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "winless"
+     "team": "Sporting CP",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
     },
     {
-     "label": "Al Hilal Riyadh é 1º · Diriyah é 9º",
+     "label": "Pior defesa da liga (2.1 sofridos/jogo)",
+     "strength": 0.34,
+     "favors": "OVER",
+     "team": "Maritimo",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_bottom"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Maritimo",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Sporting CP é 3º · Maritimo é 16º",
      "strength": 0.0,
      "favors": null,
      "team": null,
@@ -450,8 +831,8 @@
      "kind": "positions"
     },
     {
-     "label": "Al Hilal Riyadh está 8 posições à frente",
-     "strength": 0.571,
+     "label": "Sporting CP está 13 posições à frente",
+     "strength": 0.8,
      "favors": "HOME",
      "team": null,
      "side": null,
@@ -461,62 +842,44 @@
    ],
    "aligned_trends": [
     {
-     "label": "5 vitórias seguidas",
-     "strength": 1.0,
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
      "favors": "HOME",
-     "team": "Al Hilal Riyadh",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "win_streak"
-    },
-    {
-     "label": "Venceu 5 dos últimos 5",
-     "strength": 0.75,
-     "favors": "HOME",
-     "team": "Al Hilal Riyadh",
-     "side": "HOME",
+     "team": "Maritimo",
+     "side": "AWAY",
      "group": "geral",
-     "kind": "wins"
+     "kind": "losses"
     },
     {
-     "label": "Melhor defesa da liga (0.8 sofridos/jogo)",
-     "strength": 0.5,
+     "label": "Só 2 derrota(s) em 12 jogos no campeonato",
+     "strength": 0.34,
      "favors": "HOME",
-     "team": "Al Hilal Riyadh",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "def_rank"
-    },
-    {
-     "label": "Melhor ataque da liga (2.9 marcados/jogo)",
-     "strength": 0.44,
-     "favors": "HOME",
-     "team": "Al Hilal Riyadh",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "atk_rank"
-    },
-    {
-     "label": "Só 1 derrota(s) em 12 jogos no campeonato",
-     "strength": 0.42,
-     "favors": "HOME",
-     "team": "Al Hilal Riyadh",
+     "team": "Sporting CP",
      "side": "HOME",
      "group": "temporada",
      "kind": "few_losses"
     },
     {
-     "label": "Só venceu 1 dos últimos 5",
-     "strength": 0.48,
+     "label": "3º melhor ataque da liga (2.0 marcados/jogo)",
+     "strength": 0.32,
      "favors": "HOME",
-     "team": "Diriyah",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "winless"
+     "team": "Sporting CP",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
     },
     {
-     "label": "Al Hilal Riyadh está 8 posições à frente",
-     "strength": 0.571,
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Maritimo",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Sporting CP está 13 posições à frente",
+     "strength": 0.8,
      "favors": "HOME",
      "team": null,
      "side": null,
@@ -524,378 +887,113 @@
      "kind": "table_gap"
     }
    ],
-   "confidence": 80,
+   "confidence": 83,
    "league": {
-    "key": "saudi",
-    "name": "Saudi Pro League",
-    "country": "Arábia Saudita"
+    "key": "liga_pt",
+    "name": "Liga Portugal",
+    "country": "Portugal"
    },
    "home_team": {
-    "id": 5457,
-    "name": "Al Hilal Riyadh",
-    "position": 1,
+    "id": 890,
+    "name": "Sporting CP",
+    "position": 3,
     "played": 12,
-    "points": 33.0,
-    "record": "11V 0E 1D",
-    "goals_for": 35,
-    "goals_against": 10,
-    "last5": "WWWWW",
+    "points": 24.0,
+    "record": "7V 3E 2D",
+    "goals_for": 24,
+    "goals_against": 13,
+    "last5": "LDWWL",
     "recent": [
      {
-      "result": "W",
-      "score": "3-1",
+      "result": "L",
+      "score": "0-2",
       "home": false,
-      "opponent": "Al Ettifaq",
-      "date": "2026-11-28"
+      "opponent": "FC Porto",
+      "date": "2026-11-29"
      },
      {
-      "result": "W",
-      "score": "2-0",
+      "result": "D",
+      "score": "2-2",
       "home": true,
-      "opponent": "Al Fateh",
-      "date": "2026-10-31"
-     },
-     {
-      "result": "W",
-      "score": "3-2",
-      "home": false,
-      "opponent": "Qadisiya",
-      "date": "2026-10-23"
+      "opponent": "Manchester United",
+      "date": "2026-11-25"
      },
      {
       "result": "W",
       "score": "1-0",
       "home": true,
-      "opponent": "Al Hazm",
-      "date": "2026-10-19"
+      "opponent": "Moreirense",
+      "date": "2026-11-07"
      },
      {
       "result": "W",
-      "score": "3-2",
-      "home": true,
-      "opponent": "Ittihad Jeddah",
-      "date": "2026-10-10"
-     }
-    ]
-   },
-   "away_team": {
-    "id": 13801,
-    "name": "Diriyah",
-    "position": 9,
-    "played": 13,
-    "points": 16.0,
-    "record": "4V 4E 5D",
-    "goals_for": 12,
-    "goals_against": 15,
-    "last5": "DLLWD",
-    "recent": [
-     {
-      "result": "D",
-      "score": "2-2",
+      "score": "2-0",
       "home": false,
-      "opponent": "Al Faysaly",
-      "date": "2026-11-26"
+      "opponent": "Casa Pia AC",
+      "date": "2026-10-30"
      },
      {
       "result": "L",
       "score": "1-2",
       "home": true,
-      "opponent": "NEOM SC",
-      "date": "2026-10-30"
-     },
-     {
-      "result": "L",
-      "score": "0-2",
-      "home": false,
-      "opponent": "Ittihad Jeddah",
-      "date": "2026-10-23"
-     },
-     {
-      "result": "W",
-      "score": "1-0",
-      "home": true,
-      "opponent": "Al Riyadh SC",
-      "date": "2026-10-20"
-     },
-     {
-      "result": "D",
-      "score": "1-1",
-      "home": true,
-      "opponent": "Al Taawoun",
-      "date": "2026-10-17"
-     }
-    ]
-   },
-   "kickoff_local": "2026-12-03T14:30:00-03:00",
-   "has_odds": true,
-   "odds_bookmaker": "365Scores",
-   "is_cup": false,
-   "result": "hit",
-   "clear": false,
-   "below_bar": true
-  },
-  {
-   "id": 4789413,
-   "s365_competition_id": 649,
-   "competition_name": "Saudi League",
-   "start_time": "2026-12-03T14:40:00+00:00",
-   "status_group": 2,
-   "round": "Round",
-   "home": {
-    "id": 8945,
-    "name": "Al Shabab Riyadh"
-   },
-   "away": {
-    "id": 8943,
-    "name": "Al Ettifaq"
-   },
-   "home_score": 1.0,
-   "away_score": 0.0,
-   "model": {
-    "lambda_home": 2.41,
-    "lambda_away": 1.01,
-    "expected_goals": 3.41,
-    "sample_factor": 1.0,
-    "probs": {
-     "HOME": 0.6821,
-     "DRAW": 0.1765,
-     "AWAY": 0.1414,
-     "1X": 0.8586,
-     "X2": 0.3179,
-     "12": 0.8235,
-     "OVER25": 0.6627,
-     "UNDER25": 0.3373,
-     "BTTS_YES": 0.5779,
-     "BTTS_NO": 0.4221
-    }
-   },
-   "pick": {
-    "selection": "1X",
-    "family": "double_chance",
-    "label": "Dupla chance: Al Shabab Riyadh ou empate (1X)",
-    "model_prob": 0.8586,
-    "trend_alignment": 0.767,
-    "confidence": 67,
-    "eligible": true,
-    "odd": 1.32,
-    "low_conviction": false
-   },
-   "alt_markets": [
-    {
-     "selection": "HOME",
-     "family": "1x2",
-     "label": "Vitória do Al Shabab Riyadh",
-     "model_prob": 0.6821,
-     "trend_alignment": 0.767,
-     "confidence": 61,
-     "eligible": true,
-     "odd": 1.91
-    },
-    {
-     "selection": "OVER25",
-     "family": "over_under",
-     "label": "Mais de 2.5 gols",
-     "model_prob": 0.6627,
-     "trend_alignment": 0.513,
-     "confidence": 39,
-     "eligible": true,
-     "odd": 2.27
-    },
-    {
-     "selection": "BTTS_YES",
-     "family": "btts",
-     "label": "Ambos os times marcam",
-     "model_prob": 0.5779,
-     "trend_alignment": 0.513,
-     "confidence": 28,
-     "eligible": false,
-     "odd": null
-    },
-    {
-     "selection": "AWAY",
-     "family": "1x2",
-     "label": "Vitória do Al Ettifaq",
-     "model_prob": 0.1414,
-     "trend_alignment": 0.0,
-     "confidence": 0,
-     "eligible": false,
-     "odd": 3.41
-    }
-   ],
-   "trends": [
-    {
-     "label": "Venceu 4 dos últimos 5",
-     "strength": 0.65,
-     "favors": "HOME",
-     "team": "Al Shabab Riyadh",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "wins"
-    },
-    {
-     "label": "Mais de 2.5 gols em 4 dos últimos 5",
-     "strength": 0.47,
-     "favors": "OVER",
-     "team": "Al Shabab Riyadh",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "over"
-    },
-    {
-     "label": "3 vitórias seguidas",
-     "strength": 0.5,
-     "favors": "HOME",
-     "team": "Al Shabab Riyadh",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "win_streak"
-    },
-    {
-     "label": "Marcou em todos os últimos 5",
-     "strength": 0.3,
-     "favors": "OVER",
-     "team": "Al Ettifaq",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "always_score"
-    },
-    {
-     "label": "Al Shabab Riyadh é 8º · Al Ettifaq é 7º",
-     "strength": 0.0,
-     "favors": null,
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "positions"
-    }
-   ],
-   "aligned_trends": [
-    {
-     "label": "Venceu 4 dos últimos 5",
-     "strength": 0.65,
-     "favors": "HOME",
-     "team": "Al Shabab Riyadh",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "wins"
-    },
-    {
-     "label": "3 vitórias seguidas",
-     "strength": 0.5,
-     "favors": "HOME",
-     "team": "Al Shabab Riyadh",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "win_streak"
-    }
-   ],
-   "confidence": 67,
-   "league": {
-    "key": "saudi",
-    "name": "Saudi Pro League",
-    "country": "Arábia Saudita"
-   },
-   "home_team": {
-    "id": 8945,
-    "name": "Al Shabab Riyadh",
-    "position": 8,
-    "played": 12,
-    "points": 17.0,
-    "record": "4V 5E 3D",
-    "goals_for": 21,
-    "goals_against": 15,
-    "last5": "WWWDW",
-    "recent": [
-     {
-      "result": "W",
-      "score": "1-0",
-      "home": false,
-      "opponent": "Abha Club",
-      "date": "2026-11-26"
-     },
-     {
-      "result": "W",
-      "score": "6-1",
-      "home": true,
-      "opponent": "Al Ahli Jeddah",
-      "date": "2026-10-30"
-     },
-     {
-      "result": "W",
-      "score": "3-1",
-      "home": false,
-      "opponent": "Al Fateh",
-      "date": "2026-10-22"
-     },
-     {
-      "result": "D",
-      "score": "2-2",
-      "home": true,
-      "opponent": "Al Faysaly",
-      "date": "2026-10-19"
-     },
-     {
-      "result": "W",
-      "score": "3-0",
-      "home": true,
-      "opponent": "Al Taawoun",
-      "date": "2026-10-11"
+      "opponent": "Viseu",
+      "date": "2026-10-25"
      }
     ]
    },
    "away_team": {
-    "id": 8943,
-    "name": "Al Ettifaq",
-    "position": 7,
-    "played": 13,
-    "points": 19.0,
-    "record": "5V 4E 4D",
-    "goals_for": 19,
-    "goals_against": 20,
-    "last5": "LDWLW",
+    "id": 892,
+    "name": "Maritimo",
+    "position": 16,
+    "played": 11,
+    "points": 8.0,
+    "record": "2V 2E 7D",
+    "goals_for": 10,
+    "goals_against": 23,
+    "last5": "LLLLD",
     "recent": [
      {
       "result": "L",
-      "score": "1-3",
+      "score": "1-2",
       "home": true,
-      "opponent": "Al Hilal Riyadh",
-      "date": "2026-11-28"
+      "opponent": "Nacional Madeira",
+      "date": "2026-11-27"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": true,
+      "opponent": "Santa Clara",
+      "date": "2026-11-01"
+     },
+     {
+      "result": "L",
+      "score": "0-5",
+      "home": false,
+      "opponent": "Guimarães",
+      "date": "2026-10-23"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": true,
+      "opponent": "FC Porto",
+      "date": "2026-10-10"
      },
      {
       "result": "D",
       "score": "1-1",
       "home": false,
-      "opponent": "Al Taawoun",
-      "date": "2026-10-31"
-     },
-     {
-      "result": "W",
-      "score": "3-0",
-      "home": false,
-      "opponent": "Al-Kholood",
-      "date": "2026-10-24"
-     },
-     {
-      "result": "L",
-      "score": "1-4",
-      "home": true,
-      "opponent": "Ittihad Jeddah",
-      "date": "2026-10-20"
-     },
-     {
-      "result": "W",
-      "score": "1-0",
-      "home": false,
-      "opponent": "NEOM SC",
-      "date": "2026-10-17"
+      "opponent": "Gil Vicente FC",
+      "date": "2026-09-19"
      }
     ]
    },
-   "kickoff_local": "2026-12-03T11:40:00-03:00",
+   "kickoff_local": "2026-12-04T17:15:00-03:00",
    "has_odds": true,
    "odds_bookmaker": "365Scores",
    "is_cup": false,
-   "result": "hit",
+   "result": "pending",
    "clear": false,
    "below_bar": true
   }
