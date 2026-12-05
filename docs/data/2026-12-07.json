@@ -1,0 +1,938 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-05T16:11:14.569151-03:00",
+ "version": "0.1.0",
+ "count": 3,
+ "clear_count": 2,
+ "day_total": 20,
+ "games": [
+  {
+   "id": 4731447,
+   "s365_competition_id": 119,
+   "competition_name": "Superliga",
+   "start_time": "2026-12-07T18:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 1833,
+    "name": "Viborg"
+   },
+   "away": {
+    "id": 1835,
+    "name": "Sonderjyske"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 2.44,
+    "lambda_away": 0.83,
+    "expected_goals": 3.27,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.729,
+     "DRAW": 0.1637,
+     "AWAY": 0.1073,
+     "1X": 0.8927,
+     "X2": 0.271,
+     "12": 0.8363,
+     "OVER25": 0.6335,
+     "UNDER25": 0.3665,
+     "BTTS_YES": 0.5131,
+     "BTTS_NO": 0.4869
+    }
+   },
+   "pick": {
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do Viborg",
+    "model_prob": 0.729,
+    "trend_alignment": 1.0,
+    "confidence": 79,
+    "eligible": true,
+    "odd": 1.39,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: Viborg ou empate (1X)",
+     "model_prob": 0.8927,
+     "trend_alignment": 1.0,
+     "confidence": 79,
+     "eligible": true,
+     "odd": 1.13
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.6335,
+     "trend_alignment": 0.513,
+     "confidence": 35,
+     "eligible": true,
+     "odd": 2.09
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.5131,
+     "trend_alignment": 0.513,
+     "confidence": 20,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Sonderjyske",
+     "model_prob": 0.1073,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 6.25
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "HOME",
+     "team": "Sonderjyske",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Ambos marcaram em 4 dos últimos 5",
+     "strength": 0.43,
+     "favors": "BTTS_YES",
+     "team": "Sonderjyske",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "btts"
+    },
+    {
+     "label": "Melhor defesa da liga (0.9 sofridos/jogo)",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Viborg",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "HOME",
+     "team": "Viborg",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Pior defesa da liga (2.2 sofridos/jogo)",
+     "strength": 0.34,
+     "favors": "OVER",
+     "team": "Sonderjyske",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_bottom"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Sonderjyske",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Viborg é 3º · Sonderjyske é 12º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Viborg está 9 posições à frente",
+     "strength": 0.643,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "HOME",
+     "team": "Sonderjyske",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Melhor defesa da liga (0.9 sofridos/jogo)",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Viborg",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "HOME",
+     "team": "Viborg",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Sonderjyske",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Viborg está 9 posições à frente",
+     "strength": 0.643,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 79,
+   "league": {
+    "key": "denmark",
+    "name": "Superliga",
+    "country": "Dinamarca"
+   },
+   "home_team": {
+    "id": 1833,
+    "name": "Viborg",
+    "position": 3,
+    "played": 16,
+    "points": 30.0,
+    "record": "9V 3E 4D",
+    "goals_for": 26,
+    "goals_against": 15,
+    "last5": "WDWWL",
+    "recent": [
+     {
+      "result": "W",
+      "score": "4-2",
+      "home": false,
+      "opponent": "Lyngby",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": true,
+      "opponent": "Randers FC",
+      "date": "2026-11-22"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": false,
+      "opponent": "Odense",
+      "date": "2026-11-07"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Horsens",
+      "date": "2026-11-01"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": false,
+      "opponent": "Aarhus",
+      "date": "2026-10-25"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 1835,
+    "name": "Sonderjyske",
+    "position": 12,
+    "played": 16,
+    "points": 10.0,
+    "record": "2V 4E 10D",
+    "goals_for": 21,
+    "goals_against": 36,
+    "last5": "DLDLL",
+    "recent": [
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Brøndby IF",
+      "date": "2026-11-27"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": true,
+      "opponent": "Odense",
+      "date": "2026-11-22"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": false,
+      "opponent": "FC Midtjylland",
+      "date": "2026-11-08"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": true,
+      "opponent": "FC Copenhagen",
+      "date": "2026-11-02"
+     },
+     {
+      "result": "L",
+      "score": "1-5",
+      "home": false,
+      "opponent": "Horsens",
+      "date": "2026-10-25"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-07T15:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  },
+  {
+   "id": 4750763,
+   "s365_competition_id": 11,
+   "competition_name": "LaLiga",
+   "start_time": "2026-12-07T20:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 135,
+    "name": "Sevilla"
+   },
+   "away": {
+    "id": 152,
+    "name": "Malaga"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 2.17,
+    "lambda_away": 0.98,
+    "expected_goals": 3.15,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.6457,
+     "DRAW": 0.1952,
+     "AWAY": 0.1591,
+     "1X": 0.8409,
+     "X2": 0.3543,
+     "12": 0.8048,
+     "OVER25": 0.6104,
+     "UNDER25": 0.3896,
+     "BTTS_YES": 0.5537,
+     "BTTS_NO": 0.4463
+    }
+   },
+   "pick": {
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do Sevilla",
+    "model_prob": 0.6457,
+    "trend_alignment": 1.0,
+    "confidence": 72,
+    "eligible": true,
+    "odd": 1.43,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: Sevilla ou empate (1X)",
+     "model_prob": 0.8409,
+     "trend_alignment": 1.0,
+     "confidence": 72,
+     "eligible": true,
+     "odd": 1.1
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.6104,
+     "trend_alignment": 0.513,
+     "confidence": 32,
+     "eligible": true,
+     "odd": 1.8
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.5537,
+     "trend_alignment": 0.513,
+     "confidence": 25,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Malaga",
+     "model_prob": 0.1591,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 7.5
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "HOME",
+     "team": "Malaga",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Ambos marcaram em 4 dos últimos 5",
+     "strength": 0.43,
+     "favors": "BTTS_YES",
+     "team": "Malaga",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "btts"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "HOME",
+     "team": "Sevilla",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Pior defesa da liga (2.0 sofridos/jogo)",
+     "strength": 0.34,
+     "favors": "OVER",
+     "team": "Malaga",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_bottom"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Malaga",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Sevilla é 5º · Malaga é 20º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Sevilla está 15 posições à frente",
+     "strength": 0.8,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "HOME",
+     "team": "Malaga",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "HOME",
+     "team": "Sevilla",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Malaga",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Sevilla está 15 posições à frente",
+     "strength": 0.8,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 72,
+   "league": {
+    "key": "laliga",
+    "name": "LaLiga",
+    "country": "Espanha"
+   },
+   "home_team": {
+    "id": 135,
+    "name": "Sevilla",
+    "position": 5,
+    "played": 14,
+    "points": 22.0,
+    "record": "6V 4E 4D",
+    "goals_for": 22,
+    "goals_against": 22,
+    "last5": "WDDLW",
+    "recent": [
+     {
+      "result": "W",
+      "score": "4-2",
+      "home": false,
+      "opponent": "Real Sociedad",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Real Betis",
+      "date": "2026-11-21"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": true,
+      "opponent": "Alaves",
+      "date": "2026-11-06"
+     },
+     {
+      "result": "L",
+      "score": "1-3",
+      "home": false,
+      "opponent": "Getafe",
+      "date": "2026-11-01"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Osasuna",
+      "date": "2026-10-26"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 152,
+    "name": "Malaga",
+    "position": 20,
+    "played": 14,
+    "points": 5.0,
+    "record": "0V 5E 9D",
+    "goals_for": 12,
+    "goals_against": 28,
+    "last5": "LLLLD",
+    "recent": [
+     {
+      "result": "L",
+      "score": "3-4",
+      "home": true,
+      "opponent": "Athletic Bilbao",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": false,
+      "opponent": "Osasuna",
+      "date": "2026-11-22"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": true,
+      "opponent": "Racing Santander",
+      "date": "2026-11-07"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": false,
+      "opponent": "Real Betis",
+      "date": "2026-10-31"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Alaves",
+      "date": "2026-10-23"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-07T17:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  },
+  {
+   "id": 4766879,
+   "s365_competition_id": 81,
+   "competition_name": "1. Lig",
+   "start_time": "2026-12-07T14:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 72152,
+    "name": "Igdir Fk"
+   },
+   "away": {
+    "id": 948,
+    "name": "Sivasspor"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 2.18,
+    "lambda_away": 0.81,
+    "expected_goals": 2.99,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.6872,
+     "DRAW": 0.1871,
+     "AWAY": 0.1257,
+     "1X": 0.8743,
+     "X2": 0.3128,
+     "12": 0.8129,
+     "OVER25": 0.5734,
+     "UNDER25": 0.4266,
+     "BTTS_YES": 0.4913,
+     "BTTS_NO": 0.5087
+    }
+   },
+   "pick": {
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do Igdir Fk",
+    "model_prob": 0.6872,
+    "trend_alignment": 1.0,
+    "confidence": 77,
+    "eligible": true,
+    "odd": 1.37,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: Igdir Fk ou empate (1X)",
+     "model_prob": 0.8743,
+     "trend_alignment": 1.0,
+     "confidence": 77,
+     "eligible": true,
+     "odd": 1.09
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.5734,
+     "trend_alignment": 0.827,
+     "confidence": 38,
+     "eligible": false,
+     "odd": 1.61
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.4913,
+     "trend_alignment": 0.827,
+     "confidence": 29,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.5087,
+     "trend_alignment": 0.0,
+     "confidence": 1,
+     "eligible": false,
+     "odd": null
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 5 dos últimos 5",
+     "strength": 0.7,
+     "favors": "HOME",
+     "team": "Sivasspor",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Mais de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "OVER",
+     "team": "Sivasspor",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "over"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "HOME",
+     "team": "Igdir Fk",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Ambos marcaram em 4 dos últimos 5",
+     "strength": 0.43,
+     "favors": "BTTS_YES",
+     "team": "Igdir Fk",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "btts"
+    },
+    {
+     "label": "Pior defesa da liga (1.8 sofridos/jogo)",
+     "strength": 0.34,
+     "favors": "OVER",
+     "team": "Sivasspor",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_bottom"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Sivasspor",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Igdir Fk é 4º · Sivasspor é 18º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Igdir Fk está 14 posições à frente",
+     "strength": 0.8,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 5 dos últimos 5",
+     "strength": 0.7,
+     "favors": "HOME",
+     "team": "Sivasspor",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "HOME",
+     "team": "Igdir Fk",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Sivasspor",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Igdir Fk está 14 posições à frente",
+     "strength": 0.8,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 77,
+   "league": {
+    "key": "turkey2",
+    "name": "1. Lig",
+    "country": "Turquia"
+   },
+   "home_team": {
+    "id": 72152,
+    "name": "Igdir Fk",
+    "position": 4,
+    "played": 16,
+    "points": 29.0,
+    "record": "8V 5E 3D",
+    "goals_for": 21,
+    "goals_against": 16,
+    "last5": "LDDDW",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-3",
+      "home": false,
+      "opponent": "Pendikspor",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": true,
+      "opponent": "Ümraniyespor",
+      "date": "2026-11-20"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Sariyer",
+      "date": "2026-11-06"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Antalyaspor",
+      "date": "2026-11-01"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": false,
+      "opponent": "Bandırmaspor",
+      "date": "2026-10-24"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 948,
+    "name": "Sivasspor",
+    "position": 18,
+    "played": 16,
+    "points": 13.0,
+    "record": "2V 7E 7D",
+    "goals_for": 17,
+    "goals_against": 29,
+    "last5": "LLLLL",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-4",
+      "home": true,
+      "opponent": "Bodrumspor",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": false,
+      "opponent": "Bursaspor",
+      "date": "2026-11-22"
+     },
+     {
+      "result": "L",
+      "score": "1-3",
+      "home": false,
+      "opponent": "Van Spor FK",
+      "date": "2026-11-07"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": true,
+      "opponent": "Boluspor",
+      "date": "2026-11-01"
+     },
+     {
+      "result": "L",
+      "score": "0-4",
+      "home": false,
+      "opponent": "Ümraniyespor",
+      "date": "2026-10-24"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-07T11:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  }
+ ]
+}
