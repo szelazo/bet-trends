@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "generated_at": "2026-12-04T16:40:34.377788-03:00",
+ "generated_at": "2026-12-04T23:16:48.014633-03:00",
  "version": "0.1.0",
  "count": 5,
  "clear_count": 5,
@@ -71,7 +71,7 @@
      "trend_alignment": 0.427,
      "confidence": 30,
      "eligible": true,
-     "odd": 1.72
+     "odd": 1.8
     },
     {
      "selection": "BTTS_YES",
@@ -396,28 +396,28 @@
    "home_score": -1.0,
    "away_score": -1.0,
    "model": {
-    "lambda_home": 2.82,
+    "lambda_home": 2.83,
     "lambda_away": 0.82,
     "expected_goals": 3.65,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.7862,
-     "DRAW": 0.1326,
-     "AWAY": 0.0812,
-     "1X": 0.9188,
-     "X2": 0.2138,
-     "12": 0.8674,
-     "OVER25": 0.7044,
-     "UNDER25": 0.2956,
-     "BTTS_YES": 0.5267,
-     "BTTS_NO": 0.4733
+     "HOME": 0.7873,
+     "DRAW": 0.132,
+     "AWAY": 0.0806,
+     "1X": 0.9194,
+     "X2": 0.2127,
+     "12": 0.868,
+     "OVER25": 0.7053,
+     "UNDER25": 0.2947,
+     "BTTS_YES": 0.5263,
+     "BTTS_NO": 0.4737
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do AC Milan",
-    "model_prob": 0.7862,
+    "model_prob": 0.7873,
     "trend_alignment": 1.0,
     "confidence": 83,
     "eligible": true,
@@ -429,7 +429,7 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: AC Milan ou empate (1X)",
-     "model_prob": 0.9188,
+     "model_prob": 0.9194,
      "trend_alignment": 1.0,
      "confidence": 83,
      "eligible": true,
@@ -439,7 +439,7 @@
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.7044,
+     "model_prob": 0.7053,
      "trend_alignment": 0.635,
      "confidence": 49,
      "eligible": true,
@@ -449,7 +449,7 @@
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.5267,
+     "model_prob": 0.5263,
      "trend_alignment": 0.635,
      "confidence": 26,
      "eligible": false,
@@ -459,7 +459,7 @@
      "selection": "AWAY",
      "family": "1x2",
      "label": "Vitória do Parma",
-     "model_prob": 0.0812,
+     "model_prob": 0.0806,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
@@ -1084,7 +1084,7 @@
     "trend_alignment": 1.0,
     "confidence": 80,
     "eligible": true,
-    "odd": 1.25,
+    "odd": 1.26,
     "low_conviction": false
    },
    "alt_markets": [
@@ -1096,7 +1096,7 @@
      "trend_alignment": 1.0,
      "confidence": 80,
      "eligible": true,
-     "odd": 1.06
+     "odd": 1.07
     },
     {
      "selection": "OVER25",
