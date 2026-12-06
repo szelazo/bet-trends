@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-05T22:30:05.456721-03:00",
+ "generated_at": "2026-12-06T16:08:52.083816-03:00",
  "version": "0.1.0",
  "count": 3,
  "clear_count": 2,
@@ -49,7 +49,7 @@
     "trend_alignment": 1.0,
     "confidence": 79,
     "eligible": true,
-    "odd": 1.39,
+    "odd": 1.42,
     "low_conviction": false
    },
    "alt_markets": [
@@ -61,7 +61,7 @@
      "trend_alignment": 1.0,
      "confidence": 79,
      "eligible": true,
-     "odd": 1.13
+     "odd": 1.14
     },
     {
      "selection": "OVER25",
@@ -91,7 +91,7 @@
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 6.25
+     "odd": 5.76
     }
    ],
    "trends": [
@@ -347,23 +347,23 @@
     "expected_goals": 3.15,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.645,
-     "DRAW": 0.1957,
-     "AWAY": 0.1593,
-     "1X": 0.8407,
-     "X2": 0.355,
-     "12": 0.8043,
-     "OVER25": 0.6085,
-     "UNDER25": 0.3915,
-     "BTTS_YES": 0.5525,
-     "BTTS_NO": 0.4475
+     "HOME": 0.6454,
+     "DRAW": 0.1954,
+     "AWAY": 0.1592,
+     "1X": 0.8408,
+     "X2": 0.3546,
+     "12": 0.8046,
+     "OVER25": 0.6097,
+     "UNDER25": 0.3903,
+     "BTTS_YES": 0.5533,
+     "BTTS_NO": 0.4467
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do Sevilla",
-    "model_prob": 0.645,
+    "model_prob": 0.6454,
     "trend_alignment": 1.0,
     "confidence": 72,
     "eligible": true,
@@ -375,7 +375,7 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: Sevilla ou empate (1X)",
-     "model_prob": 0.8407,
+     "model_prob": 0.8408,
      "trend_alignment": 1.0,
      "confidence": 72,
      "eligible": true,
@@ -385,7 +385,7 @@
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.6085,
+     "model_prob": 0.6097,
      "trend_alignment": 0.513,
      "confidence": 32,
      "eligible": true,
@@ -395,7 +395,7 @@
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.5525,
+     "model_prob": 0.5533,
      "trend_alignment": 0.513,
      "confidence": 25,
      "eligible": false,
@@ -405,7 +405,7 @@
      "selection": "AWAY",
      "family": "1x2",
      "label": "Vitória do Malaga",
-     "model_prob": 0.1593,
+     "model_prob": 0.1592,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
@@ -642,28 +642,28 @@
    "home_score": -1.0,
    "away_score": -1.0,
    "model": {
-    "lambda_home": 2.18,
+    "lambda_home": 2.17,
     "lambda_away": 0.81,
-    "expected_goals": 2.99,
+    "expected_goals": 2.98,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.6872,
-     "DRAW": 0.1871,
-     "AWAY": 0.1257,
-     "1X": 0.8743,
-     "X2": 0.3128,
-     "12": 0.8129,
-     "OVER25": 0.5734,
-     "UNDER25": 0.4266,
-     "BTTS_YES": 0.4913,
-     "BTTS_NO": 0.5087
+     "HOME": 0.6851,
+     "DRAW": 0.188,
+     "AWAY": 0.1269,
+     "1X": 0.8731,
+     "X2": 0.3149,
+     "12": 0.812,
+     "OVER25": 0.5719,
+     "UNDER25": 0.4281,
+     "BTTS_YES": 0.4916,
+     "BTTS_NO": 0.5084
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do Igdir Fk",
-    "model_prob": 0.6872,
+    "model_prob": 0.6851,
     "trend_alignment": 1.0,
     "confidence": 77,
     "eligible": true,
@@ -675,7 +675,7 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: Igdir Fk ou empate (1X)",
-     "model_prob": 0.8743,
+     "model_prob": 0.8731,
      "trend_alignment": 1.0,
      "confidence": 77,
      "eligible": true,
@@ -685,7 +685,7 @@
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.5734,
+     "model_prob": 0.5719,
      "trend_alignment": 0.827,
      "confidence": 38,
      "eligible": false,
@@ -695,7 +695,7 @@
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.4913,
+     "model_prob": 0.4916,
      "trend_alignment": 0.827,
      "confidence": 29,
      "eligible": false,
@@ -705,7 +705,7 @@
      "selection": "BTTS_NO",
      "family": "btts",
      "label": "Ambos marcam: não",
-     "model_prob": 0.5087,
+     "model_prob": 0.5084,
      "trend_alignment": 0.0,
      "confidence": 1,
      "eligible": false,
@@ -768,7 +768,7 @@
      "kind": "winless_streak"
     },
     {
-     "label": "Igdir Fk é 4º · Sivasspor é 18º",
+     "label": "Igdir Fk é 5º · Sivasspor é 18º",
      "strength": 0.0,
      "favors": null,
      "team": null,
@@ -777,7 +777,7 @@
      "kind": "positions"
     },
     {
-     "label": "Igdir Fk está 14 posições à frente",
+     "label": "Igdir Fk está 13 posições à frente",
      "strength": 0.8,
      "favors": "HOME",
      "team": null,
@@ -815,7 +815,7 @@
      "kind": "winless_streak"
     },
     {
-     "label": "Igdir Fk está 14 posições à frente",
+     "label": "Igdir Fk está 13 posições à frente",
      "strength": 0.8,
      "favors": "HOME",
      "team": null,
@@ -833,7 +833,7 @@
    "home_team": {
     "id": 72152,
     "name": "Igdir Fk",
-    "position": 4,
+    "position": 5,
     "played": 16,
     "points": 29.0,
     "record": "8V 5E 3D",

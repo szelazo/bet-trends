@@ -1,0 +1,912 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-06T16:08:52.846732-03:00",
+ "version": "0.1.0",
+ "count": 3,
+ "clear_count": 1,
+ "day_total": 23,
+ "games": [
+  {
+   "id": 4784266,
+   "s365_competition_id": 18,
+   "competition_name": "Serie B",
+   "start_time": "2026-12-08T14:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 261,
+    "name": "Vicenza"
+   },
+   "away": {
+    "id": 251,
+    "name": "Mantova"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.21,
+    "lambda_away": 1.69,
+    "expected_goals": 2.9,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.2751,
+     "DRAW": 0.2403,
+     "AWAY": 0.4846,
+     "1X": 0.5154,
+     "X2": 0.7249,
+     "12": 0.7597,
+     "OVER25": 0.5533,
+     "UNDER25": 0.4467,
+     "BTTS_YES": 0.5721,
+     "BTTS_NO": 0.4279
+    }
+   },
+   "pick": {
+    "selection": "X2",
+    "family": "double_chance",
+    "label": "Dupla chance: Mantova ou empate (X2)",
+    "model_prob": 0.7249,
+    "trend_alignment": 1.0,
+    "confidence": 57,
+    "eligible": true,
+    "odd": 1.33,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Mantova",
+     "model_prob": 0.4846,
+     "trend_alignment": 1.0,
+     "confidence": 49,
+     "eligible": true,
+     "odd": 2.05
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.5721,
+     "trend_alignment": 0.279,
+     "confidence": 19,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.5533,
+     "trend_alignment": 0.279,
+     "confidence": 17,
+     "eligible": false,
+     "odd": 1.85
+    },
+    {
+     "selection": "HOME",
+     "family": "1x2",
+     "label": "Vitória do Vicenza",
+     "model_prob": 0.2751,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 3.3
+    }
+   ],
+   "trends": [
+    {
+     "label": "Não venceu nenhum dos últimos 5",
+     "strength": 0.55,
+     "favors": "AWAY",
+     "team": "Vicenza",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "winless"
+    },
+    {
+     "label": "Ambos marcaram em 4 dos últimos 5",
+     "strength": 0.43,
+     "favors": "BTTS_YES",
+     "team": "Vicenza",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "btts"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "Mantova",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Não sofreu gol em 3 dos últimos 5",
+     "strength": 0.39,
+     "favors": "UNDER",
+     "team": "Mantova",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "clean_sheets"
+    },
+    {
+     "label": "Pior defesa da liga (1.9 sofridos/jogo)",
+     "strength": 0.34,
+     "favors": "OVER",
+     "team": "Vicenza",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_bottom"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "Vicenza",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Vicenza é 19º · Mantova é 3º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Mantova está 16 posições à frente",
+     "strength": 0.8,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Não venceu nenhum dos últimos 5",
+     "strength": 0.55,
+     "favors": "AWAY",
+     "team": "Vicenza",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "winless"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "Mantova",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "Vicenza",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Mantova está 16 posições à frente",
+     "strength": 0.8,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 57,
+   "league": {
+    "key": "serie_b_ita",
+    "name": "Serie B",
+    "country": "Itália"
+   },
+   "home_team": {
+    "id": 261,
+    "name": "Vicenza",
+    "position": 19,
+    "played": 15,
+    "points": 12.0,
+    "record": "2V 6E 7D",
+    "goals_for": 18,
+    "goals_against": 29,
+    "last5": "DDLDL",
+    "recent": [
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Padova",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Cesena",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": true,
+      "opponent": "Carrarese",
+      "date": "2026-11-24"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": false,
+      "opponent": "Ascoli",
+      "date": "2026-11-21"
+     },
+     {
+      "result": "L",
+      "score": "1-4",
+      "home": true,
+      "opponent": "Cremonese",
+      "date": "2026-11-08"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 251,
+    "name": "Mantova",
+    "position": 3,
+    "played": 15,
+    "points": 26.0,
+    "record": "7V 5E 3D",
+    "goals_for": 23,
+    "goals_against": 17,
+    "last5": "DWWLD",
+    "recent": [
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": true,
+      "opponent": "Ascoli",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": false,
+      "opponent": "Sudtirol",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "W",
+      "score": "3-0",
+      "home": true,
+      "opponent": "Arezzo",
+      "date": "2026-11-25"
+     },
+     {
+      "result": "L",
+      "score": "1-4",
+      "home": false,
+      "opponent": "Avellino",
+      "date": "2026-11-22"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": true,
+      "opponent": "Hellas Verona",
+      "date": "2026-11-07"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-08T11:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  },
+  {
+   "id": 4828404,
+   "s365_competition_id": 572,
+   "competition_name": "UEFA Champions League",
+   "start_time": "2026-12-08T20:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 331,
+    "name": "Bayern Munich"
+   },
+   "away": {
+    "id": 1789,
+    "name": "Slavia Praha"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 2.78,
+    "lambda_away": 0.96,
+    "expected_goals": 3.73,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.7524,
+     "DRAW": 0.1447,
+     "AWAY": 0.1029,
+     "1X": 0.8971,
+     "X2": 0.2476,
+     "12": 0.8553,
+     "OVER25": 0.7192,
+     "UNDER25": 0.2808,
+     "BTTS_YES": 0.577,
+     "BTTS_NO": 0.423
+    }
+   },
+   "pick": {
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do Bayern Munich",
+    "model_prob": 0.7524,
+    "trend_alignment": 0.963,
+    "confidence": 79,
+    "eligible": true,
+    "odd": 1.17,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: Bayern Munich ou empate (1X)",
+     "model_prob": 0.8971,
+     "trend_alignment": 0.963,
+     "confidence": 79,
+     "eligible": true,
+     "odd": 1.02
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.7192,
+     "trend_alignment": 0.0,
+     "confidence": 28,
+     "eligible": true,
+     "odd": 1.62
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.577,
+     "trend_alignment": 0.0,
+     "confidence": 10,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.2808,
+     "trend_alignment": 0.12,
+     "confidence": 4,
+     "eligible": false,
+     "odd": 2.31
+    }
+   ],
+   "trends": [
+    {
+     "label": "Invicto em 5 dos últimos 5 em casa",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Bayern Munich",
+     "side": "HOME",
+     "group": "casa_fora",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Marcou em todos os últimos 5 em casa",
+     "strength": 0.3,
+     "favors": "OVER",
+     "team": "Bayern Munich",
+     "side": "HOME",
+     "group": "casa_fora",
+     "kind": "always_score"
+    },
+    {
+     "label": "Invicto em 8 dos últimos 9",
+     "strength": 0.511,
+     "favors": "HOME",
+     "team": "Bayern Munich",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Invicto em 3 dos últimos 4 fora de casa",
+     "strength": 0.462,
+     "favors": "AWAY",
+     "team": "Slavia Praha",
+     "side": "AWAY",
+     "group": "casa_fora",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Menos de 2.5 gols em 3 dos últimos 4 fora de casa",
+     "strength": 0.45,
+     "favors": "UNDER",
+     "team": "Slavia Praha",
+     "side": "AWAY",
+     "group": "casa_fora",
+     "kind": "under"
+    },
+    {
+     "label": "Bayern Munich é 15º · Slavia Praha é 35º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Bayern Munich está 20 posições à frente",
+     "strength": 0.8,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Invicto em 5 dos últimos 5 em casa",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Bayern Munich",
+     "side": "HOME",
+     "group": "casa_fora",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Invicto em 8 dos últimos 9",
+     "strength": 0.511,
+     "favors": "HOME",
+     "team": "Bayern Munich",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Bayern Munich está 20 posições à frente",
+     "strength": 0.8,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 79,
+   "league": {
+    "key": "ucl",
+    "name": "UEFA Champions League",
+    "country": "Europa"
+   },
+   "home_team": {
+    "id": 331,
+    "name": "Bayern Munich",
+    "position": 15,
+    "played": 5,
+    "points": 8.0,
+    "record": "2V 2E 1D",
+    "goals_for": 13,
+    "goals_against": 7,
+    "last5": "WWDLD",
+    "recent": [
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "SC Paderborn 07",
+      "date": "2026-12-04"
+     },
+     {
+      "result": "W",
+      "score": "6-1",
+      "home": true,
+      "opponent": "Hertha Berlin",
+      "date": "2026-12-01"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": false,
+      "opponent": "Hamburger SV",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": false,
+      "opponent": "Lille",
+      "date": "2026-11-25"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "1. FC Köln",
+      "date": "2026-11-20"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 1789,
+    "name": "Slavia Praha",
+    "position": 35,
+    "played": 5,
+    "points": 1.0,
+    "record": "0V 1E 4D",
+    "goals_for": 5,
+    "goals_against": 10,
+    "last5": "WWLWL",
+    "recent": [
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": false,
+      "opponent": "Pardubice",
+      "date": "2026-12-04"
+     },
+     {
+      "result": "W",
+      "score": "3-2",
+      "home": true,
+      "opponent": "Banik Ostrava",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": true,
+      "opponent": "Villarreal",
+      "date": "2026-11-25"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": false,
+      "opponent": "Sigma Olomouc",
+      "date": "2026-11-21"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": true,
+      "opponent": "Arsenal",
+      "date": "2026-11-04"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-08T17:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  },
+  {
+   "id": 4804766,
+   "s365_competition_id": 552,
+   "competition_name": "Premier League",
+   "start_time": "2026-12-08T15:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 50527,
+    "name": "National Bank Of Egypt"
+   },
+   "away": {
+    "id": 8308,
+    "name": "El Gounah"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.63,
+    "lambda_away": 0.72,
+    "expected_goals": 2.35,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.5902,
+     "DRAW": 0.2452,
+     "AWAY": 0.1646,
+     "1X": 0.8354,
+     "X2": 0.4098,
+     "12": 0.7548,
+     "OVER25": 0.4177,
+     "UNDER25": 0.5823,
+     "BTTS_YES": 0.4143,
+     "BTTS_NO": 0.5857
+    }
+   },
+   "pick": {
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do National Bank Of Egypt",
+    "model_prob": 0.5902,
+    "trend_alignment": 1.0,
+    "confidence": 72,
+    "eligible": true,
+    "odd": 1.62,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: National Bank Of Egypt ou empate (1X)",
+     "model_prob": 0.8354,
+     "trend_alignment": 1.0,
+     "confidence": 72,
+     "eligible": true,
+     "odd": 1.15
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.5823,
+     "trend_alignment": 0.055,
+     "confidence": 13,
+     "eligible": false,
+     "odd": 1.6
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.5857,
+     "trend_alignment": 0.055,
+     "confidence": 13,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do El Gounah",
+     "model_prob": 0.1646,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 5.55
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "HOME",
+     "team": "El Gounah",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Ambos marcaram em 4 dos últimos 5",
+     "strength": 0.43,
+     "favors": "BTTS_YES",
+     "team": "El Gounah",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "btts"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "HOME",
+     "team": "National Bank Of Egypt",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Menos de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "UNDER",
+     "team": "National Bank Of Egypt",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "under"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "El Gounah",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "National Bank Of Egypt é 8º · El Gounah é 20º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "National Bank Of Egypt está 12 posições à frente",
+     "strength": 0.8,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "HOME",
+     "team": "El Gounah",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "HOME",
+     "team": "National Bank Of Egypt",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "El Gounah",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "National Bank Of Egypt está 12 posições à frente",
+     "strength": 0.8,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 72,
+   "league": {
+    "key": "egypt",
+    "name": "Premier League",
+    "country": "Egito"
+   },
+   "home_team": {
+    "id": 50527,
+    "name": "National Bank Of Egypt",
+    "position": 8,
+    "played": 9,
+    "points": 12.0,
+    "record": "3V 3E 3D",
+    "goals_for": 10,
+    "goals_against": 10,
+    "last5": "DDDWL",
+    "recent": [
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Smouha",
+      "date": "2026-11-24"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Al Masry",
+      "date": "2026-10-28"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Wadi Degla",
+      "date": "2026-10-20"
+     },
+     {
+      "result": "W",
+      "score": "3-0",
+      "home": true,
+      "opponent": "El Geish",
+      "date": "2026-10-13"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": false,
+      "opponent": "Ceramica Cleopatra",
+      "date": "2026-09-14"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 8308,
+    "name": "El Gounah",
+    "position": 20,
+    "played": 9,
+    "points": 3.0,
+    "record": "0V 3E 6D",
+    "goals_for": 6,
+    "goals_against": 13,
+    "last5": "LDLLL",
+    "recent": [
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": true,
+      "opponent": "Zamalek SC",
+      "date": "2026-11-23"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Petrol Asyut",
+      "date": "2026-10-30"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": true,
+      "opponent": "Smouha",
+      "date": "2026-10-19"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": false,
+      "opponent": "Al Ittehad",
+      "date": "2026-10-13"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": true,
+      "opponent": "Petrojet",
+      "date": "2026-09-16"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-08T12:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  }
+ ]
+}
