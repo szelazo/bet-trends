@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-06T16:08:52.846732-03:00",
+ "generated_at": "2026-12-06T22:45:44.785072-03:00",
  "version": "0.1.0",
  "count": 3,
  "clear_count": 1,
@@ -25,20 +25,20 @@
    "away_score": -1.0,
    "model": {
     "lambda_home": 1.21,
-    "lambda_away": 1.69,
-    "expected_goals": 2.9,
+    "lambda_away": 1.68,
+    "expected_goals": 2.89,
     "sample_factor": 1.0,
     "probs": {
      "HOME": 0.2751,
-     "DRAW": 0.2403,
-     "AWAY": 0.4846,
-     "1X": 0.5154,
+     "DRAW": 0.2406,
+     "AWAY": 0.4842,
+     "1X": 0.5158,
      "X2": 0.7249,
-     "12": 0.7597,
-     "OVER25": 0.5533,
-     "UNDER25": 0.4467,
-     "BTTS_YES": 0.5721,
-     "BTTS_NO": 0.4279
+     "12": 0.7594,
+     "OVER25": 0.5519,
+     "UNDER25": 0.4481,
+     "BTTS_YES": 0.5711,
+     "BTTS_NO": 0.4289
     }
    },
    "pick": {
@@ -57,7 +57,7 @@
      "selection": "AWAY",
      "family": "1x2",
      "label": "Vitória do Mantova",
-     "model_prob": 0.4846,
+     "model_prob": 0.4842,
      "trend_alignment": 1.0,
      "confidence": 49,
      "eligible": true,
@@ -67,7 +67,7 @@
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.5721,
+     "model_prob": 0.5711,
      "trend_alignment": 0.279,
      "confidence": 19,
      "eligible": false,
@@ -77,7 +77,7 @@
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.5533,
+     "model_prob": 0.5519,
      "trend_alignment": 0.279,
      "confidence": 17,
      "eligible": false,
@@ -358,7 +358,7 @@
     "trend_alignment": 0.963,
     "confidence": 79,
     "eligible": true,
-    "odd": 1.17,
+    "odd": 1.15,
     "low_conviction": false
    },
    "alt_markets": [

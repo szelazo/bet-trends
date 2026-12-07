@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-06T16:08:52.083816-03:00",
+ "generated_at": "2026-12-06T22:45:44.029674-03:00",
  "version": "0.1.0",
  "count": 3,
  "clear_count": 2,
@@ -49,7 +49,7 @@
     "trend_alignment": 1.0,
     "confidence": 79,
     "eligible": true,
-    "odd": 1.42,
+    "odd": 1.39,
     "low_conviction": false
    },
    "alt_markets": [
@@ -61,7 +61,7 @@
      "trend_alignment": 1.0,
      "confidence": 79,
      "eligible": true,
-     "odd": 1.14
+     "odd": 1.13
     },
     {
      "selection": "OVER25",
@@ -91,7 +91,7 @@
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 5.76
+     "odd": 6.25
     }
    ],
    "trends": [
@@ -342,28 +342,28 @@
    "home_score": -1.0,
    "away_score": -1.0,
    "model": {
-    "lambda_home": 2.17,
-    "lambda_away": 0.98,
-    "expected_goals": 3.15,
+    "lambda_home": 2.16,
+    "lambda_away": 0.97,
+    "expected_goals": 3.13,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.6454,
-     "DRAW": 0.1954,
-     "AWAY": 0.1592,
-     "1X": 0.8408,
-     "X2": 0.3546,
-     "12": 0.8046,
-     "OVER25": 0.6097,
-     "UNDER25": 0.3903,
-     "BTTS_YES": 0.5533,
-     "BTTS_NO": 0.4467
+     "HOME": 0.6436,
+     "DRAW": 0.1967,
+     "AWAY": 0.1597,
+     "1X": 0.8403,
+     "X2": 0.3564,
+     "12": 0.8033,
+     "OVER25": 0.605,
+     "UNDER25": 0.395,
+     "BTTS_YES": 0.5502,
+     "BTTS_NO": 0.4498
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do Sevilla",
-    "model_prob": 0.6454,
+    "model_prob": 0.6436,
     "trend_alignment": 1.0,
     "confidence": 72,
     "eligible": true,
@@ -375,7 +375,7 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: Sevilla ou empate (1X)",
-     "model_prob": 0.8408,
+     "model_prob": 0.8403,
      "trend_alignment": 1.0,
      "confidence": 72,
      "eligible": true,
@@ -385,7 +385,7 @@
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.6097,
+     "model_prob": 0.605,
      "trend_alignment": 0.513,
      "confidence": 32,
      "eligible": true,
@@ -395,9 +395,9 @@
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.5533,
+     "model_prob": 0.5502,
      "trend_alignment": 0.513,
-     "confidence": 25,
+     "confidence": 24,
      "eligible": false,
      "odd": null
     },
@@ -405,7 +405,7 @@
      "selection": "AWAY",
      "family": "1x2",
      "label": "Vitória do Malaga",
-     "model_prob": 0.1592,
+     "model_prob": 0.1597,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
