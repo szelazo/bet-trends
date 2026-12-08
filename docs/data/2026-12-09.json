@@ -1,0 +1,920 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-07T21:25:14.696015-03:00",
+ "version": "0.1.0",
+ "count": 3,
+ "clear_count": 2,
+ "day_total": 23,
+ "games": [
+  {
+   "id": 4784273,
+   "s365_competition_id": 18,
+   "competition_name": "Serie B",
+   "start_time": "2026-12-09T19:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 321,
+    "name": "Arezzo"
+   },
+   "away": {
+    "id": 264,
+    "name": "Cesena"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 0.87,
+    "lambda_away": 1.56,
+    "expected_goals": 2.44,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.2101,
+     "DRAW": 0.2542,
+     "AWAY": 0.5357,
+     "1X": 0.4643,
+     "X2": 0.7899,
+     "12": 0.7458,
+     "OVER25": 0.4403,
+     "UNDER25": 0.5597,
+     "BTTS_YES": 0.4609,
+     "BTTS_NO": 0.5391
+    }
+   },
+   "pick": {
+    "selection": "X2",
+    "family": "double_chance",
+    "label": "Dupla chance: Cesena ou empate (X2)",
+    "model_prob": 0.7899,
+    "trend_alignment": 1.0,
+    "confidence": 65,
+    "eligible": true,
+    "odd": 1.39,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Cesena",
+     "model_prob": 0.5357,
+     "trend_alignment": 1.0,
+     "confidence": 54,
+     "eligible": true,
+     "odd": 2.31
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.5597,
+     "trend_alignment": 0.369,
+     "confidence": 21,
+     "eligible": false,
+     "odd": 1.73
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.5391,
+     "trend_alignment": 0.369,
+     "confidence": 18,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "HOME",
+     "family": "1x2",
+     "label": "Vitória do Arezzo",
+     "model_prob": 0.2101,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 2.99
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "AWAY",
+     "team": "Arezzo",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Ambos marcaram só 1x nos últimos 5",
+     "strength": 0.39,
+     "favors": "BTTS_NO",
+     "team": "Arezzo",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "no_btts"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "Cesena",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Menos de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "UNDER",
+     "team": "Cesena",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "under"
+    },
+    {
+     "label": "Pior defesa da liga (1.8 sofridos/jogo)",
+     "strength": 0.34,
+     "favors": "OVER",
+     "team": "Arezzo",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_bottom"
+    },
+    {
+     "label": "Arezzo é 17º · Cesena é 7º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Cesena está 10 posições à frente",
+     "strength": 0.714,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "AWAY",
+     "team": "Arezzo",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "Cesena",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Cesena está 10 posições à frente",
+     "strength": 0.714,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 65,
+   "league": {
+    "key": "serie_b_ita",
+    "name": "Serie B",
+    "country": "Itália"
+   },
+   "home_team": {
+    "id": 321,
+    "name": "Arezzo",
+    "position": 17,
+    "played": 15,
+    "points": 15.0,
+    "record": "4V 3E 8D",
+    "goals_for": 11,
+    "goals_against": 27,
+    "last5": "LWLDL",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-3",
+      "home": false,
+      "opponent": "Modena",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Pisa",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "L",
+      "score": "0-3",
+      "home": false,
+      "opponent": "Mantova",
+      "date": "2026-11-25"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Padova",
+      "date": "2026-11-22"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": false,
+      "opponent": "Juve Stabia",
+      "date": "2026-11-07"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 264,
+    "name": "Cesena",
+    "position": 7,
+    "played": 15,
+    "points": 22.0,
+    "record": "5V 7E 3D",
+    "goals_for": 20,
+    "goals_against": 18,
+    "last5": "LDWWW",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": true,
+      "opponent": "Carrarese",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Vicenza",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "W",
+      "score": "5-1",
+      "home": true,
+      "opponent": "Ascoli",
+      "date": "2026-11-24"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": false,
+      "opponent": "Hellas Verona",
+      "date": "2026-11-20"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Catanzaro",
+      "date": "2026-11-07"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-09T16:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  },
+  {
+   "id": 4784267,
+   "s365_competition_id": 18,
+   "competition_name": "Serie B",
+   "start_time": "2026-12-09T18:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 316,
+    "name": "Hellas Verona"
+   },
+   "away": {
+    "id": 262,
+    "name": "Avellino"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.23,
+    "lambda_away": 1.43,
+    "expected_goals": 2.66,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.3244,
+     "DRAW": 0.2588,
+     "AWAY": 0.4168,
+     "1X": 0.5832,
+     "X2": 0.6756,
+     "12": 0.7412,
+     "OVER25": 0.4969,
+     "UNDER25": 0.5031,
+     "BTTS_YES": 0.5387,
+     "BTTS_NO": 0.4613
+    }
+   },
+   "pick": {
+    "selection": "X2",
+    "family": "double_chance",
+    "label": "Dupla chance: Avellino ou empate (X2)",
+    "model_prob": 0.6756,
+    "trend_alignment": 1.0,
+    "confidence": 50,
+    "eligible": true,
+    "odd": 2.12,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Avellino",
+     "model_prob": 0.4168,
+     "trend_alignment": 1.0,
+     "confidence": 43,
+     "eligible": false,
+     "odd": 4.5
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.5387,
+     "trend_alignment": 0.287,
+     "confidence": 15,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.4969,
+     "trend_alignment": 0.287,
+     "confidence": 10,
+     "eligible": false,
+     "odd": 1.79
+    },
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: Hellas Verona ou empate (1X)",
+     "model_prob": 0.5832,
+     "trend_alignment": 0.0,
+     "confidence": 5,
+     "eligible": false,
+     "odd": 1.21
+    }
+   ],
+   "trends": [
+    {
+     "label": "Não venceu nenhum dos últimos 5",
+     "strength": 0.55,
+     "favors": "AWAY",
+     "team": "Hellas Verona",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "winless"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "Avellino",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Ambos marcaram em 4 dos últimos 5",
+     "strength": 0.43,
+     "favors": "BTTS_YES",
+     "team": "Avellino",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "btts"
+    },
+    {
+     "label": "2ª melhor defesa da liga (1.0 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "AWAY",
+     "team": "Avellino",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "Hellas Verona",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Hellas Verona é 12º · Avellino é 5º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Avellino está 7 posições à frente",
+     "strength": 0.5,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Não venceu nenhum dos últimos 5",
+     "strength": 0.55,
+     "favors": "AWAY",
+     "team": "Hellas Verona",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "winless"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "Avellino",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "2ª melhor defesa da liga (1.0 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "AWAY",
+     "team": "Avellino",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "Hellas Verona",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Avellino está 7 posições à frente",
+     "strength": 0.5,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 50,
+   "league": {
+    "key": "serie_b_ita",
+    "name": "Serie B",
+    "country": "Itália"
+   },
+   "home_team": {
+    "id": 316,
+    "name": "Hellas Verona",
+    "position": 12,
+    "played": 15,
+    "points": 18.0,
+    "record": "4V 6E 5D",
+    "goals_for": 24,
+    "goals_against": 21,
+    "last5": "DDLLD",
+    "recent": [
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": true,
+      "opponent": "Palermo",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": false,
+      "opponent": "Empoli",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": false,
+      "opponent": "Virtus Entella",
+      "date": "2026-11-24"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": true,
+      "opponent": "Cesena",
+      "date": "2026-11-20"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": false,
+      "opponent": "Mantova",
+      "date": "2026-11-07"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 262,
+    "name": "Avellino",
+    "position": 5,
+    "played": 15,
+    "points": 23.0,
+    "record": "6V 5E 4D",
+    "goals_for": 23,
+    "goals_against": 15,
+    "last5": "DLWWD",
+    "recent": [
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Sudtirol",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": false,
+      "opponent": "Catanzaro",
+      "date": "2026-11-30"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": false,
+      "opponent": "Cremonese",
+      "date": "2026-11-25"
+     },
+     {
+      "result": "W",
+      "score": "4-1",
+      "home": true,
+      "opponent": "Mantova",
+      "date": "2026-11-22"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Benevento",
+      "date": "2026-11-07"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-09T15:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  },
+  {
+   "id": 4804772,
+   "s365_competition_id": 552,
+   "competition_name": "Premier League",
+   "start_time": "2026-12-09T18:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 8201,
+    "name": "Zamalek SC"
+   },
+   "away": {
+    "id": 8303,
+    "name": "Al Masry"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.36,
+    "lambda_away": 0.71,
+    "expected_goals": 2.07,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.5252,
+     "DRAW": 0.2806,
+     "AWAY": 0.1942,
+     "1X": 0.8058,
+     "X2": 0.4748,
+     "12": 0.7194,
+     "OVER25": 0.342,
+     "UNDER25": 0.658,
+     "BTTS_YES": 0.3771,
+     "BTTS_NO": 0.6229
+    }
+   },
+   "pick": {
+    "selection": "1X",
+    "family": "double_chance",
+    "label": "Dupla chance: Zamalek SC ou empate (1X)",
+    "model_prob": 0.8058,
+    "trend_alignment": 1.0,
+    "confidence": 68,
+    "eligible": true,
+    "odd": 1.35,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "HOME",
+     "family": "1x2",
+     "label": "Vitória do Zamalek SC",
+     "model_prob": 0.5252,
+     "trend_alignment": 1.0,
+     "confidence": 53,
+     "eligible": true,
+     "odd": 2.19
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.658,
+     "trend_alignment": 0.657,
+     "confidence": 44,
+     "eligible": true,
+     "odd": 1.67
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.6229,
+     "trend_alignment": 0.657,
+     "confidence": 39,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Al Masry",
+     "model_prob": 0.1942,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 3.18
+    }
+   ],
+   "trends": [
+    {
+     "label": "5 vitórias seguidas",
+     "strength": 1.0,
+     "favors": "HOME",
+     "team": "Zamalek SC",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "win_streak"
+    },
+    {
+     "label": "Venceu 6 dos últimos 7",
+     "strength": 0.679,
+     "favors": "HOME",
+     "team": "Zamalek SC",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Menos de 2.5 gols em 5 dos últimos 7",
+     "strength": 0.436,
+     "favors": "UNDER",
+     "team": "Zamalek SC",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "under"
+    },
+    {
+     "label": "Menos de 2.5 gols em 5 dos últimos 5",
+     "strength": 0.55,
+     "favors": "UNDER",
+     "team": "Al Masry",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "under"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "Al Masry",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "2ª melhor defesa da liga (0.6 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "HOME",
+     "team": "Zamalek SC",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Zamalek SC é 2º · Al Masry é 9º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Zamalek SC está 7 posições à frente",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "5 vitórias seguidas",
+     "strength": 1.0,
+     "favors": "HOME",
+     "team": "Zamalek SC",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "win_streak"
+    },
+    {
+     "label": "Venceu 6 dos últimos 7",
+     "strength": 0.679,
+     "favors": "HOME",
+     "team": "Zamalek SC",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "2ª melhor defesa da liga (0.6 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "HOME",
+     "team": "Zamalek SC",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Zamalek SC está 7 posições à frente",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 68,
+   "league": {
+    "key": "egypt",
+    "name": "Premier League",
+    "country": "Egito"
+   },
+   "home_team": {
+    "id": 8201,
+    "name": "Zamalek SC",
+    "position": 2,
+    "played": 9,
+    "points": 22.0,
+    "record": "7V 1E 1D",
+    "goals_for": 13,
+    "goals_against": 5,
+    "last5": "WWWWW",
+    "recent": [
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": false,
+      "opponent": "MC Alger",
+      "date": "2026-12-04"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Club Africain Tunis",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": false,
+      "opponent": "El Gounah",
+      "date": "2026-11-23"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": true,
+      "opponent": "Al Mokawloon Al Arab",
+      "date": "2026-10-28"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": false,
+      "opponent": "Petrol Asyut",
+      "date": "2026-10-20"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 8303,
+    "name": "Al Masry",
+    "position": 9,
+    "played": 9,
+    "points": 12.0,
+    "record": "3V 3E 3D",
+    "goals_for": 10,
+    "goals_against": 10,
+    "last5": "WDDDL",
+    "recent": [
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Petrol Asyut",
+      "date": "2026-11-24"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "National Bank Of Egypt",
+      "date": "2026-10-28"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Abo Qir Semad",
+      "date": "2026-10-19"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "El Qanah FC",
+      "date": "2026-10-11"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": true,
+      "opponent": "Al Ittehad",
+      "date": "2026-09-15"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-09T15:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  }
+ ]
+}
