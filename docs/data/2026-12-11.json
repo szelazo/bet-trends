@@ -1,0 +1,928 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-09T01:33:51.973976-03:00",
+ "version": "0.1.0",
+ "count": 3,
+ "clear_count": 3,
+ "day_total": 23,
+ "games": [
+  {
+   "id": 4789404,
+   "s365_competition_id": 649,
+   "competition_name": "Saudi League",
+   "start_time": "2026-12-11T11:40:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 8947,
+    "name": "Qadisiya"
+   },
+   "away": {
+    "id": 8942,
+    "name": "Al Fateh"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 2.9,
+    "lambda_away": 0.67,
+    "expected_goals": 3.57,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.8242,
+     "DRAW": 0.1166,
+     "AWAY": 0.0591,
+     "1X": 0.9409,
+     "X2": 0.1758,
+     "12": 0.8834,
+     "OVER25": 0.6918,
+     "UNDER25": 0.3082,
+     "BTTS_YES": 0.4637,
+     "BTTS_NO": 0.5363
+    }
+   },
+   "pick": {
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do Qadisiya",
+    "model_prob": 0.8242,
+    "trend_alignment": 1.0,
+    "confidence": 86,
+    "eligible": true,
+    "odd": 1.19,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: Qadisiya ou empate (1X)",
+     "model_prob": 0.9409,
+     "trend_alignment": 1.0,
+     "confidence": 86,
+     "eligible": true,
+     "odd": 1.07
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.6918,
+     "trend_alignment": 0.0,
+     "confidence": 25,
+     "eligible": true,
+     "odd": 1.63
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.5363,
+     "trend_alignment": 0.316,
+     "confidence": 16,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.3082,
+     "trend_alignment": 0.316,
+     "confidence": 11,
+     "eligible": false,
+     "odd": 2.22
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "HOME",
+     "team": "Al Fateh",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Não sofreu gol em 3 dos últimos 5",
+     "strength": 0.39,
+     "favors": "UNDER",
+     "team": "Qadisiya",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "clean_sheets"
+    },
+    {
+     "label": "Ambos marcaram só 1x nos últimos 5",
+     "strength": 0.39,
+     "favors": "BTTS_NO",
+     "team": "Qadisiya",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "no_btts"
+    },
+    {
+     "label": "2ª melhor defesa da liga (0.9 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "HOME",
+     "team": "Qadisiya",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "3º melhor ataque da liga (2.4 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "HOME",
+     "team": "Qadisiya",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Pior defesa da liga (2.0 sofridos/jogo)",
+     "strength": 0.34,
+     "favors": "OVER",
+     "team": "Al Fateh",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_bottom"
+    },
+    {
+     "label": "Qadisiya é 3º · Al Fateh é 16º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Qadisiya está 13 posições à frente",
+     "strength": 0.8,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "HOME",
+     "team": "Al Fateh",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "2ª melhor defesa da liga (0.9 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "HOME",
+     "team": "Qadisiya",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "3º melhor ataque da liga (2.4 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "HOME",
+     "team": "Qadisiya",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Qadisiya está 13 posições à frente",
+     "strength": 0.8,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 86,
+   "league": {
+    "key": "saudi",
+    "name": "Saudi Pro League",
+    "country": "Arábia Saudita"
+   },
+   "home_team": {
+    "id": 8947,
+    "name": "Qadisiya",
+    "position": 3,
+    "played": 14,
+    "points": 31.0,
+    "record": "10V 1E 3D",
+    "goals_for": 34,
+    "goals_against": 13,
+    "last5": "LWWLW",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": false,
+      "opponent": "Al Nassr FC Riyadh",
+      "date": "2026-12-04"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Al Feiha",
+      "date": "2026-11-27"
+     },
+     {
+      "result": "W",
+      "score": "6-0",
+      "home": false,
+      "opponent": "Al Riyadh SC",
+      "date": "2026-10-29"
+     },
+     {
+      "result": "L",
+      "score": "2-3",
+      "home": true,
+      "opponent": "Al Hilal Riyadh",
+      "date": "2026-10-23"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": false,
+      "opponent": "Al Taawoun",
+      "date": "2026-10-20"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 8942,
+    "name": "Al Fateh",
+    "position": 16,
+    "played": 14,
+    "points": 9.0,
+    "record": "2V 3E 9D",
+    "goals_for": 12,
+    "goals_against": 28,
+    "last5": "LWLLL",
+    "recent": [
+     {
+      "result": "L",
+      "score": "1-3",
+      "home": false,
+      "opponent": "Al Feiha",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Al Riyadh SC",
+      "date": "2026-11-26"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": false,
+      "opponent": "Al Hilal Riyadh",
+      "date": "2026-10-31"
+     },
+     {
+      "result": "L",
+      "score": "1-3",
+      "home": true,
+      "opponent": "Al Shabab Riyadh",
+      "date": "2026-10-22"
+     },
+     {
+      "result": "L",
+      "score": "2-3",
+      "home": true,
+      "opponent": "Al Khaleej Club",
+      "date": "2026-10-18"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-11T08:40:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  },
+  {
+   "id": 4735474,
+   "s365_competition_id": 36,
+   "competition_name": "Ligue 2",
+   "start_time": "2026-12-11T19:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 467,
+    "name": "Nancy"
+   },
+   "away": {
+    "id": 490,
+    "name": "Clermont Foot"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.84,
+    "lambda_away": 0.62,
+    "expected_goals": 2.46,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.6664,
+     "DRAW": 0.2146,
+     "AWAY": 0.119,
+     "1X": 0.881,
+     "X2": 0.3336,
+     "12": 0.7854,
+     "OVER25": 0.4469,
+     "UNDER25": 0.5531,
+     "BTTS_YES": 0.3902,
+     "BTTS_NO": 0.6098
+    }
+   },
+   "pick": {
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do Nancy",
+    "model_prob": 0.6664,
+    "trend_alignment": 1.0,
+    "confidence": 78,
+    "eligible": true,
+    "odd": 1.44,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: Nancy ou empate (1X)",
+     "model_prob": 0.881,
+     "trend_alignment": 1.0,
+     "confidence": 78,
+     "eligible": true,
+     "odd": 1.13
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.6098,
+     "trend_alignment": 0.313,
+     "confidence": 25,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.5531,
+     "trend_alignment": 0.313,
+     "confidence": 18,
+     "eligible": false,
+     "odd": 1.97
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Clermont Foot",
+     "model_prob": 0.119,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 6.0
+    }
+   ],
+   "trends": [
+    {
+     "label": "Venceu 4 dos últimos 5",
+     "strength": 0.65,
+     "favors": "HOME",
+     "team": "Nancy",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Não sofreu gol em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "UNDER",
+     "team": "Nancy",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "clean_sheets"
+    },
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "HOME",
+     "team": "Clermont Foot",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Melhor defesa da liga (0.6 sofridos/jogo)",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Nancy",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Invicto há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Nancy",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Nancy é 2º · Clermont Foot é 17º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Nancy está 15 posições à frente",
+     "strength": 0.8,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Venceu 4 dos últimos 5",
+     "strength": 0.65,
+     "favors": "HOME",
+     "team": "Nancy",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "HOME",
+     "team": "Clermont Foot",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Melhor defesa da liga (0.6 sofridos/jogo)",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Nancy",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Invicto há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Nancy",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Nancy está 15 posições à frente",
+     "strength": 0.8,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 78,
+   "league": {
+    "key": "ligue2",
+    "name": "Ligue 2",
+    "country": "França"
+   },
+   "home_team": {
+    "id": 467,
+    "name": "Nancy",
+    "position": 2,
+    "played": 14,
+    "points": 29.0,
+    "record": "9V 2E 3D",
+    "goals_for": 18,
+    "goals_against": 9,
+    "last5": "DWWWW",
+    "recent": [
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": false,
+      "opponent": "Saint-Étienne",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Dijon",
+      "date": "2026-11-20"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Sochaux",
+      "date": "2026-11-06"
+     },
+     {
+      "result": "W",
+      "score": "4-1",
+      "home": false,
+      "opponent": "Red Star FC93",
+      "date": "2026-11-02"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Laval",
+      "date": "2026-10-23"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 490,
+    "name": "Clermont Foot",
+    "position": 17,
+    "played": 14,
+    "points": 11.0,
+    "record": "1V 8E 5D",
+    "goals_for": 13,
+    "goals_against": 22,
+    "last5": "LLWDL",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-3",
+      "home": true,
+      "opponent": "Metz",
+      "date": "2026-12-04"
+     },
+     {
+      "result": "L",
+      "score": "2-4",
+      "home": false,
+      "opponent": "FC Annecy",
+      "date": "2026-11-20"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Rodez",
+      "date": "2026-11-07"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Nantes",
+      "date": "2026-10-30"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": true,
+      "opponent": "Guingamp",
+      "date": "2026-10-23"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-11T16:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  },
+  {
+   "id": 4750758,
+   "s365_competition_id": 11,
+   "competition_name": "LaLiga",
+   "start_time": "2026-12-11T20:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 156,
+    "name": "Elche"
+   },
+   "away": {
+    "id": 135,
+    "name": "Sevilla"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.18,
+    "lambda_away": 1.89,
+    "expected_goals": 3.07,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.2355,
+     "DRAW": 0.2241,
+     "AWAY": 0.5404,
+     "1X": 0.4596,
+     "X2": 0.7645,
+     "12": 0.7759,
+     "OVER25": 0.5916,
+     "UNDER25": 0.4084,
+     "BTTS_YES": 0.5872,
+     "BTTS_NO": 0.4128
+    }
+   },
+   "pick": {
+    "selection": "X2",
+    "family": "double_chance",
+    "label": "Dupla chance: Sevilla ou empate (X2)",
+    "model_prob": 0.7645,
+    "trend_alignment": 1.0,
+    "confidence": 62,
+    "eligible": true,
+    "odd": 1.31,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Sevilla",
+     "model_prob": 0.5404,
+     "trend_alignment": 1.0,
+     "confidence": 55,
+     "eligible": true,
+     "odd": 2.04
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.5916,
+     "trend_alignment": 0.005,
+     "confidence": 12,
+     "eligible": false,
+     "odd": 2.01
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.5872,
+     "trend_alignment": 0.005,
+     "confidence": 11,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.4084,
+     "trend_alignment": 0.055,
+     "confidence": 2,
+     "eligible": false,
+     "odd": 1.81
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "AWAY",
+     "team": "Elche",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Menos de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "UNDER",
+     "team": "Elche",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "under"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "Sevilla",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Ambos marcaram em 4 dos últimos 5",
+     "strength": 0.43,
+     "favors": "BTTS_YES",
+     "team": "Sevilla",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "btts"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "Elche",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Elche é 19º · Sevilla é 5º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Sevilla está 14 posições à frente",
+     "strength": 0.8,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "AWAY",
+     "team": "Elche",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "Sevilla",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "Elche",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Sevilla está 14 posições à frente",
+     "strength": 0.8,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 62,
+   "league": {
+    "key": "laliga",
+    "name": "LaLiga",
+    "country": "Espanha"
+   },
+   "home_team": {
+    "id": 156,
+    "name": "Elche",
+    "position": 19,
+    "played": 15,
+    "points": 11.0,
+    "record": "2V 5E 8D",
+    "goals_for": 17,
+    "goals_against": 26,
+    "last5": "LLDLL",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": false,
+      "opponent": "Osasuna",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "L",
+      "score": "2-3",
+      "home": true,
+      "opponent": "Atletico Madrid",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Levante",
+      "date": "2026-11-23"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": true,
+      "opponent": "Real Betis",
+      "date": "2026-11-08"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": true,
+      "opponent": "Valencia",
+      "date": "2026-11-01"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 135,
+    "name": "Sevilla",
+    "position": 5,
+    "played": 15,
+    "points": 25.0,
+    "record": "7V 4E 4D",
+    "goals_for": 28,
+    "goals_against": 23,
+    "last5": "WWDDL",
+    "recent": [
+     {
+      "result": "W",
+      "score": "6-1",
+      "home": true,
+      "opponent": "Malaga",
+      "date": "2026-12-07"
+     },
+     {
+      "result": "W",
+      "score": "4-2",
+      "home": false,
+      "opponent": "Real Sociedad",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Real Betis",
+      "date": "2026-11-21"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": true,
+      "opponent": "Alaves",
+      "date": "2026-11-06"
+     },
+     {
+      "result": "L",
+      "score": "1-3",
+      "home": false,
+      "opponent": "Getafe",
+      "date": "2026-11-01"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-11T17:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  }
+ ]
+}
