@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-09T01:33:51.973976-03:00",
+ "generated_at": "2026-12-09T22:23:43.509489-03:00",
  "version": "0.1.0",
  "count": 3,
  "clear_count": 3,
@@ -358,7 +358,7 @@
     "trend_alignment": 1.0,
     "confidence": 78,
     "eligible": true,
-    "odd": 1.44,
+    "odd": 1.49,
     "low_conviction": false
    },
    "alt_markets": [
@@ -370,7 +370,7 @@
      "trend_alignment": 1.0,
      "confidence": 78,
      "eligible": true,
-     "odd": 1.13
+     "odd": 1.15
     },
     {
      "selection": "BTTS_NO",
@@ -390,7 +390,7 @@
      "trend_alignment": 0.313,
      "confidence": 18,
      "eligible": false,
-     "odd": 1.97
+     "odd": 1.92
     },
     {
      "selection": "AWAY",
@@ -400,7 +400,7 @@
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 6.0
+     "odd": 5.45
     }
    ],
    "trends": [
@@ -557,7 +557,7 @@
       "result": "W",
       "score": "4-1",
       "home": false,
-      "opponent": "Red Star FC93",
+      "opponent": "Red Star FC",
       "date": "2026-11-02"
      },
      {
@@ -647,14 +647,14 @@
     "expected_goals": 3.07,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.2355,
-     "DRAW": 0.2241,
-     "AWAY": 0.5404,
-     "1X": 0.4596,
-     "X2": 0.7645,
-     "12": 0.7759,
-     "OVER25": 0.5916,
-     "UNDER25": 0.4084,
+     "HOME": 0.2363,
+     "DRAW": 0.2244,
+     "AWAY": 0.5393,
+     "1X": 0.4607,
+     "X2": 0.7637,
+     "12": 0.7756,
+     "OVER25": 0.5912,
+     "UNDER25": 0.4088,
      "BTTS_YES": 0.5872,
      "BTTS_NO": 0.4128
     }
@@ -663,11 +663,11 @@
     "selection": "X2",
     "family": "double_chance",
     "label": "Dupla chance: Sevilla ou empate (X2)",
-    "model_prob": 0.7645,
+    "model_prob": 0.7637,
     "trend_alignment": 1.0,
     "confidence": 62,
     "eligible": true,
-    "odd": 1.31,
+    "odd": 1.27,
     "low_conviction": false
    },
    "alt_markets": [
@@ -675,21 +675,21 @@
      "selection": "AWAY",
      "family": "1x2",
      "label": "Vitória do Sevilla",
-     "model_prob": 0.5404,
+     "model_prob": 0.5393,
      "trend_alignment": 1.0,
      "confidence": 55,
      "eligible": true,
-     "odd": 2.04
+     "odd": 1.9
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.5916,
+     "model_prob": 0.5912,
      "trend_alignment": 0.005,
      "confidence": 12,
      "eligible": false,
-     "odd": 2.01
+     "odd": 1.92
     },
     {
      "selection": "BTTS_YES",
@@ -697,7 +697,7 @@
      "label": "Ambos os times marcam",
      "model_prob": 0.5872,
      "trend_alignment": 0.005,
-     "confidence": 11,
+     "confidence": 12,
      "eligible": false,
      "odd": null
     },
@@ -705,11 +705,11 @@
      "selection": "UNDER25",
      "family": "over_under",
      "label": "Menos de 2.5 gols",
-     "model_prob": 0.4084,
+     "model_prob": 0.4088,
      "trend_alignment": 0.055,
      "confidence": 2,
      "eligible": false,
-     "odd": 1.81
+     "odd": 1.92
     }
    ],
    "trends": [
