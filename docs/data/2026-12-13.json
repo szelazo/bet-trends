@@ -1,0 +1,1744 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-11T01:17:46.073086-03:00",
+ "version": "0.1.0",
+ "count": 5,
+ "clear_count": 5,
+ "day_total": 79,
+ "games": [
+  {
+   "id": 4776040,
+   "s365_competition_id": 84,
+   "competition_name": "Super League",
+   "start_time": "2026-12-13T17:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 1024,
+    "name": "AEK Athens"
+   },
+   "away": {
+    "id": 54421,
+    "name": "Volos NFC"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 2.65,
+    "lambda_away": 0.63,
+    "expected_goals": 3.28,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.8024,
+     "DRAW": 0.1323,
+     "AWAY": 0.0654,
+     "1X": 0.9346,
+     "X2": 0.1976,
+     "12": 0.8677,
+     "OVER25": 0.6367,
+     "UNDER25": 0.3633,
+     "BTTS_YES": 0.4352,
+     "BTTS_NO": 0.5648
+    }
+   },
+   "pick": {
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do AEK Athens",
+    "model_prob": 0.8024,
+    "trend_alignment": 1.0,
+    "confidence": 85,
+    "eligible": true,
+    "odd": 1.1,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: AEK Athens ou empate (1X)",
+     "model_prob": 0.9346,
+     "trend_alignment": 1.0,
+     "confidence": 85,
+     "eligible": true,
+     "odd": 1.01
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.6367,
+     "trend_alignment": 0.367,
+     "confidence": 31,
+     "eligible": true,
+     "odd": 1.91
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.4352,
+     "trend_alignment": 0.367,
+     "confidence": 13,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.5648,
+     "trend_alignment": 0.0,
+     "confidence": 8,
+     "eligible": false,
+     "odd": null
+    }
+   ],
+   "trends": [
+    {
+     "label": "Venceu 3 dos últimos 4 em casa",
+     "strength": 0.625,
+     "favors": "HOME",
+     "team": "AEK Athens",
+     "side": "HOME",
+     "group": "casa_fora",
+     "kind": "wins"
+    },
+    {
+     "label": "Mais de 2.5 gols em 4 dos últimos 4 em casa",
+     "strength": 0.55,
+     "favors": "OVER",
+     "team": "AEK Athens",
+     "side": "HOME",
+     "group": "casa_fora",
+     "kind": "over"
+    },
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "HOME",
+     "team": "Volos NFC",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Não marcou em 4 dos últimos 5",
+     "strength": 0.44,
+     "favors": "HOME",
+     "team": "Volos NFC",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "no_score"
+    },
+    {
+     "label": "Melhor ataque da liga (2.5 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "HOME",
+     "team": "AEK Athens",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Só 1 derrota(s) em 11 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "HOME",
+     "team": "AEK Athens",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "3ª melhor defesa da liga (0.7 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "HOME",
+     "team": "AEK Athens",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Volos NFC",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "AEK Athens é 3º · Volos NFC é 14º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "AEK Athens está 11 posições à frente",
+     "strength": 0.786,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Venceu 3 dos últimos 4 em casa",
+     "strength": 0.625,
+     "favors": "HOME",
+     "team": "AEK Athens",
+     "side": "HOME",
+     "group": "casa_fora",
+     "kind": "wins"
+    },
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "HOME",
+     "team": "Volos NFC",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Não marcou em 4 dos últimos 5",
+     "strength": 0.44,
+     "favors": "HOME",
+     "team": "Volos NFC",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "no_score"
+    },
+    {
+     "label": "Melhor ataque da liga (2.5 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "HOME",
+     "team": "AEK Athens",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Só 1 derrota(s) em 11 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "HOME",
+     "team": "AEK Athens",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "3ª melhor defesa da liga (0.7 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "HOME",
+     "team": "AEK Athens",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Volos NFC",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "AEK Athens está 11 posições à frente",
+     "strength": 0.786,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 85,
+   "league": {
+    "key": "greece",
+    "name": "Super League",
+    "country": "Grécia"
+   },
+   "home_team": {
+    "id": 1024,
+    "name": "AEK Athens",
+    "position": 3,
+    "played": 11,
+    "points": 26.0,
+    "record": "8V 2E 1D",
+    "goals_for": 27,
+    "goals_against": 8,
+    "last5": "DWLWW",
+    "recent": [
+     {
+      "result": "D",
+      "score": "3-3",
+      "home": true,
+      "opponent": "Galatasaray",
+      "date": "2026-12-08"
+     },
+     {
+      "result": "W",
+      "score": "3-2",
+      "home": true,
+      "opponent": "PAOK",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": false,
+      "opponent": "Como",
+      "date": "2026-11-24"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": false,
+      "opponent": "Kalamata",
+      "date": "2026-11-21"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": true,
+      "opponent": "Levadiakos",
+      "date": "2026-11-08"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 54421,
+    "name": "Volos NFC",
+    "position": 14,
+    "played": 13,
+    "points": 1.0,
+    "record": "0V 4E 9D",
+    "goals_for": 7,
+    "goals_against": 22,
+    "last5": "LDLLL",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": false,
+      "opponent": "PAOK",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": true,
+      "opponent": "Asteras Tripolis",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": false,
+      "opponent": "Panetolikos",
+      "date": "2026-11-22"
+     },
+     {
+      "result": "L",
+      "score": "1-3",
+      "home": true,
+      "opponent": "Kifisia",
+      "date": "2026-11-07"
+     },
+     {
+      "result": "L",
+      "score": "0-3",
+      "home": false,
+      "opponent": "Atromitos Athinon",
+      "date": "2026-11-02"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-13T14:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  },
+  {
+   "id": 4748365,
+   "s365_competition_id": 136,
+   "competition_name": "Liga 1",
+   "start_time": "2026-12-13T18:30:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 2042,
+    "name": "Rapid Bucuresti"
+   },
+   "away": {
+    "id": 2056,
+    "name": "UTA Arad"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 2.55,
+    "lambda_away": 0.6,
+    "expected_goals": 3.15,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.7955,
+     "DRAW": 0.1383,
+     "AWAY": 0.0662,
+     "1X": 0.9338,
+     "X2": 0.2045,
+     "12": 0.8617,
+     "OVER25": 0.6093,
+     "UNDER25": 0.3907,
+     "BTTS_YES": 0.4161,
+     "BTTS_NO": 0.5839
+    }
+   },
+   "pick": {
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do Rapid Bucuresti",
+    "model_prob": 0.7955,
+    "trend_alignment": 1.0,
+    "confidence": 85,
+    "eligible": true,
+    "odd": 1.7,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: Rapid Bucuresti ou empate (1X)",
+     "model_prob": 0.9338,
+     "trend_alignment": 1.0,
+     "confidence": 85,
+     "eligible": true,
+     "odd": 1.21
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.5839,
+     "trend_alignment": 0.573,
+     "confidence": 31,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.3907,
+     "trend_alignment": 0.573,
+     "confidence": 20,
+     "eligible": false,
+     "odd": 1.85
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.6093,
+     "trend_alignment": 0.0,
+     "confidence": 14,
+     "eligible": true,
+     "odd": 1.95
+    }
+   ],
+   "trends": [
+    {
+     "label": "Venceu 4 dos últimos 5",
+     "strength": 0.65,
+     "favors": "HOME",
+     "team": "Rapid Bucuresti",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Não sofreu gol em 3 dos últimos 5",
+     "strength": 0.39,
+     "favors": "UNDER",
+     "team": "Rapid Bucuresti",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "clean_sheets"
+    },
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "HOME",
+     "team": "UTA Arad",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Menos de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "UNDER",
+     "team": "UTA Arad",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "under"
+    },
+    {
+     "label": "3 vitórias seguidas",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Rapid Bucuresti",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "win_streak"
+    },
+    {
+     "label": "2ª melhor defesa da liga (0.8 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "HOME",
+     "team": "Rapid Bucuresti",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Só 2 derrota(s) em 18 jogos no campeonato",
+     "strength": 0.34,
+     "favors": "HOME",
+     "team": "Rapid Bucuresti",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "3º melhor ataque da liga (1.8 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "HOME",
+     "team": "Rapid Bucuresti",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Rapid Bucuresti é 2º · UTA Arad é 9º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Rapid Bucuresti está 7 posições à frente",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Venceu 4 dos últimos 5",
+     "strength": 0.65,
+     "favors": "HOME",
+     "team": "Rapid Bucuresti",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "HOME",
+     "team": "UTA Arad",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "3 vitórias seguidas",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Rapid Bucuresti",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "win_streak"
+    },
+    {
+     "label": "2ª melhor defesa da liga (0.8 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "HOME",
+     "team": "Rapid Bucuresti",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Só 2 derrota(s) em 18 jogos no campeonato",
+     "strength": 0.34,
+     "favors": "HOME",
+     "team": "Rapid Bucuresti",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "3º melhor ataque da liga (1.8 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "HOME",
+     "team": "Rapid Bucuresti",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Rapid Bucuresti está 7 posições à frente",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 85,
+   "league": {
+    "key": "romania",
+    "name": "Liga 1",
+    "country": "Romênia"
+   },
+   "home_team": {
+    "id": 2042,
+    "name": "Rapid Bucuresti",
+    "position": 2,
+    "played": 18,
+    "points": 40.0,
+    "record": "12V 4E 2D",
+    "goals_for": 33,
+    "goals_against": 15,
+    "last5": "WWWDW",
+    "recent": [
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": false,
+      "opponent": "CFR Cluj",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "W",
+      "score": "5-0",
+      "home": true,
+      "opponent": "FC Botosani",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "W",
+      "score": "3-1",
+      "home": false,
+      "opponent": "Sepsi",
+      "date": "2026-11-23"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Farul Constanta",
+      "date": "2026-11-07"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Csíkszereda Miercurea Ciuc",
+      "date": "2026-10-30"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 2056,
+    "name": "UTA Arad",
+    "position": 9,
+    "played": 18,
+    "points": 21.0,
+    "record": "6V 3E 9D",
+    "goals_for": 19,
+    "goals_against": 27,
+    "last5": "WLLLL",
+    "recent": [
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "FC Voluntari",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": false,
+      "opponent": "Otelul Galati",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "L",
+      "score": "2-6",
+      "home": true,
+      "opponent": "CS Universitatea Craiova",
+      "date": "2026-11-22"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": true,
+      "opponent": "Petrolul Ploiesti",
+      "date": "2026-11-06"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": false,
+      "opponent": "Dinamo Bucuresti",
+      "date": "2026-11-01"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-13T15:30:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  },
+  {
+   "id": 4747913,
+   "s365_competition_id": 111,
+   "competition_name": "Bundesliga",
+   "start_time": "2026-12-13T13:30:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 1739,
+    "name": "Red Bull Salzburg"
+   },
+   "away": {
+    "id": 9376,
+    "name": "Wolfsberger AC"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 2.9,
+    "lambda_away": 0.93,
+    "expected_goals": 3.83,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.7749,
+     "DRAW": 0.1341,
+     "AWAY": 0.091,
+     "1X": 0.909,
+     "X2": 0.2251,
+     "12": 0.8659,
+     "OVER25": 0.7349,
+     "UNDER25": 0.2651,
+     "BTTS_YES": 0.5715,
+     "BTTS_NO": 0.4285
+    }
+   },
+   "pick": {
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do Red Bull Salzburg",
+    "model_prob": 0.7749,
+    "trend_alignment": 1.0,
+    "confidence": 82,
+    "eligible": true,
+    "odd": 1.18,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: Red Bull Salzburg ou empate (1X)",
+     "model_prob": 0.909,
+     "trend_alignment": 1.0,
+     "confidence": 82,
+     "eligible": true,
+     "odd": 1.05
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.7349,
+     "trend_alignment": 0.27,
+     "confidence": 40,
+     "eligible": true,
+     "odd": 1.84
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.5715,
+     "trend_alignment": 0.27,
+     "confidence": 19,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Wolfsberger AC",
+     "model_prob": 0.091,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 11.0
+    }
+   ],
+   "trends": [
+    {
+     "label": "Venceu 3 dos últimos 4 em casa",
+     "strength": 0.625,
+     "favors": "HOME",
+     "team": "Red Bull Salzburg",
+     "side": "HOME",
+     "group": "casa_fora",
+     "kind": "wins"
+    },
+    {
+     "label": "Menos de 2.5 gols em 3 dos últimos 4 em casa",
+     "strength": 0.45,
+     "favors": "UNDER",
+     "team": "Red Bull Salzburg",
+     "side": "HOME",
+     "group": "casa_fora",
+     "kind": "under"
+    },
+    {
+     "label": "Venceu 5 dos últimos 7",
+     "strength": 0.607,
+     "favors": "HOME",
+     "team": "Red Bull Salzburg",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "HOME",
+     "team": "Wolfsberger AC",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Mais de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "OVER",
+     "team": "Wolfsberger AC",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "over"
+    },
+    {
+     "label": "Só 1 derrota(s) em 15 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "HOME",
+     "team": "Red Bull Salzburg",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "2ª melhor defesa da liga (0.8 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "HOME",
+     "team": "Red Bull Salzburg",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "2º melhor ataque da liga (2.7 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "HOME",
+     "team": "Red Bull Salzburg",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Pior defesa da liga (2.2 sofridos/jogo)",
+     "strength": 0.34,
+     "favors": "OVER",
+     "team": "Wolfsberger AC",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_bottom"
+    },
+    {
+     "label": "Red Bull Salzburg é 2º · Wolfsberger AC é 12º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Red Bull Salzburg está 10 posições à frente",
+     "strength": 0.714,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Venceu 3 dos últimos 4 em casa",
+     "strength": 0.625,
+     "favors": "HOME",
+     "team": "Red Bull Salzburg",
+     "side": "HOME",
+     "group": "casa_fora",
+     "kind": "wins"
+    },
+    {
+     "label": "Venceu 5 dos últimos 7",
+     "strength": 0.607,
+     "favors": "HOME",
+     "team": "Red Bull Salzburg",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "HOME",
+     "team": "Wolfsberger AC",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Só 1 derrota(s) em 15 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "HOME",
+     "team": "Red Bull Salzburg",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "2ª melhor defesa da liga (0.8 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "HOME",
+     "team": "Red Bull Salzburg",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "2º melhor ataque da liga (2.7 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "HOME",
+     "team": "Red Bull Salzburg",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Red Bull Salzburg está 10 posições à frente",
+     "strength": 0.714,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 82,
+   "league": {
+    "key": "austria",
+    "name": "Bundesliga",
+    "country": "Áustria"
+   },
+   "home_team": {
+    "id": 1739,
+    "name": "Red Bull Salzburg",
+    "position": 2,
+    "played": 15,
+    "points": 34.0,
+    "record": "10V 4E 1D",
+    "goals_for": 40,
+    "goals_against": 12,
+    "last5": "WWDWL",
+    "recent": [
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Sparta Praha",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "W",
+      "score": "6-1",
+      "home": false,
+      "opponent": "SCR Altach",
+      "date": "2026-12-04"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "LASK Linz",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "FC Ararat-Armenia",
+      "date": "2026-11-26"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": false,
+      "opponent": "Austria Vienna",
+      "date": "2026-11-22"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 9376,
+    "name": "Wolfsberger AC",
+    "position": 12,
+    "played": 15,
+    "points": 9.0,
+    "record": "2V 3E 10D",
+    "goals_for": 15,
+    "goals_against": 33,
+    "last5": "WLLLD",
+    "recent": [
+     {
+      "result": "W",
+      "score": "5-1",
+      "home": true,
+      "opponent": "Austria Lustenau",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "L",
+      "score": "1-4",
+      "home": false,
+      "opponent": "Austria Vienna",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": true,
+      "opponent": "Ried",
+      "date": "2026-11-22"
+     },
+     {
+      "result": "L",
+      "score": "0-6",
+      "home": false,
+      "opponent": "Rapid Vienna",
+      "date": "2026-11-06"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Sturm Graz",
+      "date": "2026-11-01"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-13T10:30:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  },
+  {
+   "id": 4757230,
+   "s365_competition_id": 73,
+   "competition_name": "Liga Portugal",
+   "start_time": "2026-12-13T20:30:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 887,
+    "name": "FC Porto"
+   },
+   "away": {
+    "id": 67143,
+    "name": "Estrela da Amadora"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 2.6,
+    "lambda_away": 0.79,
+    "expected_goals": 3.39,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.7614,
+     "DRAW": 0.148,
+     "AWAY": 0.0905,
+     "1X": 0.9095,
+     "X2": 0.2386,
+     "12": 0.852,
+     "OVER25": 0.6574,
+     "UNDER25": 0.3426,
+     "BTTS_YES": 0.5051,
+     "BTTS_NO": 0.4949
+    }
+   },
+   "pick": {
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do FC Porto",
+    "model_prob": 0.7614,
+    "trend_alignment": 1.0,
+    "confidence": 82,
+    "eligible": true,
+    "odd": 1.12,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: FC Porto ou empate (1X)",
+     "model_prob": 0.9095,
+     "trend_alignment": 1.0,
+     "confidence": 82,
+     "eligible": true,
+     "odd": 1.01
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.6574,
+     "trend_alignment": 0.2,
+     "confidence": 27,
+     "eligible": true,
+     "odd": 2.19
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.5051,
+     "trend_alignment": 0.2,
+     "confidence": 8,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Estrela da Amadora",
+     "model_prob": 0.0905,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 17.0
+    }
+   ],
+   "trends": [
+    {
+     "label": "Venceu 6 dos últimos 7",
+     "strength": 0.679,
+     "favors": "HOME",
+     "team": "FC Porto",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Marcou em todos os últimos 7",
+     "strength": 0.3,
+     "favors": "OVER",
+     "team": "FC Porto",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "always_score"
+    },
+    {
+     "label": "Invicto há 7+ jogos",
+     "strength": 0.667,
+     "favors": "HOME",
+     "team": "FC Porto",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "HOME",
+     "team": "Estrela da Amadora",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Melhor defesa da liga (0.5 sofridos/jogo)",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "FC Porto",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Só 0 derrota(s) em 13 jogos no campeonato",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "FC Porto",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "2º melhor ataque da liga (2.4 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "HOME",
+     "team": "FC Porto",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "FC Porto é 1º · Estrela da Amadora é 12º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "FC Porto está 11 posições à frente",
+     "strength": 0.786,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Venceu 6 dos últimos 7",
+     "strength": 0.679,
+     "favors": "HOME",
+     "team": "FC Porto",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Invicto há 7+ jogos",
+     "strength": 0.667,
+     "favors": "HOME",
+     "team": "FC Porto",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "HOME",
+     "team": "Estrela da Amadora",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Melhor defesa da liga (0.5 sofridos/jogo)",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "FC Porto",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Só 0 derrota(s) em 13 jogos no campeonato",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "FC Porto",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "2º melhor ataque da liga (2.4 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "HOME",
+     "team": "FC Porto",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "FC Porto está 11 posições à frente",
+     "strength": 0.786,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 82,
+   "league": {
+    "key": "liga_pt",
+    "name": "Liga Portugal",
+    "country": "Portugal"
+   },
+   "home_team": {
+    "id": 887,
+    "name": "FC Porto",
+    "position": 1,
+    "played": 13,
+    "points": 37.0,
+    "record": "12V 1E 0D",
+    "goals_for": 31,
+    "goals_against": 7,
+    "last5": "WDWWW",
+    "recent": [
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": false,
+      "opponent": "Liverpool",
+      "date": "2026-12-09"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": false,
+      "opponent": "Santa Clara",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Sporting CP",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": false,
+      "opponent": "Feyenoord",
+      "date": "2026-11-24"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": false,
+      "opponent": "Guimarães",
+      "date": "2026-11-08"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 67143,
+    "name": "Estrela da Amadora",
+    "position": 12,
+    "played": 13,
+    "points": 14.0,
+    "record": "3V 5E 5D",
+    "goals_for": 19,
+    "goals_against": 23,
+    "last5": "WDLLL",
+    "recent": [
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Gil Vicente FC",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Guimarães",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "L",
+      "score": "2-3",
+      "home": true,
+      "opponent": "Benfica",
+      "date": "2026-11-08"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": false,
+      "opponent": "Moreirense",
+      "date": "2026-10-31"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": true,
+      "opponent": "Casa Pia AC",
+      "date": "2026-10-24"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-13T17:30:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  },
+  {
+   "id": 4738656,
+   "s365_competition_id": 95,
+   "competition_name": "Super League",
+   "start_time": "2026-12-13T15:30:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 1145,
+    "name": "FC Sion"
+   },
+   "away": {
+    "id": 1138,
+    "name": "FC Basel 1893"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 2.26,
+    "lambda_away": 0.91,
+    "expected_goals": 3.17,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.6776,
+     "DRAW": 0.1848,
+     "AWAY": 0.1376,
+     "1X": 0.8624,
+     "X2": 0.3224,
+     "12": 0.8152,
+     "OVER25": 0.6131,
+     "UNDER25": 0.3869,
+     "BTTS_YES": 0.5351,
+     "BTTS_NO": 0.4649
+    }
+   },
+   "pick": {
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do FC Sion",
+    "model_prob": 0.6776,
+    "trend_alignment": 1.0,
+    "confidence": 75,
+    "eligible": true,
+    "odd": 1.57,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: FC Sion ou empate (1X)",
+     "model_prob": 0.8624,
+     "trend_alignment": 1.0,
+     "confidence": 75,
+     "eligible": true,
+     "odd": 1.19
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.6131,
+     "trend_alignment": 0.287,
+     "confidence": 25,
+     "eligible": true,
+     "odd": 2.09
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.5351,
+     "trend_alignment": 0.287,
+     "confidence": 15,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do FC Basel 1893",
+     "model_prob": 0.1376,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 4.76
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "HOME",
+     "team": "FC Basel 1893",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Ambos marcaram em 4 dos últimos 5",
+     "strength": 0.43,
+     "favors": "BTTS_YES",
+     "team": "FC Basel 1893",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "btts"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "HOME",
+     "team": "FC Sion",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "3ª melhor defesa da liga (1.3 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "HOME",
+     "team": "FC Sion",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "FC Basel 1893",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "FC Sion é 3º · FC Basel 1893 é 9º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "FC Sion está 6 posições à frente",
+     "strength": 0.429,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "HOME",
+     "team": "FC Basel 1893",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "HOME",
+     "team": "FC Sion",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "3ª melhor defesa da liga (1.3 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "HOME",
+     "team": "FC Sion",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "FC Basel 1893",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "FC Sion está 6 posições à frente",
+     "strength": 0.429,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 75,
+   "league": {
+    "key": "swiss",
+    "name": "Super League",
+    "country": "Suíça"
+   },
+   "home_team": {
+    "id": 1145,
+    "name": "FC Sion",
+    "position": 3,
+    "played": 16,
+    "points": 30.0,
+    "record": "9V 3E 4D",
+    "goals_for": 33,
+    "goals_against": 21,
+    "last5": "DLWWD",
+    "recent": [
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": false,
+      "opponent": "FC Lausanne-Sport",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": true,
+      "opponent": "Young Boys",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Servette FC",
+      "date": "2026-11-21"
+     },
+     {
+      "result": "W",
+      "score": "4-0",
+      "home": false,
+      "opponent": "FC Vaduz",
+      "date": "2026-11-07"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Luzern",
+      "date": "2026-10-31"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 1138,
+    "name": "FC Basel 1893",
+    "position": 9,
+    "played": 16,
+    "points": 16.0,
+    "record": "4V 4E 8D",
+    "goals_for": 23,
+    "goals_against": 30,
+    "last5": "DLLDL",
+    "recent": [
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Servette FC",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": false,
+      "opponent": "Grasshopper Club",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": true,
+      "opponent": "Luzern",
+      "date": "2026-11-22"
+     },
+     {
+      "result": "D",
+      "score": "3-3",
+      "home": false,
+      "opponent": "FC Thun",
+      "date": "2026-11-08"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": false,
+      "opponent": "FC Lugano",
+      "date": "2026-11-01"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-13T12:30:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  }
+ ]
+}
