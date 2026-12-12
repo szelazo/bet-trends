@@ -1,0 +1,1309 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-12T01:04:05.906859-03:00",
+ "version": "0.1.0",
+ "count": 4,
+ "clear_count": 4,
+ "day_total": 20,
+ "games": [
+  {
+   "id": 4804786,
+   "s365_competition_id": 552,
+   "competition_name": "Premier League",
+   "start_time": "2026-12-14T18:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 8200,
+    "name": "Al Ahly SC"
+   },
+   "away": {
+    "id": 12254,
+    "name": "Petrol Asyut"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.83,
+    "lambda_away": 0.66,
+    "expected_goals": 2.49,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.654,
+     "DRAW": 0.2178,
+     "AWAY": 0.1282,
+     "1X": 0.8718,
+     "X2": 0.346,
+     "12": 0.7822,
+     "OVER25": 0.4539,
+     "UNDER25": 0.5461,
+     "BTTS_YES": 0.4062,
+     "BTTS_NO": 0.5938
+    }
+   },
+   "pick": {
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do Al Ahly SC",
+    "model_prob": 0.654,
+    "trend_alignment": 1.0,
+    "confidence": 77,
+    "eligible": true,
+    "odd": 1.18,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: Al Ahly SC ou empate (1X)",
+     "model_prob": 0.8718,
+     "trend_alignment": 1.0,
+     "confidence": 77,
+     "eligible": true,
+     "odd": 1.04
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.5938,
+     "trend_alignment": 0.313,
+     "confidence": 23,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.5461,
+     "trend_alignment": 0.313,
+     "confidence": 17,
+     "eligible": false,
+     "odd": 2.11
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Petrol Asyut",
+     "model_prob": 0.1282,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 12.0
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "HOME",
+     "team": "Petrol Asyut",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Menos de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "UNDER",
+     "team": "Petrol Asyut",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "under"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "HOME",
+     "team": "Al Ahly SC",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Só 1 derrota(s) em 10 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "HOME",
+     "team": "Al Ahly SC",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "2º melhor ataque da liga (1.7 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "HOME",
+     "team": "Al Ahly SC",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Al Ahly SC é 2º · Petrol Asyut é 19º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Al Ahly SC está 17 posições à frente",
+     "strength": 0.8,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "HOME",
+     "team": "Petrol Asyut",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "HOME",
+     "team": "Al Ahly SC",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Só 1 derrota(s) em 10 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "HOME",
+     "team": "Al Ahly SC",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "2º melhor ataque da liga (1.7 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "HOME",
+     "team": "Al Ahly SC",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Al Ahly SC está 17 posições à frente",
+     "strength": 0.8,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 77,
+   "league": {
+    "key": "egypt",
+    "name": "Premier League",
+    "country": "Egito"
+   },
+   "home_team": {
+    "id": 8200,
+    "name": "Al Ahly SC",
+    "position": 2,
+    "played": 10,
+    "points": 23.0,
+    "record": "7V 2E 1D",
+    "goals_for": 17,
+    "goals_against": 9,
+    "last5": "WLWDW",
+    "recent": [
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": false,
+      "opponent": "Ghazl El-Mehalla",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": true,
+      "opponent": "Pyramids",
+      "date": "2026-11-23"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": false,
+      "opponent": "Modern Sport FC",
+      "date": "2026-10-29"
+     },
+     {
+      "result": "D",
+      "score": "3-3",
+      "home": true,
+      "opponent": "El Qanah FC",
+      "date": "2026-10-21"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": false,
+      "opponent": "Zamalek SC",
+      "date": "2026-10-11"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 12254,
+    "name": "Petrol Asyut",
+    "position": 19,
+    "played": 10,
+    "points": 6.0,
+    "record": "1V 3E 6D",
+    "goals_for": 4,
+    "goals_against": 12,
+    "last5": "LLDLW",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": true,
+      "opponent": "Zed FC",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": false,
+      "opponent": "Al Masry",
+      "date": "2026-11-24"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "El Gounah",
+      "date": "2026-10-30"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": true,
+      "opponent": "Zamalek SC",
+      "date": "2026-10-20"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": false,
+      "opponent": "Abo Qir Semad",
+      "date": "2026-10-13"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-14T15:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  },
+  {
+   "id": 4804784,
+   "s365_competition_id": 552,
+   "competition_name": "Premier League",
+   "start_time": "2026-12-14T15:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 29732,
+    "name": "Zed FC"
+   },
+   "away": {
+    "id": 8302,
+    "name": "Petrojet"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.86,
+    "lambda_away": 0.77,
+    "expected_goals": 2.63,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.6307,
+     "DRAW": 0.2192,
+     "AWAY": 0.1501,
+     "1X": 0.8499,
+     "X2": 0.3693,
+     "12": 0.7808,
+     "OVER25": 0.4895,
+     "UNDER25": 0.5105,
+     "BTTS_YES": 0.4549,
+     "BTTS_NO": 0.5451
+    }
+   },
+   "pick": {
+    "selection": "1X",
+    "family": "double_chance",
+    "label": "Dupla chance: Zed FC ou empate (1X)",
+    "model_prob": 0.8499,
+    "trend_alignment": 1.0,
+    "confidence": 74,
+    "eligible": true,
+    "odd": 1.26,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "HOME",
+     "family": "1x2",
+     "label": "Vitória do Zed FC",
+     "model_prob": 0.6307,
+     "trend_alignment": 1.0,
+     "confidence": 64,
+     "eligible": true,
+     "odd": 1.93
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.5451,
+     "trend_alignment": 0.109,
+     "confidence": 10,
+     "eligible": false,
+     "odd": 1.82
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.5105,
+     "trend_alignment": 0.109,
+     "confidence": 5,
+     "eligible": false,
+     "odd": 1.64
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Petrojet",
+     "model_prob": 0.1501,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 3.72
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "HOME",
+     "team": "Petrojet",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Menos de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "UNDER",
+     "team": "Petrojet",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "under"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "HOME",
+     "team": "Zed FC",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Pior defesa da liga (1.7 sofridos/jogo)",
+     "strength": 0.34,
+     "favors": "OVER",
+     "team": "Petrojet",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_bottom"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Petrojet",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Zed FC é 9º · Petrojet é 17º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Zed FC está 8 posições à frente",
+     "strength": 0.571,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "HOME",
+     "team": "Petrojet",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "HOME",
+     "team": "Zed FC",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Petrojet",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Zed FC está 8 posições à frente",
+     "strength": 0.571,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 74,
+   "league": {
+    "key": "egypt",
+    "name": "Premier League",
+    "country": "Egito"
+   },
+   "home_team": {
+    "id": 29732,
+    "name": "Zed FC",
+    "position": 9,
+    "played": 10,
+    "points": 15.0,
+    "record": "4V 3E 3D",
+    "goals_for": 11,
+    "goals_against": 10,
+    "last5": "WDLWD",
+    "recent": [
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": false,
+      "opponent": "Petrol Asyut",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": true,
+      "opponent": "Abo Qir Semad",
+      "date": "2026-11-24"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": false,
+      "opponent": "Ceramica Cleopatra",
+      "date": "2026-10-31"
+     },
+     {
+      "result": "W",
+      "score": "3-2",
+      "home": true,
+      "opponent": "Modern Sport FC",
+      "date": "2026-10-20"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Al Mokawloon Al Arab",
+      "date": "2026-10-12"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 8302,
+    "name": "Petrojet",
+    "position": 17,
+    "played": 10,
+    "points": 9.0,
+    "record": "2V 3E 5D",
+    "goals_for": 11,
+    "goals_against": 17,
+    "last5": "LLDLD",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": true,
+      "opponent": "Pyramids",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": false,
+      "opponent": "Ghazl El-Mehalla",
+      "date": "2026-11-25"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Smouha",
+      "date": "2026-10-31"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": false,
+      "opponent": "Ceramica Cleopatra",
+      "date": "2026-10-21"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": true,
+      "opponent": "Wadi Degla",
+      "date": "2026-10-13"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-14T12:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  },
+  {
+   "id": 4743829,
+   "s365_competition_id": 117,
+   "competition_name": "Chance Liga",
+   "start_time": "2026-12-14T16:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 1795,
+    "name": "Zlin"
+   },
+   "away": {
+    "id": 1796,
+    "name": "Viktoria Plzen"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 0.97,
+    "lambda_away": 2.16,
+    "expected_goals": 3.14,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.1591,
+     "DRAW": 0.196,
+     "AWAY": 0.6449,
+     "1X": 0.3551,
+     "X2": 0.8409,
+     "12": 0.804,
+     "OVER25": 0.6066,
+     "UNDER25": 0.3934,
+     "BTTS_YES": 0.5508,
+     "BTTS_NO": 0.4492
+    }
+   },
+   "pick": {
+    "selection": "AWAY",
+    "family": "1x2",
+    "label": "Vitória do Viktoria Plzen",
+    "model_prob": 0.6449,
+    "trend_alignment": 1.0,
+    "confidence": 72,
+    "eligible": true,
+    "odd": 1.48,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "X2",
+     "family": "double_chance",
+     "label": "Dupla chance: Viktoria Plzen ou empate (X2)",
+     "model_prob": 0.8409,
+     "trend_alignment": 1.0,
+     "confidence": 72,
+     "eligible": true,
+     "odd": 1.15
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.6066,
+     "trend_alignment": 1.0,
+     "confidence": 49,
+     "eligible": true,
+     "odd": 1.67
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.5508,
+     "trend_alignment": 1.0,
+     "confidence": 42,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "HOME",
+     "family": "1x2",
+     "label": "Vitória do Zlin",
+     "model_prob": 0.1591,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 5.5
+    }
+   ],
+   "trends": [
+    {
+     "label": "Invicto há 7+ jogos",
+     "strength": 0.667,
+     "favors": "AWAY",
+     "team": "Viktoria Plzen",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Venceu 3 dos últimos 4 fora de casa",
+     "strength": 0.625,
+     "favors": "AWAY",
+     "team": "Viktoria Plzen",
+     "side": "AWAY",
+     "group": "casa_fora",
+     "kind": "wins"
+    },
+    {
+     "label": "Mais de 2.5 gols em 3 dos últimos 4 fora de casa",
+     "strength": 0.45,
+     "favors": "OVER",
+     "team": "Viktoria Plzen",
+     "side": "AWAY",
+     "group": "casa_fora",
+     "kind": "over"
+    },
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "AWAY",
+     "team": "Zlin",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Sofreu gol em todos os últimos 5",
+     "strength": 0.4,
+     "favors": "OVER",
+     "team": "Zlin",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "always_concede"
+    },
+    {
+     "label": "Venceu 5 dos últimos 7",
+     "strength": 0.607,
+     "favors": "AWAY",
+     "team": "Viktoria Plzen",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Mais de 2.5 gols em 5 dos últimos 7",
+     "strength": 0.436,
+     "favors": "OVER",
+     "team": "Viktoria Plzen",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "over"
+    },
+    {
+     "label": "Pior defesa da liga (2.1 sofridos/jogo)",
+     "strength": 0.34,
+     "favors": "OVER",
+     "team": "Zlin",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_bottom"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "Zlin",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "2º melhor ataque da liga (2.0 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "AWAY",
+     "team": "Viktoria Plzen",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Zlin é 16º · Viktoria Plzen é 5º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Viktoria Plzen está 11 posições à frente",
+     "strength": 0.786,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Invicto há 7+ jogos",
+     "strength": 0.667,
+     "favors": "AWAY",
+     "team": "Viktoria Plzen",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Venceu 3 dos últimos 4 fora de casa",
+     "strength": 0.625,
+     "favors": "AWAY",
+     "team": "Viktoria Plzen",
+     "side": "AWAY",
+     "group": "casa_fora",
+     "kind": "wins"
+    },
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "AWAY",
+     "team": "Zlin",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Venceu 5 dos últimos 7",
+     "strength": 0.607,
+     "favors": "AWAY",
+     "team": "Viktoria Plzen",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "Zlin",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "2º melhor ataque da liga (2.0 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "AWAY",
+     "team": "Viktoria Plzen",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Viktoria Plzen está 11 posições à frente",
+     "strength": 0.786,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 72,
+   "league": {
+    "key": "czech",
+    "name": "Chance Liga",
+    "country": "Chéquia"
+   },
+   "home_team": {
+    "id": 1795,
+    "name": "Zlin",
+    "position": 16,
+    "played": 17,
+    "points": 3.0,
+    "record": "0V 3E 14D",
+    "goals_for": 12,
+    "goals_against": 35,
+    "last5": "LLLLD",
+    "recent": [
+     {
+      "result": "L",
+      "score": "1-4",
+      "home": false,
+      "opponent": "Bohemians Praha",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "L",
+      "score": "0-3",
+      "home": true,
+      "opponent": "Sparta Praha",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": false,
+      "opponent": "Mlada Boleslav",
+      "date": "2026-11-21"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": true,
+      "opponent": "Slovacko",
+      "date": "2026-11-07"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": false,
+      "opponent": "Artis Brno",
+      "date": "2026-10-31"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 1796,
+    "name": "Viktoria Plzen",
+    "position": 5,
+    "played": 17,
+    "points": 27.0,
+    "record": "7V 6E 4D",
+    "goals_for": 34,
+    "goals_against": 25,
+    "last5": "WWDWW",
+    "recent": [
+     {
+      "result": "W",
+      "score": "3-2",
+      "home": false,
+      "opponent": "Bournemouth",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "W",
+      "score": "3-2",
+      "home": true,
+      "opponent": "Teplice",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": false,
+      "opponent": "Zbrojovka Brno",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "W",
+      "score": "4-0",
+      "home": true,
+      "opponent": "Benfica",
+      "date": "2026-11-26"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": false,
+      "opponent": "Bohemians Praha",
+      "date": "2026-11-21"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-14T13:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  },
+  {
+   "id": 4763724,
+   "s365_competition_id": 78,
+   "competition_name": "Super Lig",
+   "start_time": "2026-12-14T17:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 996,
+    "name": "Gaziantep FK"
+   },
+   "away": {
+    "id": 947,
+    "name": "Besiktas"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.08,
+    "lambda_away": 2.23,
+    "expected_goals": 3.31,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.1734,
+     "DRAW": 0.1942,
+     "AWAY": 0.6324,
+     "1X": 0.3676,
+     "X2": 0.8266,
+     "12": 0.8058,
+     "OVER25": 0.6432,
+     "UNDER25": 0.3568,
+     "BTTS_YES": 0.5906,
+     "BTTS_NO": 0.4094
+    }
+   },
+   "pick": {
+    "selection": "AWAY",
+    "family": "1x2",
+    "label": "Vitória do Besiktas",
+    "model_prob": 0.6324,
+    "trend_alignment": 1.0,
+    "confidence": 70,
+    "eligible": true,
+    "odd": 1.46,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "X2",
+     "family": "double_chance",
+     "label": "Dupla chance: Besiktas ou empate (X2)",
+     "model_prob": 0.8266,
+     "trend_alignment": 1.0,
+     "confidence": 70,
+     "eligible": true,
+     "odd": 1.14
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.6432,
+     "trend_alignment": 0.047,
+     "confidence": 20,
+     "eligible": true,
+     "odd": 2.22
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.5906,
+     "trend_alignment": 0.047,
+     "confidence": 13,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.3568,
+     "trend_alignment": 0.018,
+     "confidence": 1,
+     "eligible": false,
+     "odd": 1.63
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 5 dos últimos 5",
+     "strength": 0.7,
+     "favors": "AWAY",
+     "team": "Gaziantep FK",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Menos de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "UNDER",
+     "team": "Gaziantep FK",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "under"
+    },
+    {
+     "label": "Invicto em 6 dos últimos 7",
+     "strength": 0.5,
+     "favors": "AWAY",
+     "team": "Besiktas",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Mais de 2.5 gols em 6 dos últimos 7",
+     "strength": 0.493,
+     "favors": "OVER",
+     "team": "Besiktas",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "over"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "Gaziantep FK",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "2º melhor ataque da liga (2.4 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "AWAY",
+     "team": "Besiktas",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Gaziantep FK é 17º · Besiktas é 4º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Besiktas está 13 posições à frente",
+     "strength": 0.8,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 5 dos últimos 5",
+     "strength": 0.7,
+     "favors": "AWAY",
+     "team": "Gaziantep FK",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Invicto em 6 dos últimos 7",
+     "strength": 0.5,
+     "favors": "AWAY",
+     "team": "Besiktas",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "Gaziantep FK",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "2º melhor ataque da liga (2.4 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "AWAY",
+     "team": "Besiktas",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Besiktas está 13 posições à frente",
+     "strength": 0.8,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 70,
+   "league": {
+    "key": "turkey",
+    "name": "Süper Lig",
+    "country": "Turquia"
+   },
+   "home_team": {
+    "id": 996,
+    "name": "Gaziantep FK",
+    "position": 17,
+    "played": 14,
+    "points": 8.0,
+    "record": "2V 2E 10D",
+    "goals_for": 10,
+    "goals_against": 24,
+    "last5": "LLLLL",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": false,
+      "opponent": "Konyaspor",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": true,
+      "opponent": "Amed SK",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": false,
+      "opponent": "Genclerbirligi",
+      "date": "2026-11-21"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": true,
+      "opponent": "Kasimpasa",
+      "date": "2026-11-06"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": false,
+      "opponent": "Trabzonspor",
+      "date": "2026-11-01"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 947,
+    "name": "Besiktas",
+    "position": 4,
+    "played": 14,
+    "points": 29.0,
+    "record": "9V 2E 3D",
+    "goals_for": 34,
+    "goals_against": 17,
+    "last5": "LWDWW",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-4",
+      "home": false,
+      "opponent": "Bayer Leverkusen",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "W",
+      "score": "6-2",
+      "home": true,
+      "opponent": "Samsunspor",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Galatasaray",
+      "date": "2026-11-30"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": true,
+      "opponent": "Hapoel Beer Sheva",
+      "date": "2026-11-26"
+     },
+     {
+      "result": "W",
+      "score": "4-2",
+      "home": false,
+      "opponent": "Konyaspor",
+      "date": "2026-11-22"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-14T14:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "generated_at": "2026-12-11T06:59:31.594106-03:00",
+ "generated_at": "2026-12-12T01:04:04.846758-03:00",
  "version": "0.1.0",
  "count": 5,
  "clear_count": 5,
@@ -392,27 +392,27 @@
     "expected_goals": 3.15,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.7955,
-     "DRAW": 0.1383,
-     "AWAY": 0.0662,
-     "1X": 0.9338,
-     "X2": 0.2045,
-     "12": 0.8617,
-     "OVER25": 0.6093,
-     "UNDER25": 0.3907,
-     "BTTS_YES": 0.4161,
-     "BTTS_NO": 0.5839
+     "HOME": 0.7958,
+     "DRAW": 0.1381,
+     "AWAY": 0.0661,
+     "1X": 0.9339,
+     "X2": 0.2042,
+     "12": 0.8619,
+     "OVER25": 0.6097,
+     "UNDER25": 0.3903,
+     "BTTS_YES": 0.416,
+     "BTTS_NO": 0.584
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do Rapid Bucuresti",
-    "model_prob": 0.7955,
+    "model_prob": 0.7958,
     "trend_alignment": 1.0,
     "confidence": 85,
     "eligible": true,
-    "odd": 1.7,
+    "odd": 1.74,
     "low_conviction": false
    },
    "alt_markets": [
@@ -420,17 +420,17 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: Rapid Bucuresti ou empate (1X)",
-     "model_prob": 0.9338,
+     "model_prob": 0.9339,
      "trend_alignment": 1.0,
      "confidence": 85,
      "eligible": true,
-     "odd": 1.21
+     "odd": 1.22
     },
     {
      "selection": "BTTS_NO",
      "family": "btts",
      "label": "Ambos marcam: não",
-     "model_prob": 0.5839,
+     "model_prob": 0.584,
      "trend_alignment": 0.573,
      "confidence": 31,
      "eligible": false,
@@ -440,7 +440,7 @@
      "selection": "UNDER25",
      "family": "over_under",
      "label": "Menos de 2.5 gols",
-     "model_prob": 0.3907,
+     "model_prob": 0.3903,
      "trend_alignment": 0.573,
      "confidence": 20,
      "eligible": false,
@@ -450,7 +450,7 @@
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.6093,
+     "model_prob": 0.6097,
      "trend_alignment": 0.0,
      "confidence": 14,
      "eligible": true,
@@ -522,15 +522,6 @@
      "kind": "few_losses"
     },
     {
-     "label": "3º melhor ataque da liga (1.8 marcados/jogo)",
-     "strength": 0.32,
-     "favors": "HOME",
-     "team": "Rapid Bucuresti",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "atk_rank"
-    },
-    {
      "label": "Rapid Bucuresti é 2º · UTA Arad é 9º",
      "strength": 0.0,
      "favors": null,
@@ -594,15 +585,6 @@
      "side": "HOME",
      "group": "temporada",
      "kind": "few_losses"
-    },
-    {
-     "label": "3º melhor ataque da liga (1.8 marcados/jogo)",
-     "strength": 0.32,
-     "favors": "HOME",
-     "team": "Rapid Bucuresti",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "atk_rank"
     },
     {
      "label": "Rapid Bucuresti está 7 posições à frente",
@@ -746,23 +728,23 @@
     "expected_goals": 3.83,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.7749,
-     "DRAW": 0.1341,
-     "AWAY": 0.091,
-     "1X": 0.909,
-     "X2": 0.2251,
-     "12": 0.8659,
-     "OVER25": 0.7349,
-     "UNDER25": 0.2651,
-     "BTTS_YES": 0.5715,
-     "BTTS_NO": 0.4285
+     "HOME": 0.7752,
+     "DRAW": 0.134,
+     "AWAY": 0.0908,
+     "1X": 0.9092,
+     "X2": 0.2248,
+     "12": 0.866,
+     "OVER25": 0.7346,
+     "UNDER25": 0.2654,
+     "BTTS_YES": 0.5708,
+     "BTTS_NO": 0.4292
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do Red Bull Salzburg",
-    "model_prob": 0.7749,
+    "model_prob": 0.7752,
     "trend_alignment": 1.0,
     "confidence": 82,
     "eligible": true,
@@ -774,17 +756,17 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: Red Bull Salzburg ou empate (1X)",
-     "model_prob": 0.909,
+     "model_prob": 0.9092,
      "trend_alignment": 1.0,
      "confidence": 82,
      "eligible": true,
-     "odd": 1.05
+     "odd": 1.04
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.7349,
+     "model_prob": 0.7346,
      "trend_alignment": 0.27,
      "confidence": 40,
      "eligible": true,
@@ -794,7 +776,7 @@
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.5715,
+     "model_prob": 0.5708,
      "trend_alignment": 0.27,
      "confidence": 19,
      "eligible": false,
@@ -804,11 +786,11 @@
      "selection": "AWAY",
      "family": "1x2",
      "label": "Vitória do Wolfsberger AC",
-     "model_prob": 0.091,
+     "model_prob": 0.0908,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 11.0
+     "odd": 12.0
     }
    ],
    "trends": [
@@ -1109,27 +1091,27 @@
     "expected_goals": 3.39,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.7614,
-     "DRAW": 0.148,
-     "AWAY": 0.0905,
-     "1X": 0.9095,
-     "X2": 0.2386,
-     "12": 0.852,
-     "OVER25": 0.6574,
-     "UNDER25": 0.3426,
-     "BTTS_YES": 0.5051,
-     "BTTS_NO": 0.4949
+     "HOME": 0.7619,
+     "DRAW": 0.1478,
+     "AWAY": 0.0903,
+     "1X": 0.9097,
+     "X2": 0.2381,
+     "12": 0.8522,
+     "OVER25": 0.6577,
+     "UNDER25": 0.3423,
+     "BTTS_YES": 0.505,
+     "BTTS_NO": 0.495
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do FC Porto",
-    "model_prob": 0.7614,
+    "model_prob": 0.7619,
     "trend_alignment": 1.0,
     "confidence": 82,
     "eligible": true,
-    "odd": 1.16,
+    "odd": 1.12,
     "low_conviction": false
    },
    "alt_markets": [
@@ -1137,19 +1119,19 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: FC Porto ou empate (1X)",
-     "model_prob": 0.9095,
+     "model_prob": 0.9097,
      "trend_alignment": 1.0,
      "confidence": 82,
      "eligible": true,
-     "odd": 1.02
+     "odd": 1.01
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.6574,
+     "model_prob": 0.6577,
      "trend_alignment": 0.2,
-     "confidence": 27,
+     "confidence": 28,
      "eligible": true,
      "odd": 2.19
     },
@@ -1157,7 +1139,7 @@
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.5051,
+     "model_prob": 0.505,
      "trend_alignment": 0.2,
      "confidence": 8,
      "eligible": false,
@@ -1167,7 +1149,7 @@
      "selection": "AWAY",
      "family": "1x2",
      "label": "Vitória do Estrela da Amadora",
-     "model_prob": 0.0905,
+     "model_prob": 0.0903,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
