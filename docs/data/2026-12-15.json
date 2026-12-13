@@ -1,0 +1,939 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-13T05:23:52.587257-03:00",
+ "version": "0.1.0",
+ "count": 3,
+ "clear_count": 1,
+ "day_total": 13,
+ "games": [
+  {
+   "id": 4789398,
+   "s365_competition_id": 649,
+   "competition_name": "Saudi League",
+   "start_time": "2026-12-15T14:50:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 14895,
+    "name": "Al Hazm"
+   },
+   "away": {
+    "id": 8947,
+    "name": "Qadisiya"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.43,
+    "lambda_away": 2.23,
+    "expected_goals": 3.65,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.2422,
+     "DRAW": 0.202,
+     "AWAY": 0.5557,
+     "1X": 0.4443,
+     "X2": 0.7578,
+     "12": 0.798,
+     "OVER25": 0.7065,
+     "UNDER25": 0.2935,
+     "BTTS_YES": 0.6781,
+     "BTTS_NO": 0.3219
+    }
+   },
+   "pick": {
+    "selection": "AWAY",
+    "family": "1x2",
+    "label": "Vitória do Qadisiya",
+    "model_prob": 0.5557,
+    "trend_alignment": 1.0,
+    "confidence": 61,
+    "eligible": true,
+    "odd": 1.32,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "X2",
+     "family": "double_chance",
+     "label": "Dupla chance: Qadisiya ou empate (X2)",
+     "model_prob": 0.7578,
+     "trend_alignment": 1.0,
+     "confidence": 61,
+     "eligible": true,
+     "odd": 1.12
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.7065,
+     "trend_alignment": 0.313,
+     "confidence": 38,
+     "eligible": true,
+     "odd": 2.01
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.6781,
+     "trend_alignment": 0.313,
+     "confidence": 34,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "HOME",
+     "family": "1x2",
+     "label": "Vitória do Al Hazm",
+     "model_prob": 0.2422,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 6.5
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "AWAY",
+     "team": "Al Hazm",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Mais de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "OVER",
+     "team": "Al Hazm",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "over"
+    },
+    {
+     "label": "2ª melhor defesa da liga (0.9 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "AWAY",
+     "team": "Qadisiya",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "3º melhor ataque da liga (2.4 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "AWAY",
+     "team": "Qadisiya",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Al Hazm é 14º · Qadisiya é 3º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Qadisiya está 11 posições à frente",
+     "strength": 0.786,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "AWAY",
+     "team": "Al Hazm",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "2ª melhor defesa da liga (0.9 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "AWAY",
+     "team": "Qadisiya",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "3º melhor ataque da liga (2.4 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "AWAY",
+     "team": "Qadisiya",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Qadisiya está 11 posições à frente",
+     "strength": 0.786,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 61,
+   "league": {
+    "key": "saudi",
+    "name": "Saudi Pro League",
+    "country": "Arábia Saudita"
+   },
+   "home_team": {
+    "id": 14895,
+    "name": "Al Hazm",
+    "position": 14,
+    "played": 15,
+    "points": 13.0,
+    "record": "3V 4E 8D",
+    "goals_for": 21,
+    "goals_against": 25,
+    "last5": "LWLLD",
+    "recent": [
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": false,
+      "opponent": "Al Ettifaq",
+      "date": "2026-12-12"
+     },
+     {
+      "result": "W",
+      "score": "6-2",
+      "home": false,
+      "opponent": "Al Riyadh SC",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": true,
+      "opponent": "Al Nassr FC Riyadh",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "L",
+      "score": "2-4",
+      "home": false,
+      "opponent": "Al Khaleej Club",
+      "date": "2026-10-29"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": true,
+      "opponent": "Al Feiha",
+      "date": "2026-10-22"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 8947,
+    "name": "Qadisiya",
+    "position": 3,
+    "played": 15,
+    "points": 34.0,
+    "record": "11V 1E 3D",
+    "goals_for": 36,
+    "goals_against": 14,
+    "last5": "WLWWL",
+    "recent": [
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": true,
+      "opponent": "Al Fateh",
+      "date": "2026-12-11"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": false,
+      "opponent": "Al Nassr FC Riyadh",
+      "date": "2026-12-04"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Al Feiha",
+      "date": "2026-11-27"
+     },
+     {
+      "result": "W",
+      "score": "6-0",
+      "home": false,
+      "opponent": "Al Riyadh SC",
+      "date": "2026-10-29"
+     },
+     {
+      "result": "L",
+      "score": "2-3",
+      "home": true,
+      "opponent": "Al Hilal Riyadh",
+      "date": "2026-10-23"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-15T11:50:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  },
+  {
+   "id": 4795363,
+   "s365_competition_id": 414,
+   "competition_name": "Premier League",
+   "start_time": "2026-12-15T17:30:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 5451,
+    "name": "Kaizer Chiefs"
+   },
+   "away": {
+    "id": 53424,
+    "name": "TS Galaxy"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.35,
+    "lambda_away": 0.67,
+    "expected_goals": 2.02,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.5335,
+     "DRAW": 0.2822,
+     "AWAY": 0.1843,
+     "1X": 0.8157,
+     "X2": 0.4665,
+     "12": 0.7178,
+     "OVER25": 0.329,
+     "UNDER25": 0.671,
+     "BTTS_YES": 0.3613,
+     "BTTS_NO": 0.6387
+    }
+   },
+   "pick": {
+    "selection": "1X",
+    "family": "double_chance",
+    "label": "Dupla chance: Kaizer Chiefs ou empate (1X)",
+    "model_prob": 0.8157,
+    "trend_alignment": 1.0,
+    "confidence": 69,
+    "eligible": true,
+    "odd": null,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "HOME",
+     "family": "1x2",
+     "label": "Vitória do Kaizer Chiefs",
+     "model_prob": 0.5335,
+     "trend_alignment": 1.0,
+     "confidence": 54,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.671,
+     "trend_alignment": 0.313,
+     "confidence": 33,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.6387,
+     "trend_alignment": 0.313,
+     "confidence": 29,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do TS Galaxy",
+     "model_prob": 0.1843,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": null
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "HOME",
+     "team": "TS Galaxy",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Menos de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "UNDER",
+     "team": "TS Galaxy",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "under"
+    },
+    {
+     "label": "Só venceu 1 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "Kaizer Chiefs",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "winless"
+    },
+    {
+     "label": "Só 2 derrota(s) em 11 jogos no campeonato",
+     "strength": 0.34,
+     "favors": "HOME",
+     "team": "Kaizer Chiefs",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "3º melhor ataque da liga (1.5 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "HOME",
+     "team": "Kaizer Chiefs",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "TS Galaxy",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Kaizer Chiefs é 5º · TS Galaxy é 13º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Kaizer Chiefs está 8 posições à frente",
+     "strength": 0.571,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "HOME",
+     "team": "TS Galaxy",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Só 2 derrota(s) em 11 jogos no campeonato",
+     "strength": 0.34,
+     "favors": "HOME",
+     "team": "Kaizer Chiefs",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "3º melhor ataque da liga (1.5 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "HOME",
+     "team": "Kaizer Chiefs",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "TS Galaxy",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Kaizer Chiefs está 8 posições à frente",
+     "strength": 0.571,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 69,
+   "league": {
+    "key": "south_africa",
+    "name": "Premier League",
+    "country": "África do Sul"
+   },
+   "home_team": {
+    "id": 5451,
+    "name": "Kaizer Chiefs",
+    "position": 5,
+    "played": 11,
+    "points": 17.0,
+    "record": "4V 5E 2D",
+    "goals_for": 16,
+    "goals_against": 12,
+    "last5": "WLLDD",
+    "recent": [
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": false,
+      "opponent": "Milford",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": false,
+      "opponent": "Chippa United",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": false,
+      "opponent": "Orlando Pirates",
+      "date": "2026-10-31"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Stellenbosch FC",
+      "date": "2026-10-13"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": false,
+      "opponent": "Golden Arrows",
+      "date": "2026-09-20"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 53424,
+    "name": "TS Galaxy",
+    "position": 13,
+    "played": 11,
+    "points": 8.0,
+    "record": "1V 5E 5D",
+    "goals_for": 8,
+    "goals_against": 14,
+    "last5": "DLDLL",
+    "recent": [
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Richards Bay",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": false,
+      "opponent": "Stellenbosch FC",
+      "date": "2026-11-27"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": false,
+      "opponent": "Polokwane City",
+      "date": "2026-10-31"
+     },
+     {
+      "result": "L",
+      "score": "0-3",
+      "home": false,
+      "opponent": "Orlando Pirates",
+      "date": "2026-10-13"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": true,
+      "opponent": "Chippa United",
+      "date": "2026-09-20"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-15T14:30:00-03:00",
+   "has_odds": false,
+   "odds_bookmaker": null,
+   "is_cup": false,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  },
+  {
+   "id": 4795368,
+   "s365_competition_id": 414,
+   "competition_name": "Premier League",
+   "start_time": "2026-12-15T17:30:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 9813,
+    "name": "Chippa United"
+   },
+   "away": {
+    "id": 6999,
+    "name": "AmaZulu"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 0.67,
+    "lambda_away": 0.77,
+    "expected_goals": 1.44,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.2849,
+     "DRAW": 0.376,
+     "AWAY": 0.3391,
+     "1X": 0.6609,
+     "X2": 0.7151,
+     "12": 0.624,
+     "OVER25": 0.1762,
+     "UNDER25": 0.8238,
+     "BTTS_YES": 0.2624,
+     "BTTS_NO": 0.7376
+    }
+   },
+   "pick": {
+    "selection": "X2",
+    "family": "double_chance",
+    "label": "Dupla chance: AmaZulu ou empate (X2)",
+    "model_prob": 0.7151,
+    "trend_alignment": 0.91,
+    "confidence": 52,
+    "eligible": true,
+    "odd": null,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.8238,
+     "trend_alignment": 0.98,
+     "confidence": 76,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.7376,
+     "trend_alignment": 0.98,
+     "confidence": 65,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do AmaZulu",
+     "model_prob": 0.3391,
+     "trend_alignment": 0.91,
+     "confidence": 32,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: Chippa United ou empate (1X)",
+     "model_prob": 0.6609,
+     "trend_alignment": 0.0,
+     "confidence": 15,
+     "eligible": true,
+     "odd": null
+    }
+   ],
+   "trends": [
+    {
+     "label": "Venceu 4 dos últimos 5",
+     "strength": 0.65,
+     "favors": "AWAY",
+     "team": "AmaZulu",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Menos de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "UNDER",
+     "team": "AmaZulu",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "under"
+    },
+    {
+     "label": "Menos de 2.5 gols em 5 dos últimos 5",
+     "strength": 0.55,
+     "favors": "UNDER",
+     "team": "Chippa United",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "under"
+    },
+    {
+     "label": "Ambos marcaram só 0x nos últimos 5",
+     "strength": 0.45,
+     "favors": "BTTS_NO",
+     "team": "Chippa United",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "no_btts"
+    },
+    {
+     "label": "Só 1 derrota(s) em 11 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "AWAY",
+     "team": "AmaZulu",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "3ª melhor defesa da liga (0.7 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "HOME",
+     "team": "Chippa United",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Invicto há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "AmaZulu",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Chippa United é 7º · AmaZulu é 3º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "AmaZulu está 4 posições à frente",
+     "strength": 0.286,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Venceu 4 dos últimos 5",
+     "strength": 0.65,
+     "favors": "AWAY",
+     "team": "AmaZulu",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Só 1 derrota(s) em 11 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "AWAY",
+     "team": "AmaZulu",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "Invicto há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "AmaZulu",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "AmaZulu está 4 posições à frente",
+     "strength": 0.286,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 52,
+   "league": {
+    "key": "south_africa",
+    "name": "Premier League",
+    "country": "África do Sul"
+   },
+   "home_team": {
+    "id": 9813,
+    "name": "Chippa United",
+    "position": 7,
+    "played": 11,
+    "points": 14.0,
+    "record": "3V 5E 3D",
+    "goals_for": 7,
+    "goals_against": 8,
+    "last5": "LWWLW",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": false,
+      "opponent": "Marumo Gallants",
+      "date": "2026-12-04"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Kaizer Chiefs",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": false,
+      "opponent": "Stellenbosch FC",
+      "date": "2026-10-31"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": true,
+      "opponent": "Kruger United",
+      "date": "2026-10-17"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": false,
+      "opponent": "TS Galaxy",
+      "date": "2026-09-20"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 6999,
+    "name": "AmaZulu",
+    "position": 3,
+    "played": 11,
+    "points": 26.0,
+    "record": "8V 2E 1D",
+    "goals_for": 15,
+    "goals_against": 9,
+    "last5": "WDWWW",
+    "recent": [
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Milford",
+      "date": "2026-12-09"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Sekhukhune United",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Golden Arrows",
+      "date": "2026-10-31"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": false,
+      "opponent": "Durban City",
+      "date": "2026-10-13"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": false,
+      "opponent": "Polokwane City",
+      "date": "2026-09-19"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-15T14:30:00-03:00",
+   "has_odds": false,
+   "odds_bookmaker": null,
+   "is_cup": false,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  }
+ ]
+}
