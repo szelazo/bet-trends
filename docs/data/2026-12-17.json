@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated_at": "2026-12-15T05:27:58.865667-03:00",
+ "generated_at": "2026-12-15T11:54:53.681215-03:00",
  "version": "0.1.0",
  "count": 5,
  "clear_count": 5,
@@ -292,7 +292,7 @@
    "id": 4789397,
    "s365_competition_id": 649,
    "competition_name": "Saudi League",
-   "start_time": "2026-12-17T17:30:00+00:00",
+   "start_time": "2026-12-17T16:00:00+00:00",
    "status_group": 2,
    "round": "Round",
    "home": {
@@ -306,28 +306,28 @@
    "home_score": -1.0,
    "away_score": -1.0,
    "model": {
-    "lambda_home": 2.28,
+    "lambda_home": 2.27,
     "lambda_away": 0.67,
-    "expected_goals": 2.95,
+    "expected_goals": 2.94,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.7373,
-     "DRAW": 0.1691,
-     "AWAY": 0.0936,
-     "1X": 0.9064,
-     "X2": 0.2627,
-     "12": 0.8309,
-     "OVER25": 0.5646,
-     "UNDER25": 0.4354,
-     "BTTS_YES": 0.4386,
-     "BTTS_NO": 0.5614
+     "HOME": 0.7368,
+     "DRAW": 0.1695,
+     "AWAY": 0.0937,
+     "1X": 0.9063,
+     "X2": 0.2632,
+     "12": 0.8305,
+     "OVER25": 0.5629,
+     "UNDER25": 0.4371,
+     "BTTS_YES": 0.4375,
+     "BTTS_NO": 0.5625
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do Al Hilal Riyadh",
-    "model_prob": 0.7373,
+    "model_prob": 0.7368,
     "trend_alignment": 1.0,
     "confidence": 81,
     "eligible": true,
@@ -339,7 +339,7 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: Al Hilal Riyadh ou empate (1X)",
-     "model_prob": 0.9064,
+     "model_prob": 0.9063,
      "trend_alignment": 1.0,
      "confidence": 81,
      "eligible": true,
@@ -349,17 +349,17 @@
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.5646,
+     "model_prob": 0.5629,
      "trend_alignment": 0.031,
      "confidence": 9,
      "eligible": false,
-     "odd": 1.81
+     "odd": 1.73
     },
     {
      "selection": "BTTS_NO",
      "family": "btts",
      "label": "Ambos marcam: não",
-     "model_prob": 0.5614,
+     "model_prob": 0.5625,
      "trend_alignment": 0.031,
      "confidence": 9,
      "eligible": false,
@@ -369,11 +369,11 @@
      "selection": "UNDER25",
      "family": "over_under",
      "label": "Menos de 2.5 gols",
-     "model_prob": 0.4354,
+     "model_prob": 0.4371,
      "trend_alignment": 0.031,
      "confidence": 1,
      "eligible": false,
-     "odd": 1.92
+     "odd": 2.01
     }
    ],
    "trends": [
@@ -653,7 +653,7 @@
      }
     ]
    },
-   "kickoff_local": "2026-12-17T14:30:00-03:00",
+   "kickoff_local": "2026-12-17T13:00:00-03:00",
    "has_odds": true,
    "odds_bookmaker": "365Scores",
    "is_cup": false,
@@ -703,7 +703,7 @@
     "trend_alignment": 1.0,
     "confidence": 78,
     "eligible": true,
-    "odd": 1.37,
+    "odd": 1.47,
     "low_conviction": false
    },
    "alt_markets": [
@@ -715,7 +715,7 @@
      "trend_alignment": 1.0,
      "confidence": 78,
      "eligible": true,
-     "odd": 1.11
+     "odd": 1.15
     },
     {
      "selection": "OVER25",
@@ -997,27 +997,27 @@
    "away_score": -1.0,
    "model": {
     "lambda_home": 0.85,
-    "lambda_away": 2.03,
-    "expected_goals": 2.88,
+    "lambda_away": 2.04,
+    "expected_goals": 2.89,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.1485,
-     "DRAW": 0.2039,
-     "AWAY": 0.6476,
-     "1X": 0.3524,
-     "X2": 0.8515,
-     "12": 0.7961,
-     "OVER25": 0.5494,
-     "UNDER25": 0.4506,
-     "BTTS_YES": 0.4978,
-     "BTTS_NO": 0.5022
+     "HOME": 0.1481,
+     "DRAW": 0.2033,
+     "AWAY": 0.6486,
+     "1X": 0.3514,
+     "X2": 0.8519,
+     "12": 0.7967,
+     "OVER25": 0.5513,
+     "UNDER25": 0.4487,
+     "BTTS_YES": 0.4989,
+     "BTTS_NO": 0.5011
     }
    },
    "pick": {
     "selection": "AWAY",
     "family": "1x2",
     "label": "Vitória do Ittihad Jeddah",
-    "model_prob": 0.6476,
+    "model_prob": 0.6486,
     "trend_alignment": 1.0,
     "confidence": 74,
     "eligible": true,
@@ -1029,7 +1029,7 @@
      "selection": "X2",
      "family": "double_chance",
      "label": "Dupla chance: Ittihad Jeddah ou empate (X2)",
-     "model_prob": 0.8515,
+     "model_prob": 0.8519,
      "trend_alignment": 1.0,
      "confidence": 74,
      "eligible": true,
@@ -1039,9 +1039,9 @@
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.5494,
+     "model_prob": 0.5513,
      "trend_alignment": 0.0,
-     "confidence": 6,
+     "confidence": 7,
      "eligible": false,
      "odd": 2.27
     },
@@ -1049,7 +1049,7 @@
      "selection": "UNDER25",
      "family": "over_under",
      "label": "Menos de 2.5 gols",
-     "model_prob": 0.4506,
+     "model_prob": 0.4487,
      "trend_alignment": 0.109,
      "confidence": 4,
      "eligible": false,
@@ -1059,7 +1059,7 @@
      "selection": "BTTS_NO",
      "family": "btts",
      "label": "Ambos marcam: não",
-     "model_prob": 0.5022,
+     "model_prob": 0.5011,
      "trend_alignment": 0.109,
      "confidence": 4,
      "eligible": false,
