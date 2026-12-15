@@ -1,365 +1,11 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-14T05:54:23.879877-03:00",
+ "generated_at": "2026-12-15T05:27:57.592641-03:00",
  "version": "0.1.0",
  "count": 3,
  "clear_count": 2,
  "day_total": 15,
  "games": [
-  {
-   "id": 4776089,
-   "s365_competition_id": 84,
-   "competition_name": "Super League",
-   "start_time": "2026-12-16T17:00:00+00:00",
-   "status_group": 2,
-   "round": "Round",
-   "home": {
-    "id": 1031,
-    "name": "Atromitos Athinon"
-   },
-   "away": {
-    "id": 1024,
-    "name": "AEK Athens"
-   },
-   "home_score": -1.0,
-   "away_score": -1.0,
-   "model": {
-    "lambda_home": 0.79,
-    "lambda_away": 2.02,
-    "expected_goals": 2.81,
-    "sample_factor": 1.0,
-    "probs": {
-     "HOME": 0.1362,
-     "DRAW": 0.2018,
-     "AWAY": 0.662,
-     "1X": 0.338,
-     "X2": 0.8638,
-     "12": 0.7982,
-     "OVER25": 0.5329,
-     "UNDER25": 0.4671,
-     "BTTS_YES": 0.4729,
-     "BTTS_NO": 0.5271
-    }
-   },
-   "pick": {
-    "selection": "AWAY",
-    "family": "1x2",
-    "label": "Vitória do AEK Athens",
-    "model_prob": 0.662,
-    "trend_alignment": 1.0,
-    "confidence": 76,
-    "eligible": true,
-    "odd": 1.55,
-    "low_conviction": false
-   },
-   "alt_markets": [
-    {
-     "selection": "X2",
-     "family": "double_chance",
-     "label": "Dupla chance: AEK Athens ou empate (X2)",
-     "model_prob": 0.8638,
-     "trend_alignment": 1.0,
-     "confidence": 76,
-     "eligible": true,
-     "odd": 1.14
-    },
-    {
-     "selection": "OVER25",
-     "family": "over_under",
-     "label": "Mais de 2.5 gols",
-     "model_prob": 0.5329,
-     "trend_alignment": 0.0,
-     "confidence": 4,
-     "eligible": false,
-     "odd": 1.78
-    },
-    {
-     "selection": "BTTS_NO",
-     "family": "btts",
-     "label": "Ambos marcam: não",
-     "model_prob": 0.5271,
-     "trend_alignment": 0.0,
-     "confidence": 4,
-     "eligible": false,
-     "odd": null
-    },
-    {
-     "selection": "HOME",
-     "family": "1x2",
-     "label": "Vitória do Atromitos Athinon",
-     "model_prob": 0.1362,
-     "trend_alignment": 0.0,
-     "confidence": 0,
-     "eligible": false,
-     "odd": 6.0
-    }
-   ],
-   "trends": [
-    {
-     "label": "Perdeu 3 dos últimos 5",
-     "strength": 0.52,
-     "favors": "AWAY",
-     "team": "Atromitos Athinon",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Invicto em 5 dos últimos 6",
-     "strength": 0.492,
-     "favors": "AWAY",
-     "team": "AEK Athens",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "unbeaten"
-    },
-    {
-     "label": "Melhor ataque da liga (2.6 marcados/jogo)",
-     "strength": 0.44,
-     "favors": "AWAY",
-     "team": "AEK Athens",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "atk_rank"
-    },
-    {
-     "label": "Só 1 derrota(s) em 12 jogos no campeonato",
-     "strength": 0.42,
-     "favors": "AWAY",
-     "team": "AEK Athens",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "few_losses"
-    },
-    {
-     "label": "3ª melhor defesa da liga (0.7 sofridos/jogo)",
-     "strength": 0.36,
-     "favors": "AWAY",
-     "team": "AEK Athens",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "def_rank"
-    },
-    {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
-     "favors": "AWAY",
-     "team": "Atromitos Athinon",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "winless_streak"
-    },
-    {
-     "label": "Invicto há 5 jogos",
-     "strength": 0.333,
-     "favors": "AWAY",
-     "team": "AEK Athens",
-     "side": "AWAY",
-     "group": "sequencia",
-     "kind": "unbeaten_streak"
-    },
-    {
-     "label": "Atromitos Athinon é 13º · AEK Athens é 3º",
-     "strength": 0.0,
-     "favors": null,
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "positions"
-    },
-    {
-     "label": "AEK Athens está 10 posições à frente",
-     "strength": 0.714,
-     "favors": "AWAY",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "aligned_trends": [
-    {
-     "label": "Perdeu 3 dos últimos 5",
-     "strength": 0.52,
-     "favors": "AWAY",
-     "team": "Atromitos Athinon",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Invicto em 5 dos últimos 6",
-     "strength": 0.492,
-     "favors": "AWAY",
-     "team": "AEK Athens",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "unbeaten"
-    },
-    {
-     "label": "Melhor ataque da liga (2.6 marcados/jogo)",
-     "strength": 0.44,
-     "favors": "AWAY",
-     "team": "AEK Athens",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "atk_rank"
-    },
-    {
-     "label": "Só 1 derrota(s) em 12 jogos no campeonato",
-     "strength": 0.42,
-     "favors": "AWAY",
-     "team": "AEK Athens",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "few_losses"
-    },
-    {
-     "label": "3ª melhor defesa da liga (0.7 sofridos/jogo)",
-     "strength": 0.36,
-     "favors": "AWAY",
-     "team": "AEK Athens",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "def_rank"
-    },
-    {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
-     "favors": "AWAY",
-     "team": "Atromitos Athinon",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "winless_streak"
-    },
-    {
-     "label": "Invicto há 5 jogos",
-     "strength": 0.333,
-     "favors": "AWAY",
-     "team": "AEK Athens",
-     "side": "AWAY",
-     "group": "sequencia",
-     "kind": "unbeaten_streak"
-    },
-    {
-     "label": "AEK Athens está 10 posições à frente",
-     "strength": 0.714,
-     "favors": "AWAY",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "confidence": 76,
-   "league": {
-    "key": "greece",
-    "name": "Super League",
-    "country": "Grécia"
-   },
-   "home_team": {
-    "id": 1031,
-    "name": "Atromitos Athinon",
-    "position": 13,
-    "played": 13,
-    "points": 7.0,
-    "record": "1V 4E 8D",
-    "goals_for": 12,
-    "goals_against": 21,
-    "last5": "LLLDD",
-    "recent": [
-     {
-      "result": "L",
-      "score": "1-2",
-      "home": true,
-      "opponent": "Olympiacos",
-      "date": "2026-12-13"
-     },
-     {
-      "result": "L",
-      "score": "1-2",
-      "home": false,
-      "opponent": "Panetolikos",
-      "date": "2026-12-07"
-     },
-     {
-      "result": "L",
-      "score": "0-4",
-      "home": true,
-      "opponent": "Panathinaikos",
-      "date": "2026-11-29"
-     },
-     {
-      "result": "D",
-      "score": "1-1",
-      "home": false,
-      "opponent": "Levadiakos",
-      "date": "2026-11-22"
-     },
-     {
-      "result": "D",
-      "score": "0-0",
-      "home": false,
-      "opponent": "OFI Crete",
-      "date": "2026-11-08"
-     }
-    ]
-   },
-   "away_team": {
-    "id": 1024,
-    "name": "AEK Athens",
-    "position": 3,
-    "played": 12,
-    "points": 29.0,
-    "record": "9V 2E 1D",
-    "goals_for": 31,
-    "goals_against": 8,
-    "last5": "WDWWW",
-    "recent": [
-     {
-      "result": "W",
-      "score": "4-0",
-      "home": true,
-      "opponent": "Volos NFC",
-      "date": "2026-12-13"
-     },
-     {
-      "result": "D",
-      "score": "3-3",
-      "home": true,
-      "opponent": "Galatasaray",
-      "date": "2026-12-08"
-     },
-     {
-      "result": "W",
-      "score": "3-2",
-      "home": true,
-      "opponent": "PAOK",
-      "date": "2026-11-29"
-     },
-     {
-      "result": "W",
-      "score": "1-0",
-      "home": false,
-      "opponent": "Kalamata",
-      "date": "2026-11-21"
-     },
-     {
-      "result": "W",
-      "score": "2-1",
-      "home": true,
-      "opponent": "Levadiakos",
-      "date": "2026-11-08"
-     }
-    ]
-   },
-   "kickoff_local": "2026-12-16T14:00:00-03:00",
-   "has_odds": true,
-   "odds_bookmaker": "365Scores",
-   "is_cup": false,
-   "result": "pending",
-   "clear": true
-  },
   {
    "id": 4795362,
    "s365_competition_id": 414,
@@ -396,26 +42,26 @@
     }
    },
    "pick": {
-    "selection": "X2",
-    "family": "double_chance",
-    "label": "Dupla chance: Orlando Pirates ou empate (X2)",
-    "model_prob": 0.8609,
+    "selection": "AWAY",
+    "family": "1x2",
+    "label": "Vitória do Orlando Pirates",
+    "model_prob": 0.6774,
     "trend_alignment": 1.0,
     "confidence": 75,
     "eligible": true,
-    "odd": null,
+    "odd": 1.35,
     "low_conviction": false
    },
    "alt_markets": [
     {
-     "selection": "AWAY",
-     "family": "1x2",
-     "label": "Vitória do Orlando Pirates",
-     "model_prob": 0.6774,
+     "selection": "X2",
+     "family": "double_chance",
+     "label": "Dupla chance: Orlando Pirates ou empate (X2)",
+     "model_prob": 0.8609,
      "trend_alignment": 1.0,
-     "confidence": 68,
+     "confidence": 75,
      "eligible": true,
-     "odd": null
+     "odd": 1.1
     },
     {
      "selection": "OVER25",
@@ -425,7 +71,7 @@
      "trend_alignment": 0.273,
      "confidence": 26,
      "eligible": true,
-     "odd": null
+     "odd": 2.1
     },
     {
      "selection": "BTTS_YES",
@@ -435,7 +81,7 @@
      "trend_alignment": 0.273,
      "confidence": 15,
      "eligible": false,
-     "odd": null
+     "odd": 2.61
     },
     {
      "selection": "HOME",
@@ -445,7 +91,7 @@
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": null
+     "odd": 7.0
     }
    ],
    "trends": [
@@ -717,8 +363,362 @@
     ]
    },
    "kickoff_local": "2026-12-16T10:30:00-03:00",
-   "has_odds": false,
-   "odds_bookmaker": null,
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  },
+  {
+   "id": 4776089,
+   "s365_competition_id": 84,
+   "competition_name": "Super League",
+   "start_time": "2026-12-16T17:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 1031,
+    "name": "Atromitos Athinon"
+   },
+   "away": {
+    "id": 1024,
+    "name": "AEK Athens"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 0.79,
+    "lambda_away": 2.02,
+    "expected_goals": 2.81,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.1369,
+     "DRAW": 0.2023,
+     "AWAY": 0.6608,
+     "1X": 0.3392,
+     "X2": 0.8631,
+     "12": 0.7977,
+     "OVER25": 0.5322,
+     "UNDER25": 0.4678,
+     "BTTS_YES": 0.4732,
+     "BTTS_NO": 0.5268
+    }
+   },
+   "pick": {
+    "selection": "AWAY",
+    "family": "1x2",
+    "label": "Vitória do AEK Athens",
+    "model_prob": 0.6608,
+    "trend_alignment": 1.0,
+    "confidence": 75,
+    "eligible": true,
+    "odd": 1.49,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "X2",
+     "family": "double_chance",
+     "label": "Dupla chance: AEK Athens ou empate (X2)",
+     "model_prob": 0.8631,
+     "trend_alignment": 1.0,
+     "confidence": 75,
+     "eligible": true,
+     "odd": 1.13
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.5322,
+     "trend_alignment": 0.0,
+     "confidence": 4,
+     "eligible": false,
+     "odd": 1.71
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.5268,
+     "trend_alignment": 0.0,
+     "confidence": 3,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "HOME",
+     "family": "1x2",
+     "label": "Vitória do Atromitos Athinon",
+     "model_prob": 0.1369,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 6.25
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "AWAY",
+     "team": "Atromitos Athinon",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Invicto em 5 dos últimos 6",
+     "strength": 0.492,
+     "favors": "AWAY",
+     "team": "AEK Athens",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Melhor ataque da liga (2.6 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "AWAY",
+     "team": "AEK Athens",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Só 1 derrota(s) em 12 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "AWAY",
+     "team": "AEK Athens",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "3ª melhor defesa da liga (0.7 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "AWAY",
+     "team": "AEK Athens",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "Atromitos Athinon",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Invicto há 5 jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "AEK Athens",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Atromitos Athinon é 13º · AEK Athens é 3º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "AEK Athens está 10 posições à frente",
+     "strength": 0.714,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "AWAY",
+     "team": "Atromitos Athinon",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Invicto em 5 dos últimos 6",
+     "strength": 0.492,
+     "favors": "AWAY",
+     "team": "AEK Athens",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Melhor ataque da liga (2.6 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "AWAY",
+     "team": "AEK Athens",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Só 1 derrota(s) em 12 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "AWAY",
+     "team": "AEK Athens",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "3ª melhor defesa da liga (0.7 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "AWAY",
+     "team": "AEK Athens",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "Atromitos Athinon",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Invicto há 5 jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "AEK Athens",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "AEK Athens está 10 posições à frente",
+     "strength": 0.714,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 75,
+   "league": {
+    "key": "greece",
+    "name": "Super League",
+    "country": "Grécia"
+   },
+   "home_team": {
+    "id": 1031,
+    "name": "Atromitos Athinon",
+    "position": 13,
+    "played": 13,
+    "points": 7.0,
+    "record": "1V 4E 8D",
+    "goals_for": 12,
+    "goals_against": 21,
+    "last5": "LLLDD",
+    "recent": [
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": true,
+      "opponent": "Olympiacos",
+      "date": "2026-12-13"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": false,
+      "opponent": "Panetolikos",
+      "date": "2026-12-07"
+     },
+     {
+      "result": "L",
+      "score": "0-4",
+      "home": true,
+      "opponent": "Panathinaikos",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Levadiakos",
+      "date": "2026-11-22"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": false,
+      "opponent": "OFI Crete",
+      "date": "2026-11-08"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 1024,
+    "name": "AEK Athens",
+    "position": 3,
+    "played": 12,
+    "points": 29.0,
+    "record": "9V 2E 1D",
+    "goals_for": 31,
+    "goals_against": 8,
+    "last5": "WDWWW",
+    "recent": [
+     {
+      "result": "W",
+      "score": "4-0",
+      "home": true,
+      "opponent": "Volos NFC",
+      "date": "2026-12-13"
+     },
+     {
+      "result": "D",
+      "score": "3-3",
+      "home": true,
+      "opponent": "Galatasaray",
+      "date": "2026-12-08"
+     },
+     {
+      "result": "W",
+      "score": "3-2",
+      "home": true,
+      "opponent": "PAOK",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": false,
+      "opponent": "Kalamata",
+      "date": "2026-11-21"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": true,
+      "opponent": "Levadiakos",
+      "date": "2026-11-08"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-16T14:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
    "is_cup": false,
    "result": "pending",
    "clear": true
