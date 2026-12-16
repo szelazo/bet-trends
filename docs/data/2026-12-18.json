@@ -1,0 +1,966 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-16T01:59:34.698809-03:00",
+ "version": "0.1.0",
+ "count": 3,
+ "clear_count": 1,
+ "day_total": 18,
+ "games": [
+  {
+   "id": 4732586,
+   "s365_competition_id": 17,
+   "competition_name": "Serie A",
+   "start_time": "2026-12-18T19:45:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 246,
+    "name": "Lecce"
+   },
+   "away": {
+    "id": 224,
+    "name": "Inter Milan"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.4,
+    "lambda_away": 2.14,
+    "expected_goals": 3.54,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.2495,
+     "DRAW": 0.2076,
+     "AWAY": 0.543,
+     "1X": 0.457,
+     "X2": 0.7505,
+     "12": 0.7924,
+     "OVER25": 0.6866,
+     "UNDER25": 0.3134,
+     "BTTS_YES": 0.6653,
+     "BTTS_NO": 0.3347
+    }
+   },
+   "pick": {
+    "selection": "X2",
+    "family": "double_chance",
+    "label": "Dupla chance: Inter Milan ou empate (X2)",
+    "model_prob": 0.7505,
+    "trend_alignment": 1.0,
+    "confidence": 60,
+    "eligible": true,
+    "odd": 1.07,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Inter Milan",
+     "model_prob": 0.543,
+     "trend_alignment": 1.0,
+     "confidence": 55,
+     "eligible": true,
+     "odd": 1.27
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.6866,
+     "trend_alignment": 0.291,
+     "confidence": 34,
+     "eligible": true,
+     "odd": 1.98
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.6653,
+     "trend_alignment": 0.291,
+     "confidence": 32,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "HOME",
+     "family": "1x2",
+     "label": "Vitória do Lecce",
+     "model_prob": 0.2495,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 9.0
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "AWAY",
+     "team": "Lecce",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Invicto em 6 dos últimos 7",
+     "strength": 0.5,
+     "favors": "AWAY",
+     "team": "Inter Milan",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Mais de 2.5 gols em 5 dos últimos 7",
+     "strength": 0.436,
+     "favors": "OVER",
+     "team": "Inter Milan",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "over"
+    },
+    {
+     "label": "Melhor ataque da liga (2.9 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "AWAY",
+     "team": "Inter Milan",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Só 1 derrota(s) em 15 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "AWAY",
+     "team": "Inter Milan",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "Lecce é 15º · Inter Milan é 2º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Inter Milan está 13 posições à frente",
+     "strength": 0.8,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "AWAY",
+     "team": "Lecce",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Invicto em 6 dos últimos 7",
+     "strength": 0.5,
+     "favors": "AWAY",
+     "team": "Inter Milan",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Melhor ataque da liga (2.9 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "AWAY",
+     "team": "Inter Milan",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Só 1 derrota(s) em 15 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "AWAY",
+     "team": "Inter Milan",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "Inter Milan está 13 posições à frente",
+     "strength": 0.8,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 60,
+   "league": {
+    "key": "serie_a_ita",
+    "name": "Serie A",
+    "country": "Itália"
+   },
+   "home_team": {
+    "id": 246,
+    "name": "Lecce",
+    "position": 15,
+    "played": 15,
+    "points": 13.0,
+    "record": "4V 1E 10D",
+    "goals_for": 14,
+    "goals_against": 28,
+    "last5": "LWLLD",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": true,
+      "opponent": "Sassuolo",
+      "date": "2026-12-12"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": false,
+      "opponent": "Napoli",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": true,
+      "opponent": "Atalanta",
+      "date": "2026-11-30"
+     },
+     {
+      "result": "L",
+      "score": "0-3",
+      "home": false,
+      "opponent": "Lazio",
+      "date": "2026-11-21"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Torino",
+      "date": "2026-11-07"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 224,
+    "name": "Inter Milan",
+    "position": 2,
+    "played": 15,
+    "points": 34.0,
+    "record": "10V 4E 1D",
+    "goals_for": 43,
+    "goals_against": 24,
+    "last5": "DLDWW",
+    "recent": [
+     {
+      "result": "D",
+      "score": "3-3",
+      "home": true,
+      "opponent": "Torino",
+      "date": "2026-12-13"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": false,
+      "opponent": "Borussia Dortmund",
+      "date": "2026-12-09"
+     },
+     {
+      "result": "D",
+      "score": "4-4",
+      "home": false,
+      "opponent": "Frosinone",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Genoa",
+      "date": "2026-12-01"
+     },
+     {
+      "result": "W",
+      "score": "4-0",
+      "home": true,
+      "opponent": "Genoa",
+      "date": "2026-11-28"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-18T16:45:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  },
+  {
+   "id": 4766857,
+   "s365_competition_id": 81,
+   "competition_name": "1. Lig",
+   "start_time": "2026-12-18T17:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 954,
+    "name": "Bursaspor"
+   },
+   "away": {
+    "id": 12306,
+    "name": "Ümraniyespor"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.93,
+    "lambda_away": 0.94,
+    "expected_goals": 2.87,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.6053,
+     "DRAW": 0.2167,
+     "AWAY": 0.178,
+     "1X": 0.822,
+     "X2": 0.3947,
+     "12": 0.7833,
+     "OVER25": 0.5473,
+     "UNDER25": 0.4527,
+     "BTTS_YES": 0.5211,
+     "BTTS_NO": 0.4789
+    }
+   },
+   "pick": {
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do Bursaspor",
+    "model_prob": 0.6053,
+    "trend_alignment": 1.0,
+    "confidence": 70,
+    "eligible": true,
+    "odd": 1.29,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: Bursaspor ou empate (1X)",
+     "model_prob": 0.822,
+     "trend_alignment": 1.0,
+     "confidence": 70,
+     "eligible": true,
+     "odd": 1.08
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.4527,
+     "trend_alignment": 0.313,
+     "confidence": 11,
+     "eligible": false,
+     "odd": 2.31
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.4789,
+     "trend_alignment": 0.313,
+     "confidence": 11,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.5473,
+     "trend_alignment": 0.0,
+     "confidence": 6,
+     "eligible": false,
+     "odd": 1.6
+    }
+   ],
+   "trends": [
+    {
+     "label": "Invicto em 5 dos últimos 5",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Bursaspor",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Menos de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "UNDER",
+     "team": "Bursaspor",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "under"
+    },
+    {
+     "label": "Melhor defesa da liga (0.8 sofridos/jogo)",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Bursaspor",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Só 2 derrota(s) em 18 jogos no campeonato",
+     "strength": 0.34,
+     "favors": "HOME",
+     "team": "Bursaspor",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "2º melhor ataque da liga (2.2 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "HOME",
+     "team": "Bursaspor",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "Ümraniyespor",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Invicto há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Bursaspor",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Bursaspor é 1º · Ümraniyespor é 10º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Bursaspor está 9 posições à frente",
+     "strength": 0.643,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Invicto em 5 dos últimos 5",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Bursaspor",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Melhor defesa da liga (0.8 sofridos/jogo)",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Bursaspor",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Só 2 derrota(s) em 18 jogos no campeonato",
+     "strength": 0.34,
+     "favors": "HOME",
+     "team": "Bursaspor",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "2º melhor ataque da liga (2.2 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "HOME",
+     "team": "Bursaspor",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Invicto há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Bursaspor",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Bursaspor está 9 posições à frente",
+     "strength": 0.643,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 70,
+   "league": {
+    "key": "turkey2",
+    "name": "1. Lig",
+    "country": "Turquia"
+   },
+   "home_team": {
+    "id": 954,
+    "name": "Bursaspor",
+    "position": 1,
+    "played": 18,
+    "points": 42.0,
+    "record": "13V 3E 2D",
+    "goals_for": 39,
+    "goals_against": 14,
+    "last5": "WWDWD",
+    "recent": [
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": false,
+      "opponent": "Sariyer",
+      "date": "2026-12-13"
+     },
+     {
+      "result": "W",
+      "score": "4-1",
+      "home": true,
+      "opponent": "Boluspor",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Van Spor FK",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Sivasspor",
+      "date": "2026-11-22"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Antalyaspor",
+      "date": "2026-11-06"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 12306,
+    "name": "Ümraniyespor",
+    "position": 10,
+    "played": 18,
+    "points": 25.0,
+    "record": "6V 7E 5D",
+    "goals_for": 25,
+    "goals_against": 19,
+    "last5": "WWLDD",
+    "recent": [
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Batman Petrolspor",
+      "date": "2026-12-13"
+     },
+     {
+      "result": "W",
+      "score": "3-2",
+      "home": true,
+      "opponent": "Boluspor",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": false,
+      "opponent": "Istanbulspor AS",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": true,
+      "opponent": "Manisa FK",
+      "date": "2026-11-27"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": false,
+      "opponent": "Igdir Fk",
+      "date": "2026-11-20"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-18T14:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  },
+  {
+   "id": 4886669,
+   "s365_competition_id": 624,
+   "competition_name": "CAF Champions League - Group Stage",
+   "start_time": "2026-12-18T16:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 22143,
+    "name": "Pyramids"
+   },
+   "away": {
+    "id": 12778,
+    "name": "Al Hilal Omdurman"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.39,
+    "lambda_away": 0.74,
+    "expected_goals": 2.13,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.526,
+     "DRAW": 0.2761,
+     "AWAY": 0.198,
+     "1X": 0.802,
+     "X2": 0.474,
+     "12": 0.7239,
+     "OVER25": 0.3581,
+     "UNDER25": 0.6419,
+     "BTTS_YES": 0.3917,
+     "BTTS_NO": 0.6083
+    }
+   },
+   "pick": {
+    "selection": "1X",
+    "family": "double_chance",
+    "label": "Dupla chance: Pyramids ou empate (1X)",
+    "model_prob": 0.802,
+    "trend_alignment": 1.0,
+    "confidence": 67,
+    "eligible": true,
+    "odd": null,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "HOME",
+     "family": "1x2",
+     "label": "Vitória do Pyramids",
+     "model_prob": 0.526,
+     "trend_alignment": 1.0,
+     "confidence": 53,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.6419,
+     "trend_alignment": 0.942,
+     "confidence": 51,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.6083,
+     "trend_alignment": 0.942,
+     "confidence": 47,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Al Hilal Omdurman",
+     "model_prob": 0.198,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": null
+    }
+   ],
+   "trends": [
+    {
+     "label": "7 vitórias seguidas",
+     "strength": 1.0,
+     "favors": "HOME",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "win_streak"
+    },
+    {
+     "label": "Venceu 7 dos últimos 7",
+     "strength": 0.75,
+     "favors": "HOME",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Não sofreu gol em 6 dos últimos 7",
+     "strength": 0.493,
+     "favors": "UNDER",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "clean_sheets"
+    },
+    {
+     "label": "Venceu 4 dos últimos 4 em casa",
+     "strength": 0.75,
+     "favors": "HOME",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "casa_fora",
+     "kind": "wins"
+    },
+    {
+     "label": "Não sofreu gol em 3 dos últimos 4 em casa",
+     "strength": 0.45,
+     "favors": "UNDER",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "casa_fora",
+     "kind": "clean_sheets"
+    },
+    {
+     "label": "Invicto em 5 dos últimos 5",
+     "strength": 0.55,
+     "favors": "AWAY",
+     "team": "Al Hilal Omdurman",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Não sofreu gol em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "UNDER",
+     "team": "Al Hilal Omdurman",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "clean_sheets"
+    },
+    {
+     "label": "Invicto há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "Al Hilal Omdurman",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Pyramids é 1º · Al Hilal Omdurman é 2º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "7 vitórias seguidas",
+     "strength": 1.0,
+     "favors": "HOME",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "win_streak"
+    },
+    {
+     "label": "Venceu 7 dos últimos 7",
+     "strength": 0.75,
+     "favors": "HOME",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Venceu 4 dos últimos 4 em casa",
+     "strength": 0.75,
+     "favors": "HOME",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "casa_fora",
+     "kind": "wins"
+    }
+   ],
+   "confidence": 67,
+   "league": {
+    "key": "caf_cl",
+    "name": "CAF Champions League",
+    "country": "África"
+   },
+   "home_team": {
+    "id": 22143,
+    "name": "Pyramids",
+    "position": 1,
+    "played": 2,
+    "points": 6.0,
+    "record": "2V 0E 0D",
+    "goals_for": 5,
+    "goals_against": 0,
+    "last5": "WWWWW",
+    "recent": [
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "National Bank Of Egypt",
+      "date": "2026-12-14"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": false,
+      "opponent": "Petrojet",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "W",
+      "score": "3-0",
+      "home": false,
+      "opponent": "Horoya AC",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Maghreb Fès",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "W",
+      "score": "4-0",
+      "home": true,
+      "opponent": "Merriekh bentiu",
+      "date": "2026-10-24"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 12778,
+    "name": "Al Hilal Omdurman",
+    "position": 2,
+    "played": 2,
+    "points": 2.0,
+    "record": "0V 2E 0D",
+    "goals_for": 2,
+    "goals_against": 2,
+    "last5": "DDWWW",
+    "recent": [
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": false,
+      "opponent": "Maghreb Fès",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": true,
+      "opponent": "Horoya AC",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Sidama Bunna",
+      "date": "2026-10-25"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": false,
+      "opponent": "Sidama Bunna",
+      "date": "2026-10-18"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Aigle Noir",
+      "date": "2026-09-12"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-18T13:00:00-03:00",
+   "has_odds": false,
+   "odds_bookmaker": null,
+   "is_cup": false,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  }
+ ]
+}
