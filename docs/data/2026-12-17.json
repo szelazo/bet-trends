@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated_at": "2026-12-16T06:07:36.084638-03:00",
+ "generated_at": "2026-12-16T17:13:23.912323-03:00",
  "version": "0.1.0",
  "count": 5,
  "clear_count": 5,
@@ -49,7 +49,7 @@
     "trend_alignment": 1.0,
     "confidence": 84,
     "eligible": true,
-    "odd": 1.02,
+    "odd": 1.04,
     "low_conviction": false
    },
    "alt_markets": [
@@ -306,32 +306,32 @@
    "home_score": -1.0,
    "away_score": -1.0,
    "model": {
-    "lambda_home": 2.29,
-    "lambda_away": 0.67,
-    "expected_goals": 2.96,
+    "lambda_home": 2.3,
+    "lambda_away": 0.68,
+    "expected_goals": 2.97,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.7381,
-     "DRAW": 0.1684,
-     "AWAY": 0.0935,
-     "1X": 0.9065,
-     "X2": 0.2619,
-     "12": 0.8316,
-     "OVER25": 0.5674,
-     "UNDER25": 0.4326,
-     "BTTS_YES": 0.4405,
-     "BTTS_NO": 0.5595
+     "HOME": 0.739,
+     "DRAW": 0.1676,
+     "AWAY": 0.0933,
+     "1X": 0.9067,
+     "X2": 0.261,
+     "12": 0.8324,
+     "OVER25": 0.5706,
+     "UNDER25": 0.4294,
+     "BTTS_YES": 0.4427,
+     "BTTS_NO": 0.5573
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do Al Hilal Riyadh",
-    "model_prob": 0.7381,
+    "model_prob": 0.739,
     "trend_alignment": 1.0,
     "confidence": 81,
     "eligible": true,
-    "odd": 1.05,
+    "odd": 1.06,
     "low_conviction": false
    },
    "alt_markets": [
@@ -339,17 +339,17 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: Al Hilal Riyadh ou empate (1X)",
-     "model_prob": 0.9065,
+     "model_prob": 0.9067,
      "trend_alignment": 1.0,
      "confidence": 81,
      "eligible": true,
-     "odd": 1.01
+     "odd": 1.02
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.5674,
+     "model_prob": 0.5706,
      "trend_alignment": 0.031,
      "confidence": 10,
      "eligible": false,
@@ -359,7 +359,7 @@
      "selection": "BTTS_NO",
      "family": "btts",
      "label": "Ambos marcam: não",
-     "model_prob": 0.5595,
+     "model_prob": 0.5573,
      "trend_alignment": 0.031,
      "confidence": 9,
      "eligible": false,
@@ -369,7 +369,7 @@
      "selection": "UNDER25",
      "family": "over_under",
      "label": "Menos de 2.5 gols",
-     "model_prob": 0.4326,
+     "model_prob": 0.4294,
      "trend_alignment": 0.031,
      "confidence": 1,
      "eligible": false,
@@ -459,7 +459,7 @@
      "kind": "winless_streak"
     },
     {
-     "label": "Al Hilal Riyadh é 1º · Abha Club é 18º",
+     "label": "Al Hilal Riyadh é 2º · Abha Club é 18º",
      "strength": 0.0,
      "favors": null,
      "team": null,
@@ -468,7 +468,7 @@
      "kind": "positions"
     },
     {
-     "label": "Al Hilal Riyadh está 17 posições à frente",
+     "label": "Al Hilal Riyadh está 16 posições à frente",
      "strength": 0.8,
      "favors": "HOME",
      "team": null,
@@ -542,7 +542,7 @@
      "kind": "winless_streak"
     },
     {
-     "label": "Al Hilal Riyadh está 17 posições à frente",
+     "label": "Al Hilal Riyadh está 16 posições à frente",
      "strength": 0.8,
      "favors": "HOME",
      "team": null,
@@ -560,7 +560,7 @@
    "home_team": {
     "id": 5457,
     "name": "Al Hilal Riyadh",
-    "position": 1,
+    "position": 2,
     "played": 14,
     "points": 37.0,
     "record": "12V 1E 1D",
@@ -703,7 +703,7 @@
     "trend_alignment": 1.0,
     "confidence": 78,
     "eligible": true,
-    "odd": 1.47,
+    "odd": 1.43,
     "low_conviction": false
    },
    "alt_markets": [
@@ -715,7 +715,7 @@
      "trend_alignment": 1.0,
      "confidence": 78,
      "eligible": true,
-     "odd": 1.15
+     "odd": 1.14
     },
     {
      "selection": "OVER25",
@@ -725,7 +725,7 @@
      "trend_alignment": 0.0,
      "confidence": 28,
      "eligible": true,
-     "odd": 1.58
+     "odd": 2.24
     },
     {
      "selection": "BTTS_YES",
@@ -745,7 +745,7 @@
      "trend_alignment": 0.085,
      "confidence": 3,
      "eligible": false,
-     "odd": 2.37
+     "odd": 1.56
     }
    ],
    "trends": [
@@ -996,30 +996,30 @@
    "home_score": -1.0,
    "away_score": -1.0,
    "model": {
-    "lambda_home": 0.85,
-    "lambda_away": 2.02,
-    "expected_goals": 2.87,
+    "lambda_home": 0.86,
+    "lambda_away": 2.01,
+    "expected_goals": 2.86,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.1496,
-     "DRAW": 0.205,
-     "AWAY": 0.6454,
-     "1X": 0.3546,
-     "X2": 0.8504,
-     "12": 0.795,
-     "OVER25": 0.5468,
-     "UNDER25": 0.4532,
-     "BTTS_YES": 0.4969,
-     "BTTS_NO": 0.5031
+     "HOME": 0.1518,
+     "DRAW": 0.2065,
+     "AWAY": 0.6417,
+     "1X": 0.3583,
+     "X2": 0.8482,
+     "12": 0.7935,
+     "OVER25": 0.5449,
+     "UNDER25": 0.4551,
+     "BTTS_YES": 0.4976,
+     "BTTS_NO": 0.5024
     }
    },
    "pick": {
     "selection": "AWAY",
     "family": "1x2",
     "label": "Vitória do Ittihad Jeddah",
-    "model_prob": 0.6454,
+    "model_prob": 0.6417,
     "trend_alignment": 1.0,
-    "confidence": 74,
+    "confidence": 73,
     "eligible": true,
     "odd": 1.5,
     "low_conviction": false
@@ -1029,9 +1029,9 @@
      "selection": "X2",
      "family": "double_chance",
      "label": "Dupla chance: Ittihad Jeddah ou empate (X2)",
-     "model_prob": 0.8504,
+     "model_prob": 0.8482,
      "trend_alignment": 1.0,
-     "confidence": 74,
+     "confidence": 73,
      "eligible": true,
      "odd": 1.15
     },
@@ -1039,7 +1039,7 @@
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.5468,
+     "model_prob": 0.5449,
      "trend_alignment": 0.0,
      "confidence": 6,
      "eligible": false,
@@ -1049,7 +1049,7 @@
      "selection": "UNDER25",
      "family": "over_under",
      "label": "Menos de 2.5 gols",
-     "model_prob": 0.4532,
+     "model_prob": 0.4551,
      "trend_alignment": 0.109,
      "confidence": 4,
      "eligible": false,
@@ -1059,7 +1059,7 @@
      "selection": "BTTS_NO",
      "family": "btts",
      "label": "Ambos marcam: não",
-     "model_prob": 0.5031,
+     "model_prob": 0.5024,
      "trend_alignment": 0.109,
      "confidence": 4,
      "eligible": false,
@@ -1111,6 +1111,15 @@
      "side": "AWAY",
      "group": "temporada",
      "kind": "few_losses"
+    },
+    {
+     "label": "3ª melhor defesa da liga (1.0 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "AWAY",
+     "team": "Ittihad Jeddah",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_rank"
     },
     {
      "label": "Pior defesa da liga (2.3 sofridos/jogo)",
@@ -1187,6 +1196,15 @@
      "kind": "few_losses"
     },
     {
+     "label": "3ª melhor defesa da liga (1.0 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "AWAY",
+     "team": "Ittihad Jeddah",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
      "label": "Invicto há 5+ jogos",
      "strength": 0.333,
      "favors": "AWAY",
@@ -1205,7 +1223,7 @@
      "kind": "table_gap"
     }
    ],
-   "confidence": 74,
+   "confidence": 73,
    "league": {
     "key": "saudi",
     "name": "Saudi Pro League",
@@ -1379,7 +1397,7 @@
      "trend_alignment": 0.921,
      "confidence": 48,
      "eligible": true,
-     "odd": 1.57
+     "odd": 2.25
     },
     {
      "selection": "BTTS_YES",
