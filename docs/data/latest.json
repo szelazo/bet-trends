@@ -1,801 +1,84 @@
 {
- "date": "2026-12-16",
- "generated_at": "2026-12-16T22:18:28.233948-03:00",
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T14:10:01.209999-03:00",
  "version": "0.1.0",
- "count": 3,
- "clear_count": 2,
- "day_total": 15,
+ "count": 5,
+ "clear_count": 5,
+ "day_total": 23,
  "games": [
   {
-   "id": 4776089,
-   "s365_competition_id": 84,
-   "competition_name": "Super League",
-   "start_time": "2026-12-16T17:00:00+00:00",
+   "id": 4828850,
+   "s365_competition_id": 7685,
+   "competition_name": "UEFA Conference League",
+   "start_time": "2026-12-17T20:00:00+00:00",
    "status_group": 2,
    "round": "Round",
    "home": {
-    "id": 1031,
-    "name": "Atromitos Athinon"
+    "id": 471,
+    "name": "Monaco"
    },
    "away": {
-    "id": 1024,
-    "name": "AEK Athens"
+    "id": 16037,
+    "name": "Lincoln Red Imps"
    },
-   "home_score": 0.0,
-   "away_score": 3.0,
+   "home_score": -1.0,
+   "away_score": -1.0,
    "model": {
-    "lambda_home": 0.79,
-    "lambda_away": 2.02,
-    "expected_goals": 2.81,
+    "lambda_home": 2.9,
+    "lambda_away": 0.77,
+    "expected_goals": 3.67,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.1369,
-     "DRAW": 0.2023,
-     "AWAY": 0.6608,
-     "1X": 0.3392,
-     "X2": 0.8631,
-     "12": 0.7977,
-     "OVER25": 0.5322,
-     "UNDER25": 0.4678,
-     "BTTS_YES": 0.4732,
-     "BTTS_NO": 0.5268
+     "HOME": 0.8054,
+     "DRAW": 0.1237,
+     "AWAY": 0.0708,
+     "1X": 0.9292,
+     "X2": 0.1946,
+     "12": 0.8763,
+     "OVER25": 0.709,
+     "UNDER25": 0.291,
+     "BTTS_YES": 0.5084,
+     "BTTS_NO": 0.4916
     }
    },
    "pick": {
-    "selection": "AWAY",
+    "selection": "HOME",
     "family": "1x2",
-    "label": "Vitória do AEK Athens",
-    "model_prob": 0.6608,
+    "label": "Vitória do Monaco",
+    "model_prob": 0.8054,
     "trend_alignment": 1.0,
-    "confidence": 75,
+    "confidence": 84,
     "eligible": true,
-    "odd": 1.46,
+    "odd": 1.04,
     "low_conviction": false
    },
    "alt_markets": [
     {
-     "selection": "X2",
+     "selection": "1X",
      "family": "double_chance",
-     "label": "Dupla chance: AEK Athens ou empate (X2)",
-     "model_prob": 0.8631,
+     "label": "Dupla chance: Monaco ou empate (1X)",
+     "model_prob": 0.9292,
      "trend_alignment": 1.0,
-     "confidence": 75,
+     "confidence": 84,
      "eligible": true,
-     "odd": 1.11
+     "odd": 1.01
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.5322,
-     "trend_alignment": 0.0,
-     "confidence": 4,
-     "eligible": false,
-     "odd": 1.69
-    },
-    {
-     "selection": "BTTS_NO",
-     "family": "btts",
-     "label": "Ambos marcam: não",
-     "model_prob": 0.5268,
-     "trend_alignment": 0.0,
-     "confidence": 3,
-     "eligible": false,
-     "odd": null
-    },
-    {
-     "selection": "HOME",
-     "family": "1x2",
-     "label": "Vitória do Atromitos Athinon",
-     "model_prob": 0.1369,
-     "trend_alignment": 0.0,
-     "confidence": 0,
-     "eligible": false,
-     "odd": 7.0
-    }
-   ],
-   "trends": [
-    {
-     "label": "Perdeu 3 dos últimos 5",
-     "strength": 0.52,
-     "favors": "AWAY",
-     "team": "Atromitos Athinon",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Invicto em 5 dos últimos 6",
-     "strength": 0.492,
-     "favors": "AWAY",
-     "team": "AEK Athens",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "unbeaten"
-    },
-    {
-     "label": "Melhor ataque da liga (2.6 marcados/jogo)",
-     "strength": 0.44,
-     "favors": "AWAY",
-     "team": "AEK Athens",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "atk_rank"
-    },
-    {
-     "label": "Só 1 derrota(s) em 12 jogos no campeonato",
-     "strength": 0.42,
-     "favors": "AWAY",
-     "team": "AEK Athens",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "few_losses"
-    },
-    {
-     "label": "3ª melhor defesa da liga (0.7 sofridos/jogo)",
-     "strength": 0.36,
-     "favors": "AWAY",
-     "team": "AEK Athens",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "def_rank"
-    },
-    {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
-     "favors": "AWAY",
-     "team": "Atromitos Athinon",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "winless_streak"
-    },
-    {
-     "label": "Invicto há 5 jogos",
-     "strength": 0.333,
-     "favors": "AWAY",
-     "team": "AEK Athens",
-     "side": "AWAY",
-     "group": "sequencia",
-     "kind": "unbeaten_streak"
-    },
-    {
-     "label": "Atromitos Athinon é 13º · AEK Athens é 3º",
-     "strength": 0.0,
-     "favors": null,
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "positions"
-    },
-    {
-     "label": "AEK Athens está 10 posições à frente",
-     "strength": 0.714,
-     "favors": "AWAY",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "aligned_trends": [
-    {
-     "label": "Perdeu 3 dos últimos 5",
-     "strength": 0.52,
-     "favors": "AWAY",
-     "team": "Atromitos Athinon",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Invicto em 5 dos últimos 6",
-     "strength": 0.492,
-     "favors": "AWAY",
-     "team": "AEK Athens",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "unbeaten"
-    },
-    {
-     "label": "Melhor ataque da liga (2.6 marcados/jogo)",
-     "strength": 0.44,
-     "favors": "AWAY",
-     "team": "AEK Athens",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "atk_rank"
-    },
-    {
-     "label": "Só 1 derrota(s) em 12 jogos no campeonato",
-     "strength": 0.42,
-     "favors": "AWAY",
-     "team": "AEK Athens",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "few_losses"
-    },
-    {
-     "label": "3ª melhor defesa da liga (0.7 sofridos/jogo)",
-     "strength": 0.36,
-     "favors": "AWAY",
-     "team": "AEK Athens",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "def_rank"
-    },
-    {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
-     "favors": "AWAY",
-     "team": "Atromitos Athinon",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "winless_streak"
-    },
-    {
-     "label": "Invicto há 5 jogos",
-     "strength": 0.333,
-     "favors": "AWAY",
-     "team": "AEK Athens",
-     "side": "AWAY",
-     "group": "sequencia",
-     "kind": "unbeaten_streak"
-    },
-    {
-     "label": "AEK Athens está 10 posições à frente",
-     "strength": 0.714,
-     "favors": "AWAY",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "confidence": 75,
-   "league": {
-    "key": "greece",
-    "name": "Super League",
-    "country": "Grécia"
-   },
-   "home_team": {
-    "id": 1031,
-    "name": "Atromitos Athinon",
-    "position": 13,
-    "played": 13,
-    "points": 7.0,
-    "record": "1V 4E 8D",
-    "goals_for": 12,
-    "goals_against": 21,
-    "last5": "LLLDD",
-    "recent": [
-     {
-      "result": "L",
-      "score": "1-2",
-      "home": true,
-      "opponent": "Olympiacos",
-      "date": "2026-12-13"
-     },
-     {
-      "result": "L",
-      "score": "1-2",
-      "home": false,
-      "opponent": "Panetolikos",
-      "date": "2026-12-07"
-     },
-     {
-      "result": "L",
-      "score": "0-4",
-      "home": true,
-      "opponent": "Panathinaikos",
-      "date": "2026-11-29"
-     },
-     {
-      "result": "D",
-      "score": "1-1",
-      "home": false,
-      "opponent": "Levadiakos",
-      "date": "2026-11-22"
-     },
-     {
-      "result": "D",
-      "score": "0-0",
-      "home": false,
-      "opponent": "OFI Crete",
-      "date": "2026-11-08"
-     }
-    ]
-   },
-   "away_team": {
-    "id": 1024,
-    "name": "AEK Athens",
-    "position": 3,
-    "played": 12,
-    "points": 29.0,
-    "record": "9V 2E 1D",
-    "goals_for": 31,
-    "goals_against": 8,
-    "last5": "WDWWW",
-    "recent": [
-     {
-      "result": "W",
-      "score": "4-0",
-      "home": true,
-      "opponent": "Volos NFC",
-      "date": "2026-12-13"
-     },
-     {
-      "result": "D",
-      "score": "3-3",
-      "home": true,
-      "opponent": "Galatasaray",
-      "date": "2026-12-08"
-     },
-     {
-      "result": "W",
-      "score": "3-2",
-      "home": true,
-      "opponent": "PAOK",
-      "date": "2026-11-29"
-     },
-     {
-      "result": "W",
-      "score": "1-0",
-      "home": false,
-      "opponent": "Kalamata",
-      "date": "2026-11-21"
-     },
-     {
-      "result": "W",
-      "score": "2-1",
-      "home": true,
-      "opponent": "Levadiakos",
-      "date": "2026-11-08"
-     }
-    ]
-   },
-   "kickoff_local": "2026-12-16T14:00:00-03:00",
-   "has_odds": true,
-   "odds_bookmaker": "365Scores",
-   "is_cup": false,
-   "result": "hit",
-   "clear": true
-  },
-  {
-   "id": 4795362,
-   "s365_competition_id": 414,
-   "competition_name": "Premier League",
-   "start_time": "2026-12-16T13:30:00+00:00",
-   "status_group": 2,
-   "round": "Round",
-   "home": {
-    "id": 49250,
-    "name": "Richards Bay"
-   },
-   "away": {
-    "id": 5450,
-    "name": "Orlando Pirates"
-   },
-   "home_score": 0.0,
-   "away_score": 0.0,
-   "model": {
-    "lambda_home": 0.92,
-    "lambda_away": 2.2,
-    "expected_goals": 3.12,
-    "sample_factor": 1.0,
-    "probs": {
-     "HOME": 0.1448,
-     "DRAW": 0.1902,
-     "AWAY": 0.665,
-     "1X": 0.335,
-     "X2": 0.8552,
-     "12": 0.8098,
-     "OVER25": 0.6037,
-     "UNDER25": 0.3963,
-     "BTTS_YES": 0.5353,
-     "BTTS_NO": 0.4647
-    }
-   },
-   "pick": {
-    "selection": "AWAY",
-    "family": "1x2",
-    "label": "Vitória do Orlando Pirates",
-    "model_prob": 0.665,
-    "trend_alignment": 1.0,
-    "confidence": 74,
-    "eligible": true,
-    "odd": 1.39,
-    "low_conviction": false
-   },
-   "alt_markets": [
-    {
-     "selection": "X2",
-     "family": "double_chance",
-     "label": "Dupla chance: Orlando Pirates ou empate (X2)",
-     "model_prob": 0.8552,
-     "trend_alignment": 1.0,
-     "confidence": 74,
+     "model_prob": 0.709,
+     "trend_alignment": 0.647,
+     "confidence": 50,
      "eligible": true,
-     "odd": 1.12
-    },
-    {
-     "selection": "OVER25",
-     "family": "over_under",
-     "label": "Mais de 2.5 gols",
-     "model_prob": 0.6037,
-     "trend_alignment": 0.273,
-     "confidence": 23,
-     "eligible": true,
-     "odd": 1.95
+     "odd": 1.83
     },
     {
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.5353,
-     "trend_alignment": 0.273,
-     "confidence": 14,
-     "eligible": false,
-     "odd": null
-    },
-    {
-     "selection": "HOME",
-     "family": "1x2",
-     "label": "Vitória do Richards Bay",
-     "model_prob": 0.1448,
-     "trend_alignment": 0.0,
-     "confidence": 0,
-     "eligible": false,
-     "odd": 6.25
-    }
-   ],
-   "trends": [
-    {
-     "label": "Invicto há 8+ jogos",
-     "strength": 0.833,
-     "favors": "AWAY",
-     "team": "Orlando Pirates",
-     "side": "AWAY",
-     "group": "sequencia",
-     "kind": "unbeaten_streak"
-    },
-    {
-     "label": "Invicto em 8 dos últimos 8",
-     "strength": 0.55,
-     "favors": "AWAY",
-     "team": "Orlando Pirates",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "unbeaten"
-    },
-    {
-     "label": "Não sofreu gol em 5 dos últimos 8",
-     "strength": 0.4,
-     "favors": "UNDER",
-     "team": "Orlando Pirates",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "clean_sheets"
-    },
-    {
-     "label": "Perdeu 3 dos últimos 5",
-     "strength": 0.52,
-     "favors": "AWAY",
-     "team": "Richards Bay",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Ambos marcaram em 4 dos últimos 5",
-     "strength": 0.43,
-     "favors": "BTTS_YES",
-     "team": "Richards Bay",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "btts"
-    },
-    {
-     "label": "Melhor defesa da liga (0.2 sofridos/jogo)",
-     "strength": 0.5,
-     "favors": "AWAY",
-     "team": "Orlando Pirates",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "def_rank"
-    },
-    {
-     "label": "Só 0 derrota(s) em 10 jogos no campeonato",
-     "strength": 0.5,
-     "favors": "AWAY",
-     "team": "Orlando Pirates",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "few_losses"
-    },
-    {
-     "label": "2º melhor ataque da liga (2.3 marcados/jogo)",
-     "strength": 0.32,
-     "favors": "AWAY",
-     "team": "Orlando Pirates",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "atk_rank"
-    },
-    {
-     "label": "Pior defesa da liga (2.2 sofridos/jogo)",
-     "strength": 0.34,
-     "favors": "OVER",
-     "team": "Richards Bay",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "def_bottom"
-    },
-    {
-     "label": "Richards Bay é 16º · Orlando Pirates é 3º",
-     "strength": 0.0,
-     "favors": null,
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "positions"
-    },
-    {
-     "label": "Orlando Pirates está 13 posições à frente",
-     "strength": 0.8,
-     "favors": "AWAY",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "aligned_trends": [
-    {
-     "label": "Invicto há 8+ jogos",
-     "strength": 0.833,
-     "favors": "AWAY",
-     "team": "Orlando Pirates",
-     "side": "AWAY",
-     "group": "sequencia",
-     "kind": "unbeaten_streak"
-    },
-    {
-     "label": "Invicto em 8 dos últimos 8",
-     "strength": 0.55,
-     "favors": "AWAY",
-     "team": "Orlando Pirates",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "unbeaten"
-    },
-    {
-     "label": "Perdeu 3 dos últimos 5",
-     "strength": 0.52,
-     "favors": "AWAY",
-     "team": "Richards Bay",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Melhor defesa da liga (0.2 sofridos/jogo)",
-     "strength": 0.5,
-     "favors": "AWAY",
-     "team": "Orlando Pirates",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "def_rank"
-    },
-    {
-     "label": "Só 0 derrota(s) em 10 jogos no campeonato",
-     "strength": 0.5,
-     "favors": "AWAY",
-     "team": "Orlando Pirates",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "few_losses"
-    },
-    {
-     "label": "2º melhor ataque da liga (2.3 marcados/jogo)",
-     "strength": 0.32,
-     "favors": "AWAY",
-     "team": "Orlando Pirates",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "atk_rank"
-    },
-    {
-     "label": "Orlando Pirates está 13 posições à frente",
-     "strength": 0.8,
-     "favors": "AWAY",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "confidence": 74,
-   "league": {
-    "key": "south_africa",
-    "name": "Premier League",
-    "country": "África do Sul"
-   },
-   "home_team": {
-    "id": 49250,
-    "name": "Richards Bay",
-    "position": 16,
-    "played": 11,
-    "points": 7.0,
-    "record": "1V 4E 6D",
-    "goals_for": 13,
-    "goals_against": 24,
-    "last5": "DWLLL",
-    "recent": [
-     {
-      "result": "D",
-      "score": "1-1",
-      "home": false,
-      "opponent": "TS Galaxy",
-      "date": "2026-12-06"
-     },
-     {
-      "result": "W",
-      "score": "1-0",
-      "home": false,
-      "opponent": "Marumo Gallants",
-      "date": "2026-11-29"
-     },
-     {
-      "result": "L",
-      "score": "1-3",
-      "home": false,
-      "opponent": "Kruger United",
-      "date": "2026-10-31"
-     },
-     {
-      "result": "L",
-      "score": "1-4",
-      "home": true,
-      "opponent": "Mamelodi Sundowns",
-      "date": "2026-10-13"
-     },
-     {
-      "result": "L",
-      "score": "2-3",
-      "home": true,
-      "opponent": "Sekhukhune United",
-      "date": "2026-09-19"
-     }
-    ]
-   },
-   "away_team": {
-    "id": 5450,
-    "name": "Orlando Pirates",
-    "position": 3,
-    "played": 10,
-    "points": 28.0,
-    "record": "9V 1E 0D",
-    "goals_for": 23,
-    "goals_against": 2,
-    "last5": "DDDWW",
-    "recent": [
-     {
-      "result": "D",
-      "score": "-1--1",
-      "home": true,
-      "opponent": "Stellenbosch FC",
-      "date": "2026-12-08"
-     },
-     {
-      "result": "D",
-      "score": "0-0",
-      "home": true,
-      "opponent": "RSB Berkane",
-      "date": "2026-12-05"
-     },
-     {
-      "result": "D",
-      "score": "2-2",
-      "home": false,
-      "opponent": "Simba SC",
-      "date": "2026-11-29"
-     },
-     {
-      "result": "W",
-      "score": "2-0",
-      "home": true,
-      "opponent": "Golden Arrows",
-      "date": "2026-11-24"
-     },
-     {
-      "result": "W",
-      "score": "2-1",
-      "home": true,
-      "opponent": "Kaizer Chiefs",
-      "date": "2026-10-31"
-     }
-    ]
-   },
-   "kickoff_local": "2026-12-16T10:30:00-03:00",
-   "has_odds": true,
-   "odds_bookmaker": "365Scores",
-   "is_cup": false,
-   "result": "miss",
-   "clear": true
-  },
-  {
-   "id": 4856829,
-   "s365_competition_id": 20,
-   "competition_name": "Coppa Italia - Round of 16",
-   "start_time": "2026-12-16T20:00:00+00:00",
-   "status_group": 2,
-   "round": "Round",
-   "home": {
-    "id": 234,
-    "name": "Napoli"
-   },
-   "away": {
-    "id": 228,
-    "name": "Fiorentina"
-   },
-   "home_score": 1.0,
-   "away_score": 1.0,
-   "model": {
-    "lambda_home": 1.47,
-    "lambda_away": 0.79,
-    "expected_goals": 2.26,
-    "sample_factor": 1.0,
-    "probs": {
-     "HOME": 0.5332,
-     "DRAW": 0.2652,
-     "AWAY": 0.2016,
-     "1X": 0.7984,
-     "X2": 0.4668,
-     "12": 0.7348,
-     "OVER25": 0.3946,
-     "UNDER25": 0.6054,
-     "BTTS_YES": 0.4216,
-     "BTTS_NO": 0.5784
-    }
-   },
-   "pick": {
-    "selection": "1X",
-    "family": "double_chance",
-    "label": "Dupla chance: Napoli ou empate (1X)",
-    "model_prob": 0.7984,
-    "trend_alignment": 1.0,
-    "confidence": 67,
-    "eligible": true,
-    "odd": 1.22,
-    "low_conviction": false
-   },
-   "alt_markets": [
-    {
-     "selection": "HOME",
-     "family": "1x2",
-     "label": "Vitória do Napoli",
-     "model_prob": 0.5332,
-     "trend_alignment": 1.0,
-     "confidence": 54,
-     "eligible": true,
-     "odd": 1.63
-    },
-    {
-     "selection": "UNDER25",
-     "family": "over_under",
-     "label": "Menos de 2.5 gols",
-     "model_prob": 0.6054,
-     "trend_alignment": 0.395,
-     "confidence": 28,
-     "eligible": true,
-     "odd": 2.37
-    },
-    {
-     "selection": "BTTS_NO",
-     "family": "btts",
-     "label": "Ambos marcam: não",
-     "model_prob": 0.5784,
-     "trend_alignment": 0.395,
+     "model_prob": 0.5084,
+     "trend_alignment": 0.647,
      "confidence": 24,
      "eligible": false,
      "odd": null
@@ -803,71 +86,53 @@
     {
      "selection": "AWAY",
      "family": "1x2",
-     "label": "Vitória do Fiorentina",
-     "model_prob": 0.2016,
+     "label": "Vitória do Lincoln Red Imps",
+     "model_prob": 0.0708,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 4.35
+     "odd": 29.0
     }
    ],
    "trends": [
     {
-     "label": "Perdeu 3 dos últimos 5",
-     "strength": 0.52,
+     "label": "Venceu 6 dos últimos 8",
+     "strength": 0.625,
      "favors": "HOME",
-     "team": "Fiorentina",
+     "team": "Monaco",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Mais de 2.5 gols em 7 dos últimos 8",
+     "strength": 0.5,
+     "favors": "OVER",
+     "team": "Monaco",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "over"
+    },
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "HOME",
+     "team": "Lincoln Red Imps",
      "side": "AWAY",
      "group": "geral",
      "kind": "losses"
     },
     {
-     "label": "Sofreu gol em todos os últimos 5",
-     "strength": 0.4,
+     "label": "Mais de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
      "favors": "OVER",
-     "team": "Fiorentina",
+     "team": "Lincoln Red Imps",
      "side": "AWAY",
      "group": "geral",
-     "kind": "always_concede"
+     "kind": "over"
     },
     {
-     "label": "Invicto em 5 dos últimos 6",
-     "strength": 0.492,
-     "favors": "HOME",
-     "team": "Napoli",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "unbeaten"
-    },
-    {
-     "label": "Menos de 2.5 gols em 5 dos últimos 6",
-     "strength": 0.483,
-     "favors": "UNDER",
-     "team": "Napoli",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "under"
-    },
-    {
-     "label": "Invicto em 4 dos últimos 5 em casa",
-     "strength": 0.48,
-     "favors": "HOME",
-     "team": "Napoli",
-     "side": "HOME",
-     "group": "casa_fora",
-     "kind": "unbeaten"
-    },
-    {
-     "label": "Menos de 2.5 gols em 4 dos últimos 5 em casa",
-     "strength": 0.47,
-     "favors": "UNDER",
-     "team": "Napoli",
-     "side": "HOME",
-     "group": "casa_fora",
-     "kind": "under"
-    },
-    {
-     "label": "Napoli é 10º · Fiorentina é 16º",
+     "label": "Monaco é 1º · Lincoln Red Imps é 34º",
      "strength": 0.0,
      "favors": null,
      "team": null,
@@ -876,8 +141,8 @@
      "kind": "positions"
     },
     {
-     "label": "Napoli está 6 posições à frente",
-     "strength": 0.429,
+     "label": "Monaco está 33 posições à frente",
+     "strength": 0.8,
      "favors": "HOME",
      "team": null,
      "side": null,
@@ -887,35 +152,26 @@
    ],
    "aligned_trends": [
     {
-     "label": "Perdeu 3 dos últimos 5",
-     "strength": 0.52,
+     "label": "Venceu 6 dos últimos 8",
+     "strength": 0.625,
      "favors": "HOME",
-     "team": "Fiorentina",
+     "team": "Monaco",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "HOME",
+     "team": "Lincoln Red Imps",
      "side": "AWAY",
      "group": "geral",
      "kind": "losses"
     },
     {
-     "label": "Invicto em 5 dos últimos 6",
-     "strength": 0.492,
-     "favors": "HOME",
-     "team": "Napoli",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "unbeaten"
-    },
-    {
-     "label": "Invicto em 4 dos últimos 5 em casa",
-     "strength": 0.48,
-     "favors": "HOME",
-     "team": "Napoli",
-     "side": "HOME",
-     "group": "casa_fora",
-     "kind": "unbeaten"
-    },
-    {
-     "label": "Napoli está 6 posições à frente",
-     "strength": 0.429,
+     "label": "Monaco está 33 posições à frente",
+     "strength": 0.8,
      "favors": "HOME",
      "team": null,
      "side": null,
@@ -923,115 +179,1485 @@
      "kind": "table_gap"
     }
    ],
-   "confidence": 67,
+   "confidence": 84,
    "league": {
-    "key": "coppa_ita",
-    "name": "Coppa Italia",
-    "country": "Itália"
+    "key": "uecl",
+    "name": "UEFA Conference League",
+    "country": "Europa"
    },
    "home_team": {
-    "id": 234,
-    "name": "Napoli",
-    "position": 10,
+    "id": 471,
+    "name": "Monaco",
+    "position": 1,
+    "played": 5,
+    "points": 13.0,
+    "record": "4V 1E 0D",
+    "goals_for": 12,
+    "goals_against": 5,
+    "last5": "LDWWW",
+    "recent": [
+     {
+      "result": "L",
+      "score": "2-4",
+      "home": false,
+      "opponent": "Rennes",
+      "date": "2026-12-13"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": false,
+      "opponent": "Brighton",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": true,
+      "opponent": "Angers",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "W",
+      "score": "3-1",
+      "home": false,
+      "opponent": "Lyon",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "W",
+      "score": "3-2",
+      "home": false,
+      "opponent": "Hearts",
+      "date": "2026-11-26"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 16037,
+    "name": "Lincoln Red Imps",
+    "position": 34,
+    "played": 5,
+    "points": 3.0,
+    "record": "1V 0E 4D",
+    "goals_for": 4,
+    "goals_against": 12,
+    "last5": "LLWLL",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-4",
+      "home": true,
+      "opponent": "FC Midtjylland",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": false,
+      "opponent": "KF Egnatia",
+      "date": "2026-11-26"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "HNK Hajduk Split",
+      "date": "2026-11-05"
+     },
+     {
+      "result": "L",
+      "score": "1-4",
+      "home": true,
+      "opponent": "Twente",
+      "date": "2026-10-22"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": false,
+      "opponent": "Brann",
+      "date": "2026-10-15"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-17T17:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  },
+  {
+   "id": 4789397,
+   "s365_competition_id": 649,
+   "competition_name": "Saudi League",
+   "start_time": "2026-12-17T16:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 5457,
+    "name": "Al Hilal Riyadh"
+   },
+   "away": {
+    "id": 14898,
+    "name": "Abha Club"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 2.3,
+    "lambda_away": 0.68,
+    "expected_goals": 2.97,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.739,
+     "DRAW": 0.1676,
+     "AWAY": 0.0933,
+     "1X": 0.9067,
+     "X2": 0.261,
+     "12": 0.8324,
+     "OVER25": 0.5706,
+     "UNDER25": 0.4294,
+     "BTTS_YES": 0.4427,
+     "BTTS_NO": 0.5573
+    }
+   },
+   "pick": {
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do Al Hilal Riyadh",
+    "model_prob": 0.739,
+    "trend_alignment": 1.0,
+    "confidence": 81,
+    "eligible": true,
+    "odd": 1.06,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: Al Hilal Riyadh ou empate (1X)",
+     "model_prob": 0.9067,
+     "trend_alignment": 1.0,
+     "confidence": 81,
+     "eligible": true,
+     "odd": 1.01
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.5706,
+     "trend_alignment": 0.031,
+     "confidence": 10,
+     "eligible": false,
+     "odd": 1.73
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.5573,
+     "trend_alignment": 0.031,
+     "confidence": 9,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.4294,
+     "trend_alignment": 0.031,
+     "confidence": 1,
+     "eligible": false,
+     "odd": 2.01
+    }
+   ],
+   "trends": [
+    {
+     "label": "Venceu 4 dos últimos 5",
+     "strength": 0.65,
+     "favors": "HOME",
+     "team": "Al Hilal Riyadh",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Mais de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "OVER",
+     "team": "Al Hilal Riyadh",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "over"
+    },
+    {
+     "label": "Não venceu nenhum dos últimos 5",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Abha Club",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "winless"
+    },
+    {
+     "label": "Menos de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "UNDER",
+     "team": "Abha Club",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "under"
+    },
+    {
+     "label": "Melhor defesa da liga (0.9 sofridos/jogo)",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Al Hilal Riyadh",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Melhor ataque da liga (2.9 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "HOME",
+     "team": "Al Hilal Riyadh",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Só 1 derrota(s) em 14 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "HOME",
+     "team": "Al Hilal Riyadh",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "Invicto há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Al Hilal Riyadh",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Abha Club",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Al Hilal Riyadh é 2º · Abha Club é 18º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Al Hilal Riyadh está 16 posições à frente",
+     "strength": 0.8,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Venceu 4 dos últimos 5",
+     "strength": 0.65,
+     "favors": "HOME",
+     "team": "Al Hilal Riyadh",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Não venceu nenhum dos últimos 5",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Abha Club",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "winless"
+    },
+    {
+     "label": "Melhor defesa da liga (0.9 sofridos/jogo)",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Al Hilal Riyadh",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Melhor ataque da liga (2.9 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "HOME",
+     "team": "Al Hilal Riyadh",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Só 1 derrota(s) em 14 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "HOME",
+     "team": "Al Hilal Riyadh",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "Invicto há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Al Hilal Riyadh",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Abha Club",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Al Hilal Riyadh está 16 posições à frente",
+     "strength": 0.8,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 81,
+   "league": {
+    "key": "saudi",
+    "name": "Saudi Pro League",
+    "country": "Arábia Saudita"
+   },
+   "home_team": {
+    "id": 5457,
+    "name": "Al Hilal Riyadh",
+    "position": 2,
+    "played": 14,
+    "points": 37.0,
+    "record": "12V 1E 1D",
+    "goals_for": 40,
+    "goals_against": 12,
+    "last5": "DWWWW",
+    "recent": [
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": false,
+      "opponent": "Al-Kholood",
+      "date": "2026-12-11"
+     },
+     {
+      "result": "W",
+      "score": "3-0",
+      "home": true,
+      "opponent": "Diriyah",
+      "date": "2026-12-03"
+     },
+     {
+      "result": "W",
+      "score": "3-1",
+      "home": false,
+      "opponent": "Al Ettifaq",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Al Fateh",
+      "date": "2026-10-31"
+     },
+     {
+      "result": "W",
+      "score": "3-2",
+      "home": false,
+      "opponent": "Qadisiya",
+      "date": "2026-10-23"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 14898,
+    "name": "Abha Club",
+    "position": 18,
     "played": 15,
-    "points": 20.0,
-    "record": "5V 5E 5D",
-    "goals_for": 20,
-    "goals_against": 16,
-    "last5": "DWLDW",
+    "points": 5.0,
+    "record": "0V 5E 10D",
+    "goals_for": 9,
+    "goals_against": 23,
+    "last5": "DDLLD",
+    "recent": [
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": true,
+      "opponent": "Al Riyadh SC",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Al-Kholood",
+      "date": "2026-12-07"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": false,
+      "opponent": "Al Taawoun",
+      "date": "2026-12-03"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": true,
+      "opponent": "Al Shabab Riyadh",
+      "date": "2026-11-26"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Ittihad Jeddah",
+      "date": "2026-10-30"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-17T13:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  },
+  {
+   "id": 4828851,
+   "s365_competition_id": 7685,
+   "competition_name": "UEFA Conference League",
+   "start_time": "2026-12-17T20:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 690,
+    "name": "Ajax"
+   },
+   "away": {
+    "id": 140,
+    "name": "Getafe"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 2.7,
+    "lambda_away": 1.03,
+    "expected_goals": 3.72,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.7251,
+     "DRAW": 0.1549,
+     "AWAY": 0.12,
+     "1X": 0.88,
+     "X2": 0.2749,
+     "12": 0.8451,
+     "OVER25": 0.7182,
+     "UNDER25": 0.2818,
+     "BTTS_YES": 0.5993,
+     "BTTS_NO": 0.4007
+    }
+   },
+   "pick": {
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do Ajax",
+    "model_prob": 0.7251,
+    "trend_alignment": 1.0,
+    "confidence": 78,
+    "eligible": true,
+    "odd": 1.44,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: Ajax ou empate (1X)",
+     "model_prob": 0.88,
+     "trend_alignment": 1.0,
+     "confidence": 78,
+     "eligible": true,
+     "odd": 1.15
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.7182,
+     "trend_alignment": 0.0,
+     "confidence": 28,
+     "eligible": true,
+     "odd": 2.09
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.5993,
+     "trend_alignment": 0.0,
+     "confidence": 13,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.2818,
+     "trend_alignment": 0.085,
+     "confidence": 3,
+     "eligible": false,
+     "odd": 1.66
+    }
+   ],
+   "trends": [
+    {
+     "label": "Venceu 5 dos últimos 5 em casa",
+     "strength": 0.75,
+     "favors": "HOME",
+     "team": "Ajax",
+     "side": "HOME",
+     "group": "casa_fora",
+     "kind": "wins"
+    },
+    {
+     "label": "Mais de 2.5 gols em 4 dos últimos 5 em casa",
+     "strength": 0.47,
+     "favors": "OVER",
+     "team": "Ajax",
+     "side": "HOME",
+     "group": "casa_fora",
+     "kind": "over"
+    },
+    {
+     "label": "Não venceu nenhum dos últimos 4 fora de casa",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Getafe",
+     "side": "AWAY",
+     "group": "casa_fora",
+     "kind": "winless"
+    },
+    {
+     "label": "Menos de 2.5 gols em 4 dos últimos 4 fora de casa",
+     "strength": 0.55,
+     "favors": "UNDER",
+     "team": "Getafe",
+     "side": "AWAY",
+     "group": "casa_fora",
+     "kind": "under"
+    },
+    {
+     "label": "Perdeu 5 dos últimos 8",
+     "strength": 0.531,
+     "favors": "HOME",
+     "team": "Getafe",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Não marcou em 5 dos últimos 8",
+     "strength": 0.388,
+     "favors": "HOME",
+     "team": "Getafe",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "no_score"
+    },
+    {
+     "label": "Ajax é 10º · Getafe é 25º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Ajax está 15 posições à frente",
+     "strength": 0.8,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Venceu 5 dos últimos 5 em casa",
+     "strength": 0.75,
+     "favors": "HOME",
+     "team": "Ajax",
+     "side": "HOME",
+     "group": "casa_fora",
+     "kind": "wins"
+    },
+    {
+     "label": "Não venceu nenhum dos últimos 4 fora de casa",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Getafe",
+     "side": "AWAY",
+     "group": "casa_fora",
+     "kind": "winless"
+    },
+    {
+     "label": "Perdeu 5 dos últimos 8",
+     "strength": 0.531,
+     "favors": "HOME",
+     "team": "Getafe",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Não marcou em 5 dos últimos 8",
+     "strength": 0.388,
+     "favors": "HOME",
+     "team": "Getafe",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "no_score"
+    },
+    {
+     "label": "Ajax está 15 posições à frente",
+     "strength": 0.8,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 78,
+   "league": {
+    "key": "uecl",
+    "name": "UEFA Conference League",
+    "country": "Europa"
+   },
+   "home_team": {
+    "id": 690,
+    "name": "Ajax",
+    "position": 10,
+    "played": 5,
+    "points": 9.0,
+    "record": "3V 0E 2D",
+    "goals_for": 13,
+    "goals_against": 5,
+    "last5": "WLWWD",
+    "recent": [
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": true,
+      "opponent": "Cambuur",
+      "date": "2026-12-13"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": false,
+      "opponent": "STVV",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "W",
+      "score": "4-0",
+      "home": true,
+      "opponent": "Utrecht",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "W",
+      "score": "5-2",
+      "home": true,
+      "opponent": "Den Bosch",
+      "date": "2026-12-03"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Feyenoord",
+      "date": "2026-11-29"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 140,
+    "name": "Getafe",
+    "position": 25,
+    "played": 5,
+    "points": 4.0,
+    "record": "1V 1E 3D",
+    "goals_for": 7,
+    "goals_against": 9,
+    "last5": "LWLDL",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": false,
+      "opponent": "Real Sociedad",
+      "date": "2026-12-13"
+     },
+     {
+      "result": "W",
+      "score": "4-1",
+      "home": true,
+      "opponent": "Inter Escaldes",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "L",
+      "score": "0-3",
+      "home": true,
+      "opponent": "Valencia",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": false,
+      "opponent": "Espanyol",
+      "date": "2026-11-30"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": false,
+      "opponent": "FC Iberia 1999",
+      "date": "2026-11-26"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-17T17:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  },
+  {
+   "id": 4789395,
+   "s365_competition_id": 649,
+   "competition_name": "Saudi League",
+   "start_time": "2026-12-17T14:45:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 12135,
+    "name": "Al Riyadh SC"
+   },
+   "away": {
+    "id": 8593,
+    "name": "Ittihad Jeddah"
+   },
+   "home_score": 0.0,
+   "away_score": 2.0,
+   "model": {
+    "lambda_home": 0.86,
+    "lambda_away": 2.01,
+    "expected_goals": 2.86,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.1518,
+     "DRAW": 0.2065,
+     "AWAY": 0.6417,
+     "1X": 0.3583,
+     "X2": 0.8482,
+     "12": 0.7935,
+     "OVER25": 0.5449,
+     "UNDER25": 0.4551,
+     "BTTS_YES": 0.4976,
+     "BTTS_NO": 0.5024
+    }
+   },
+   "pick": {
+    "selection": "AWAY",
+    "family": "1x2",
+    "label": "Vitória do Ittihad Jeddah",
+    "model_prob": 0.6417,
+    "trend_alignment": 1.0,
+    "confidence": 73,
+    "eligible": true,
+    "odd": 1.5,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "X2",
+     "family": "double_chance",
+     "label": "Dupla chance: Ittihad Jeddah ou empate (X2)",
+     "model_prob": 0.8482,
+     "trend_alignment": 1.0,
+     "confidence": 73,
+     "eligible": true,
+     "odd": 1.15
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.5449,
+     "trend_alignment": 0.0,
+     "confidence": 6,
+     "eligible": false,
+     "odd": 2.27
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.4551,
+     "trend_alignment": 0.109,
+     "confidence": 4,
+     "eligible": false,
+     "odd": 1.59
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.5024,
+     "trend_alignment": 0.109,
+     "confidence": 4,
+     "eligible": false,
+     "odd": null
+    }
+   ],
+   "trends": [
+    {
+     "label": "Invicto em 5 dos últimos 5",
+     "strength": 0.55,
+     "favors": "AWAY",
+     "team": "Ittihad Jeddah",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Menos de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "UNDER",
+     "team": "Ittihad Jeddah",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "under"
+    },
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "AWAY",
+     "team": "Al Riyadh SC",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Não marcou em 3 dos últimos 5",
+     "strength": 0.38,
+     "favors": "AWAY",
+     "team": "Al Riyadh SC",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "no_score"
+    },
+    {
+     "label": "Só 1 derrota(s) em 14 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "AWAY",
+     "team": "Ittihad Jeddah",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "3ª melhor defesa da liga (1.0 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "AWAY",
+     "team": "Ittihad Jeddah",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Pior defesa da liga (2.3 sofridos/jogo)",
+     "strength": 0.34,
+     "favors": "OVER",
+     "team": "Al Riyadh SC",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_bottom"
+    },
+    {
+     "label": "Invicto há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "Ittihad Jeddah",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Al Riyadh SC é 15º · Ittihad Jeddah é 5º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Ittihad Jeddah está 10 posições à frente",
+     "strength": 0.714,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Invicto em 5 dos últimos 5",
+     "strength": 0.55,
+     "favors": "AWAY",
+     "team": "Ittihad Jeddah",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "AWAY",
+     "team": "Al Riyadh SC",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Não marcou em 3 dos últimos 5",
+     "strength": 0.38,
+     "favors": "AWAY",
+     "team": "Al Riyadh SC",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "no_score"
+    },
+    {
+     "label": "Só 1 derrota(s) em 14 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "AWAY",
+     "team": "Ittihad Jeddah",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "3ª melhor defesa da liga (1.0 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "AWAY",
+     "team": "Ittihad Jeddah",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Invicto há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "Ittihad Jeddah",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Ittihad Jeddah está 10 posições à frente",
+     "strength": 0.714,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 73,
+   "league": {
+    "key": "saudi",
+    "name": "Saudi Pro League",
+    "country": "Arábia Saudita"
+   },
+   "home_team": {
+    "id": 12135,
+    "name": "Al Riyadh SC",
+    "position": 15,
+    "played": 14,
+    "points": 13.0,
+    "record": "3V 4E 7D",
+    "goals_for": 13,
+    "goals_against": 32,
+    "last5": "DLLLW",
+    "recent": [
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": false,
+      "opponent": "Abha Club",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "L",
+      "score": "2-6",
+      "home": true,
+      "opponent": "Al Hazm",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": false,
+      "opponent": "Al Fateh",
+      "date": "2026-11-26"
+     },
+     {
+      "result": "L",
+      "score": "0-6",
+      "home": true,
+      "opponent": "Qadisiya",
+      "date": "2026-10-29"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": true,
+      "opponent": "Al Taawoun",
+      "date": "2026-10-24"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 8593,
+    "name": "Ittihad Jeddah",
+    "position": 5,
+    "played": 14,
+    "points": 29.0,
+    "record": "8V 5E 1D",
+    "goals_for": 25,
+    "goals_against": 14,
+    "last5": "DDWDW",
     "recent": [
      {
       "result": "D",
       "score": "1-1",
       "home": true,
-      "opponent": "AC Milan",
+      "opponent": "Al Ahli Jeddah",
+      "date": "2026-12-11"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": false,
+      "opponent": "Al Khaleej Club",
+      "date": "2026-12-04"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "NEOM SC",
+      "date": "2026-11-27"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Abha Club",
+      "date": "2026-10-30"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Diriyah",
+      "date": "2026-10-23"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-17T11:45:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "hit",
+   "clear": true
+  },
+  {
+   "id": 4828841,
+   "s365_competition_id": 7685,
+   "competition_name": "UEFA Conference League",
+   "start_time": "2026-12-17T20:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 29716,
+    "name": "Kauno Zalgiris"
+   },
+   "away": {
+    "id": 354,
+    "name": "Freiburg"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.18,
+    "lambda_away": 2.02,
+    "expected_goals": 3.2,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.2192,
+     "DRAW": 0.214,
+     "AWAY": 0.5668,
+     "1X": 0.4332,
+     "X2": 0.7808,
+     "12": 0.786,
+     "OVER25": 0.6197,
+     "UNDER25": 0.3803,
+     "BTTS_YES": 0.6009,
+     "BTTS_NO": 0.3991
+    }
+   },
+   "pick": {
+    "selection": "AWAY",
+    "family": "1x2",
+    "label": "Vitória do Freiburg",
+    "model_prob": 0.5668,
+    "trend_alignment": 1.0,
+    "confidence": 64,
+    "eligible": true,
+    "odd": 1.17,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "X2",
+     "family": "double_chance",
+     "label": "Dupla chance: Freiburg ou empate (X2)",
+     "model_prob": 0.7808,
+     "trend_alignment": 1.0,
+     "confidence": 64,
+     "eligible": true,
+     "odd": 1.02
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.6197,
+     "trend_alignment": 0.921,
+     "confidence": 48,
+     "eligible": true,
+     "odd": 1.67
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.6009,
+     "trend_alignment": 0.921,
+     "confidence": 45,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "HOME",
+     "family": "1x2",
+     "label": "Vitória do Kauno Zalgiris",
+     "model_prob": 0.2192,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 15.0
+    }
+   ],
+   "trends": [
+    {
+     "label": "Invicto há 7 jogos",
+     "strength": 0.667,
+     "favors": "AWAY",
+     "team": "Freiburg",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Venceu 3 dos últimos 4 fora de casa",
+     "strength": 0.625,
+     "favors": "AWAY",
+     "team": "Freiburg",
+     "side": "AWAY",
+     "group": "casa_fora",
+     "kind": "wins"
+    },
+    {
+     "label": "Mais de 2.5 gols em 3 dos últimos 4 fora de casa",
+     "strength": 0.45,
+     "favors": "OVER",
+     "team": "Freiburg",
+     "side": "AWAY",
+     "group": "casa_fora",
+     "kind": "over"
+    },
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "AWAY",
+     "team": "Kauno Zalgiris",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Mais de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "OVER",
+     "team": "Kauno Zalgiris",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "over"
+    },
+    {
+     "label": "Invicto em 8 dos últimos 9",
+     "strength": 0.511,
+     "favors": "AWAY",
+     "team": "Freiburg",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Mais de 2.5 gols em 7 dos últimos 9",
+     "strength": 0.461,
+     "favors": "OVER",
+     "team": "Freiburg",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "over"
+    },
+    {
+     "label": "Kauno Zalgiris é 35º · Freiburg é 4º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Freiburg está 31 posições à frente",
+     "strength": 0.8,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Invicto há 7 jogos",
+     "strength": 0.667,
+     "favors": "AWAY",
+     "team": "Freiburg",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Venceu 3 dos últimos 4 fora de casa",
+     "strength": 0.625,
+     "favors": "AWAY",
+     "team": "Freiburg",
+     "side": "AWAY",
+     "group": "casa_fora",
+     "kind": "wins"
+    },
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "AWAY",
+     "team": "Kauno Zalgiris",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Invicto em 8 dos últimos 9",
+     "strength": 0.511,
+     "favors": "AWAY",
+     "team": "Freiburg",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Freiburg está 31 posições à frente",
+     "strength": 0.8,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 64,
+   "league": {
+    "key": "uecl",
+    "name": "UEFA Conference League",
+    "country": "Europa"
+   },
+   "home_team": {
+    "id": 29716,
+    "name": "Kauno Zalgiris",
+    "position": 35,
+    "played": 5,
+    "points": 3.0,
+    "record": "1V 0E 4D",
+    "goals_for": 4,
+    "goals_against": 14,
+    "last5": "LWLLL",
+    "recent": [
+     {
+      "result": "L",
+      "score": "1-3",
+      "home": false,
+      "opponent": "KF Egnatia",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Riga",
+      "date": "2026-11-26"
+     },
+     {
+      "result": "L",
+      "score": "0-3",
+      "home": false,
+      "opponent": "FC Lugano",
+      "date": "2026-11-05"
+     },
+     {
+      "result": "L",
+      "score": "1-4",
+      "home": true,
+      "opponent": "Brann",
+      "date": "2026-10-22"
+     },
+     {
+      "result": "L",
+      "score": "0-4",
+      "home": false,
+      "opponent": "Brighton",
+      "date": "2026-10-15"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 354,
+    "name": "Freiburg",
+    "position": 4,
+    "played": 5,
+    "points": 12.0,
+    "record": "4V 0E 1D",
+    "goals_for": 8,
+    "goals_against": 7,
+    "last5": "WWDWD",
+    "recent": [
+     {
+      "result": "W",
+      "score": "4-1",
+      "home": false,
+      "opponent": "Mainz 05",
       "date": "2026-12-13"
      },
      {
       "result": "W",
       "score": "2-1",
       "home": true,
-      "opponent": "Club Brugge",
-      "date": "2026-12-08"
-     },
-     {
-      "result": "L",
-      "score": "0-1",
-      "home": true,
-      "opponent": "Lecce",
-      "date": "2026-12-05"
+      "opponent": "Panathinaikos",
+      "date": "2026-12-10"
      },
      {
       "result": "D",
-      "score": "0-0",
-      "home": false,
-      "opponent": "Sassuolo",
-      "date": "2026-11-29"
+      "score": "1-1",
+      "home": true,
+      "opponent": "Hoffenheim",
+      "date": "2026-12-05"
      },
      {
       "result": "W",
-      "score": "1-0",
-      "home": true,
-      "opponent": "Torino",
-      "date": "2026-11-21"
-     }
-    ]
-   },
-   "away_team": {
-    "id": 228,
-    "name": "Fiorentina",
-    "position": 16,
-    "played": 15,
-    "points": 12.0,
-    "record": "3V 3E 9D",
-    "goals_for": 20,
-    "goals_against": 31,
-    "last5": "LWLLD",
-    "recent": [
-     {
-      "result": "L",
-      "score": "0-1",
+      "score": "2-1",
       "home": false,
-      "opponent": "Parma",
-      "date": "2026-12-13"
-     },
-     {
-      "result": "W",
-      "score": "3-1",
-      "home": true,
-      "opponent": "Cagliari",
-      "date": "2026-12-07"
-     },
-     {
-      "result": "L",
-      "score": "0-1",
-      "home": false,
-      "opponent": "Udinese",
-      "date": "2026-11-29"
-     },
-     {
-      "result": "L",
-      "score": "0-3",
-      "home": false,
-      "opponent": "Monza",
-      "date": "2026-11-23"
+      "opponent": "FC Kaiserslautern",
+      "date": "2026-12-02"
      },
      {
       "result": "D",
       "score": "2-2",
       "home": true,
-      "opponent": "Juventus",
-      "date": "2026-11-08"
+      "opponent": "RB Leipzig",
+      "date": "2026-11-29"
      }
     ]
    },
-   "kickoff_local": "2026-12-16T17:00:00-03:00",
+   "kickoff_local": "2026-12-17T17:00:00-03:00",
    "has_odds": true,
    "odds_bookmaker": "365Scores",
-   "is_cup": true,
-   "result": "hit",
-   "clear": false,
-   "below_bar": true
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-16T22:18:30.230483-03:00",
+ "generated_at": "2026-12-17T14:10:02.023106-03:00",
  "version": "0.1.0",
  "count": 3,
  "clear_count": 1,
@@ -338,14 +338,14 @@
     "expected_goals": 2.87,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.6053,
-     "DRAW": 0.2167,
-     "AWAY": 0.178,
-     "1X": 0.822,
-     "X2": 0.3947,
-     "12": 0.7833,
-     "OVER25": 0.5473,
-     "UNDER25": 0.4527,
+     "HOME": 0.6057,
+     "DRAW": 0.2166,
+     "AWAY": 0.1778,
+     "1X": 0.8222,
+     "X2": 0.3943,
+     "12": 0.7834,
+     "OVER25": 0.5475,
+     "UNDER25": 0.4525,
      "BTTS_YES": 0.5211,
      "BTTS_NO": 0.4789
     }
@@ -354,7 +354,7 @@
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do Bursaspor",
-    "model_prob": 0.6053,
+    "model_prob": 0.6057,
     "trend_alignment": 1.0,
     "confidence": 70,
     "eligible": true,
@@ -366,7 +366,7 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: Bursaspor ou empate (1X)",
-     "model_prob": 0.822,
+     "model_prob": 0.8222,
      "trend_alignment": 1.0,
      "confidence": 70,
      "eligible": true,
@@ -376,7 +376,7 @@
      "selection": "UNDER25",
      "family": "over_under",
      "label": "Menos de 2.5 gols",
-     "model_prob": 0.4527,
+     "model_prob": 0.4525,
      "trend_alignment": 0.313,
      "confidence": 11,
      "eligible": false,
@@ -396,7 +396,7 @@
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.5473,
+     "model_prob": 0.5475,
      "trend_alignment": 0.0,
      "confidence": 6,
      "eligible": false,
@@ -468,7 +468,7 @@
      "kind": "unbeaten_streak"
     },
     {
-     "label": "Bursaspor é 1º · Ümraniyespor é 10º",
+     "label": "Bursaspor é 1º · Ümraniyespor é 11º",
      "strength": 0.0,
      "favors": null,
      "team": null,
@@ -477,8 +477,8 @@
      "kind": "positions"
     },
     {
-     "label": "Bursaspor está 9 posições à frente",
-     "strength": 0.643,
+     "label": "Bursaspor está 10 posições à frente",
+     "strength": 0.714,
      "favors": "HOME",
      "team": null,
      "side": null,
@@ -533,8 +533,8 @@
      "kind": "unbeaten_streak"
     },
     {
-     "label": "Bursaspor está 9 posições à frente",
-     "strength": 0.643,
+     "label": "Bursaspor está 10 posições à frente",
+     "strength": 0.714,
      "favors": "HOME",
      "team": null,
      "side": null,
@@ -599,7 +599,7 @@
    "away_team": {
     "id": 12306,
     "name": "Ümraniyespor",
-    "position": 10,
+    "position": 11,
     "played": 18,
     "points": 25.0,
     "record": "6V 7E 5D",
@@ -695,7 +695,7 @@
     "trend_alignment": 1.0,
     "confidence": 67,
     "eligible": true,
-    "odd": null,
+    "odd": 1.07,
     "low_conviction": false
    },
    "alt_markets": [
@@ -707,7 +707,7 @@
      "trend_alignment": 1.0,
      "confidence": 53,
      "eligible": true,
-     "odd": null
+     "odd": 1.27
     },
     {
      "selection": "UNDER25",
@@ -717,7 +717,7 @@
      "trend_alignment": 0.942,
      "confidence": 51,
      "eligible": true,
-     "odd": null
+     "odd": 1.93
     },
     {
      "selection": "BTTS_NO",
@@ -737,7 +737,7 @@
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": null
+     "odd": 9.0
     }
    ],
    "trends": [
@@ -955,8 +955,8 @@
     ]
    },
    "kickoff_local": "2026-12-18T13:00:00-03:00",
-   "has_odds": false,
-   "odds_bookmaker": null,
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
    "is_cup": false,
    "result": "pending",
    "clear": false,
