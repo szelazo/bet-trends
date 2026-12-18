@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "generated_at": "2026-12-18T13:40:46.945952-03:00",
+ "generated_at": "2026-12-18T20:22:19.830703-03:00",
  "version": "0.1.0",
  "count": 5,
  "clear_count": 5,
@@ -24,19 +24,19 @@
    "home_score": -1.0,
    "away_score": -1.0,
    "model": {
-    "lambda_home": 2.57,
+    "lambda_home": 2.58,
     "lambda_away": 0.74,
     "expected_goals": 3.31,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.7691,
-     "DRAW": 0.1465,
-     "AWAY": 0.0844,
-     "1X": 0.9156,
-     "X2": 0.2309,
-     "12": 0.8535,
-     "OVER25": 0.6423,
-     "UNDER25": 0.3577,
+     "HOME": 0.7695,
+     "DRAW": 0.1463,
+     "AWAY": 0.0842,
+     "1X": 0.9158,
+     "X2": 0.2305,
+     "12": 0.8537,
+     "OVER25": 0.6426,
+     "UNDER25": 0.3574,
      "BTTS_YES": 0.4816,
      "BTTS_NO": 0.5184
     }
@@ -45,7 +45,7 @@
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do Erokspor",
-    "model_prob": 0.7691,
+    "model_prob": 0.7695,
     "trend_alignment": 1.0,
     "confidence": 83,
     "eligible": true,
@@ -57,7 +57,7 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: Erokspor ou empate (1X)",
-     "model_prob": 0.9156,
+     "model_prob": 0.9158,
      "trend_alignment": 1.0,
      "confidence": 83,
      "eligible": true,
@@ -67,7 +67,7 @@
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.6423,
+     "model_prob": 0.6426,
      "trend_alignment": 0.031,
      "confidence": 20,
      "eligible": true,
@@ -87,7 +87,7 @@
      "selection": "UNDER25",
      "family": "over_under",
      "label": "Menos de 2.5 gols",
-     "model_prob": 0.3577,
+     "model_prob": 0.3574,
      "trend_alignment": 0.031,
      "confidence": 1,
      "eligible": false,
@@ -324,28 +324,28 @@
    "home_score": -1.0,
    "away_score": -1.0,
    "model": {
-    "lambda_home": 2.79,
+    "lambda_home": 2.8,
     "lambda_away": 0.86,
     "expected_goals": 3.65,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.7738,
-     "DRAW": 0.1378,
-     "AWAY": 0.0884,
-     "1X": 0.9116,
-     "X2": 0.2262,
-     "12": 0.8622,
-     "OVER25": 0.7047,
-     "UNDER25": 0.2953,
-     "BTTS_YES": 0.5407,
-     "BTTS_NO": 0.4593
+     "HOME": 0.7755,
+     "DRAW": 0.1369,
+     "AWAY": 0.0876,
+     "1X": 0.9124,
+     "X2": 0.2245,
+     "12": 0.8631,
+     "OVER25": 0.706,
+     "UNDER25": 0.294,
+     "BTTS_YES": 0.5402,
+     "BTTS_NO": 0.4598
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do Galatasaray",
-    "model_prob": 0.7738,
+    "model_prob": 0.7755,
     "trend_alignment": 1.0,
     "confidence": 82,
     "eligible": true,
@@ -357,7 +357,7 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: Galatasaray ou empate (1X)",
-     "model_prob": 0.9116,
+     "model_prob": 0.9124,
      "trend_alignment": 1.0,
      "confidence": 82,
      "eligible": true,
@@ -367,7 +367,7 @@
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.7047,
+     "model_prob": 0.706,
      "trend_alignment": 0.609,
      "confidence": 48,
      "eligible": true,
@@ -377,7 +377,7 @@
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.5407,
+     "model_prob": 0.5402,
      "trend_alignment": 0.609,
      "confidence": 27,
      "eligible": false,
@@ -387,7 +387,7 @@
      "selection": "AWAY",
      "family": "1x2",
      "label": "Vitória do Alanyaspor",
-     "model_prob": 0.0884,
+     "model_prob": 0.0876,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
@@ -441,6 +441,15 @@
      "kind": "unbeaten_streak"
     },
     {
+     "label": "Melhor ataque da liga (2.5 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "HOME",
+     "team": "Galatasaray",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
      "label": "Só 1 derrota(s) em 15 jogos no campeonato",
      "strength": 0.42,
      "favors": "HOME",
@@ -448,15 +457,6 @@
      "side": "HOME",
      "group": "temporada",
      "kind": "few_losses"
-    },
-    {
-     "label": "2º melhor ataque da liga (2.5 marcados/jogo)",
-     "strength": 0.32,
-     "favors": "HOME",
-     "team": "Galatasaray",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "atk_rank"
     },
     {
      "label": "Não vence há 5+ jogos",
@@ -515,6 +515,15 @@
      "kind": "unbeaten_streak"
     },
     {
+     "label": "Melhor ataque da liga (2.5 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "HOME",
+     "team": "Galatasaray",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
      "label": "Só 1 derrota(s) em 15 jogos no campeonato",
      "strength": 0.42,
      "favors": "HOME",
@@ -522,15 +531,6 @@
      "side": "HOME",
      "group": "temporada",
      "kind": "few_losses"
-    },
-    {
-     "label": "2º melhor ataque da liga (2.5 marcados/jogo)",
-     "strength": 0.32,
-     "favors": "HOME",
-     "team": "Galatasaray",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "atk_rank"
     },
     {
      "label": "Não vence há 5+ jogos",
@@ -678,32 +678,32 @@
    "home_score": -1.0,
    "away_score": -1.0,
    "model": {
-    "lambda_home": 2.48,
-    "lambda_away": 0.98,
-    "expected_goals": 3.45,
+    "lambda_home": 2.49,
+    "lambda_away": 0.97,
+    "expected_goals": 3.46,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.7018,
-     "DRAW": 0.1689,
-     "AWAY": 0.1292,
-     "1X": 0.8708,
-     "X2": 0.2982,
-     "12": 0.8311,
-     "OVER25": 0.6704,
-     "UNDER25": 0.3296,
-     "BTTS_YES": 0.5709,
-     "BTTS_NO": 0.4291
+     "HOME": 0.7037,
+     "DRAW": 0.1682,
+     "AWAY": 0.1282,
+     "1X": 0.8718,
+     "X2": 0.2963,
+     "12": 0.8318,
+     "OVER25": 0.6715,
+     "UNDER25": 0.3285,
+     "BTTS_YES": 0.5705,
+     "BTTS_NO": 0.4295
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do Başakşehir",
-    "model_prob": 0.7018,
+    "model_prob": 0.7037,
     "trend_alignment": 1.0,
-    "confidence": 76,
+    "confidence": 77,
     "eligible": true,
-    "odd": 1.5,
+    "odd": 1.52,
     "low_conviction": false
    },
    "alt_markets": [
@@ -711,29 +711,29 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: Başakşehir ou empate (1X)",
-     "model_prob": 0.8708,
+     "model_prob": 0.8718,
      "trend_alignment": 1.0,
-     "confidence": 76,
+     "confidence": 77,
      "eligible": true,
-     "odd": 1.14
+     "odd": 1.16
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.6704,
+     "model_prob": 0.6715,
      "trend_alignment": 0.58,
-     "confidence": 42,
+     "confidence": 43,
      "eligible": true,
-     "odd": 1.64
+     "odd": 1.56
     },
     {
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.5709,
+     "model_prob": 0.5705,
      "trend_alignment": 0.58,
-     "confidence": 30,
+     "confidence": 29,
      "eligible": false,
      "odd": null
     },
@@ -741,11 +741,11 @@
      "selection": "AWAY",
      "family": "1x2",
      "label": "Vitória do Erzurumspor FK",
-     "model_prob": 0.1292,
+     "model_prob": 0.1282,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 5.77
+     "odd": 5.27
     }
    ],
    "trends": [
@@ -851,7 +851,7 @@
      "kind": "table_gap"
     }
    ],
-   "confidence": 76,
+   "confidence": 77,
    "league": {
     "key": "turkey",
     "name": "Süper Lig",
@@ -1289,30 +1289,30 @@
    "model": {
     "lambda_home": 1.03,
     "lambda_away": 1.99,
-    "expected_goals": 3.02,
+    "expected_goals": 3.03,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.1903,
-     "DRAW": 0.2133,
-     "AWAY": 0.5964,
-     "1X": 0.4036,
-     "X2": 0.8097,
-     "12": 0.7867,
-     "OVER25": 0.5817,
-     "UNDER25": 0.4183,
-     "BTTS_YES": 0.5555,
-     "BTTS_NO": 0.4445
+     "HOME": 0.1902,
+     "DRAW": 0.2132,
+     "AWAY": 0.5966,
+     "1X": 0.4034,
+     "X2": 0.8098,
+     "12": 0.7868,
+     "OVER25": 0.5823,
+     "UNDER25": 0.4177,
+     "BTTS_YES": 0.5559,
+     "BTTS_NO": 0.4441
     }
    },
    "pick": {
     "selection": "X2",
     "family": "double_chance",
     "label": "Dupla chance: Dynamo Dresden ou empate (X2)",
-    "model_prob": 0.8097,
+    "model_prob": 0.8098,
     "trend_alignment": 1.0,
     "confidence": 68,
     "eligible": true,
-    "odd": 1.51,
+    "odd": 1.49,
     "low_conviction": false
    },
    "alt_markets": [
@@ -1320,17 +1320,17 @@
      "selection": "AWAY",
      "family": "1x2",
      "label": "Vitória do Dynamo Dresden",
-     "model_prob": 0.5964,
+     "model_prob": 0.5966,
      "trend_alignment": 1.0,
      "confidence": 60,
      "eligible": true,
-     "odd": 2.38
+     "odd": 2.33
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.5817,
+     "model_prob": 0.5823,
      "trend_alignment": 0.549,
      "confidence": 30,
      "eligible": false,
@@ -1340,7 +1340,7 @@
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.5555,
+     "model_prob": 0.5559,
      "trend_alignment": 0.549,
      "confidence": 26,
      "eligible": false,
@@ -1350,11 +1350,11 @@
      "selection": "HOME",
      "family": "1x2",
      "label": "Vitória do Karlsruher",
-     "model_prob": 0.1903,
+     "model_prob": 0.1902,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 2.53
+     "odd": 2.6
     }
    ],
    "trends": [
