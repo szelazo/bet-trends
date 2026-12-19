@@ -1,10 +1,10 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-18T20:22:21.090872-03:00",
+ "generated_at": "2026-12-19T19:48:38.277019-03:00",
  "version": "0.1.0",
  "count": 5,
  "clear_count": 5,
- "day_total": 56,
+ "day_total": 57,
  "games": [
   {
    "id": 4776027,
@@ -29,23 +29,23 @@
     "expected_goals": 3.72,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.7958,
-     "DRAW": 0.1272,
-     "AWAY": 0.077,
-     "1X": 0.923,
-     "X2": 0.2042,
-     "12": 0.8728,
-     "OVER25": 0.7174,
-     "UNDER25": 0.2826,
-     "BTTS_YES": 0.5294,
-     "BTTS_NO": 0.4706
+     "HOME": 0.7955,
+     "DRAW": 0.1273,
+     "AWAY": 0.0772,
+     "1X": 0.9228,
+     "X2": 0.2045,
+     "12": 0.8727,
+     "OVER25": 0.7176,
+     "UNDER25": 0.2824,
+     "BTTS_YES": 0.5301,
+     "BTTS_NO": 0.4699
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do Panathinaikos",
-    "model_prob": 0.7958,
+    "model_prob": 0.7955,
     "trend_alignment": 1.0,
     "confidence": 84,
     "eligible": true,
@@ -57,7 +57,7 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: Panathinaikos ou empate (1X)",
-     "model_prob": 0.923,
+     "model_prob": 0.9228,
      "trend_alignment": 1.0,
      "confidence": 84,
      "eligible": true,
@@ -67,7 +67,7 @@
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.7174,
+     "model_prob": 0.7176,
      "trend_alignment": 0.513,
      "confidence": 46,
      "eligible": true,
@@ -77,7 +77,7 @@
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.5294,
+     "model_prob": 0.5301,
      "trend_alignment": 0.513,
      "confidence": 22,
      "eligible": false,
@@ -87,7 +87,7 @@
      "selection": "AWAY",
      "family": "1x2",
      "label": "Vitória do Iraklis",
-     "model_prob": 0.077,
+     "model_prob": 0.0772,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
@@ -365,23 +365,23 @@
     "expected_goals": 3.17,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.7372,
-     "DRAW": 0.163,
-     "AWAY": 0.0998,
-     "1X": 0.9002,
-     "X2": 0.2628,
-     "12": 0.837,
-     "OVER25": 0.6133,
-     "UNDER25": 0.3867,
-     "BTTS_YES": 0.4859,
-     "BTTS_NO": 0.5141
+     "HOME": 0.7376,
+     "DRAW": 0.1627,
+     "AWAY": 0.0997,
+     "1X": 0.9003,
+     "X2": 0.2624,
+     "12": 0.8373,
+     "OVER25": 0.6145,
+     "UNDER25": 0.3855,
+     "BTTS_YES": 0.4866,
+     "BTTS_NO": 0.5134
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do Palermo",
-    "model_prob": 0.7372,
+    "model_prob": 0.7376,
     "trend_alignment": 1.0,
     "confidence": 80,
     "eligible": true,
@@ -393,17 +393,17 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: Palermo ou empate (1X)",
-     "model_prob": 0.9002,
+     "model_prob": 0.9003,
      "trend_alignment": 1.0,
      "confidence": 80,
      "eligible": true,
-     "odd": 1.1
+     "odd": 1.09
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.6133,
+     "model_prob": 0.6145,
      "trend_alignment": 0.467,
      "confidence": 31,
      "eligible": true,
@@ -413,7 +413,7 @@
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.4859,
+     "model_prob": 0.4866,
      "trend_alignment": 0.467,
      "confidence": 16,
      "eligible": false,
@@ -423,7 +423,7 @@
      "selection": "BTTS_NO",
      "family": "btts",
      "label": "Ambos marcam: não",
-     "model_prob": 0.5141,
+     "model_prob": 0.5134,
      "trend_alignment": 0.0,
      "confidence": 2,
      "eligible": false,
@@ -495,7 +495,7 @@
      "kind": "few_losses"
     },
     {
-     "label": "Palermo é 1º · Virtus Entella é 18º",
+     "label": "Palermo é 2º · Virtus Entella é 18º",
      "strength": 0.0,
      "favors": null,
      "team": null,
@@ -504,7 +504,7 @@
      "kind": "positions"
     },
     {
-     "label": "Palermo está 17 posições à frente",
+     "label": "Palermo está 16 posições à frente",
      "strength": 0.8,
      "favors": "HOME",
      "team": null,
@@ -560,7 +560,7 @@
      "kind": "few_losses"
     },
     {
-     "label": "Palermo está 17 posições à frente",
+     "label": "Palermo está 16 posições à frente",
      "strength": 0.8,
      "favors": "HOME",
      "team": null,
@@ -578,7 +578,7 @@
    "home_team": {
     "id": 233,
     "name": "Palermo",
-    "position": 1,
+    "position": 2,
     "played": 17,
     "points": 38.0,
     "record": "11V 5E 1D",
@@ -679,324 +679,6 @@
    "clear": true
   },
   {
-   "id": 4750752,
-   "s365_competition_id": 11,
-   "competition_name": "LaLiga",
-   "start_time": "2026-12-20T17:30:00+00:00",
-   "status_group": 2,
-   "round": "Round",
-   "home": {
-    "id": 168,
-    "name": "Alaves"
-   },
-   "away": {
-    "id": 156,
-    "name": "Elche"
-   },
-   "home_score": -1.0,
-   "away_score": -1.0,
-   "model": {
-    "lambda_home": 1.99,
-    "lambda_away": 0.91,
-    "expected_goals": 2.9,
-    "sample_factor": 1.0,
-    "probs": {
-     "HOME": 0.6248,
-     "DRAW": 0.21,
-     "AWAY": 0.1652,
-     "1X": 0.8348,
-     "X2": 0.3752,
-     "12": 0.79,
-     "OVER25": 0.5549,
-     "UNDER25": 0.4451,
-     "BTTS_YES": 0.5169,
-     "BTTS_NO": 0.4831
-    }
-   },
-   "pick": {
-    "selection": "HOME",
-    "family": "1x2",
-    "label": "Vitória do Alaves",
-    "model_prob": 0.6248,
-    "trend_alignment": 1.0,
-    "confidence": 72,
-    "eligible": true,
-    "odd": 1.76,
-    "low_conviction": false
-   },
-   "alt_markets": [
-    {
-     "selection": "1X",
-     "family": "double_chance",
-     "label": "Dupla chance: Alaves ou empate (1X)",
-     "model_prob": 0.8348,
-     "trend_alignment": 1.0,
-     "confidence": 72,
-     "eligible": true,
-     "odd": 1.2
-    },
-    {
-     "selection": "OVER25",
-     "family": "over_under",
-     "label": "Mais de 2.5 gols",
-     "model_prob": 0.5549,
-     "trend_alignment": 0.031,
-     "confidence": 8,
-     "eligible": false,
-     "odd": 1.92
-    },
-    {
-     "selection": "BTTS_YES",
-     "family": "btts",
-     "label": "Ambos os times marcam",
-     "model_prob": 0.5169,
-     "trend_alignment": 0.031,
-     "confidence": 3,
-     "eligible": false,
-     "odd": null
-    },
-    {
-     "selection": "UNDER25",
-     "family": "over_under",
-     "label": "Menos de 2.5 gols",
-     "model_prob": 0.4451,
-     "trend_alignment": 0.031,
-     "confidence": 1,
-     "eligible": false,
-     "odd": 1.92
-    }
-   ],
-   "trends": [
-    {
-     "label": "Invicto em 5 dos últimos 5",
-     "strength": 0.55,
-     "favors": "HOME",
-     "team": "Alaves",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "unbeaten"
-    },
-    {
-     "label": "Mais de 2.5 gols em 4 dos últimos 5",
-     "strength": 0.47,
-     "favors": "OVER",
-     "team": "Alaves",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "over"
-    },
-    {
-     "label": "Perdeu 3 dos últimos 5",
-     "strength": 0.52,
-     "favors": "HOME",
-     "team": "Elche",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Menos de 2.5 gols em 4 dos últimos 5",
-     "strength": 0.47,
-     "favors": "UNDER",
-     "team": "Elche",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "under"
-    },
-    {
-     "label": "Invicto há 5+ jogos",
-     "strength": 0.333,
-     "favors": "HOME",
-     "team": "Alaves",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "unbeaten_streak"
-    },
-    {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
-     "favors": "HOME",
-     "team": "Elche",
-     "side": "AWAY",
-     "group": "sequencia",
-     "kind": "winless_streak"
-    },
-    {
-     "label": "Alaves é 9º · Elche é 19º",
-     "strength": 0.0,
-     "favors": null,
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "positions"
-    },
-    {
-     "label": "Alaves está 10 posições à frente",
-     "strength": 0.714,
-     "favors": "HOME",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "aligned_trends": [
-    {
-     "label": "Invicto em 5 dos últimos 5",
-     "strength": 0.55,
-     "favors": "HOME",
-     "team": "Alaves",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "unbeaten"
-    },
-    {
-     "label": "Perdeu 3 dos últimos 5",
-     "strength": 0.52,
-     "favors": "HOME",
-     "team": "Elche",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Invicto há 5+ jogos",
-     "strength": 0.333,
-     "favors": "HOME",
-     "team": "Alaves",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "unbeaten_streak"
-    },
-    {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
-     "favors": "HOME",
-     "team": "Elche",
-     "side": "AWAY",
-     "group": "sequencia",
-     "kind": "winless_streak"
-    },
-    {
-     "label": "Alaves está 10 posições à frente",
-     "strength": 0.714,
-     "favors": "HOME",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "confidence": 72,
-   "league": {
-    "key": "laliga",
-    "name": "LaLiga",
-    "country": "Espanha"
-   },
-   "home_team": {
-    "id": 168,
-    "name": "Alaves",
-    "position": 9,
-    "played": 16,
-    "points": 21.0,
-    "record": "5V 6E 5D",
-    "goals_for": 25,
-    "goals_against": 24,
-    "last5": "DDWWD",
-    "recent": [
-     {
-      "result": "D",
-      "score": "3-3",
-      "home": false,
-      "opponent": "Levante",
-      "date": "2026-12-12"
-     },
-     {
-      "result": "D",
-      "score": "2-2",
-      "home": true,
-      "opponent": "Espanyol",
-      "date": "2026-12-04"
-     },
-     {
-      "result": "W",
-      "score": "2-1",
-      "home": false,
-      "opponent": "Real Madrid",
-      "date": "2026-11-28"
-     },
-     {
-      "result": "W",
-      "score": "3-1",
-      "home": true,
-      "opponent": "Deportivo A Coruña",
-      "date": "2026-11-21"
-     },
-     {
-      "result": "D",
-      "score": "0-0",
-      "home": false,
-      "opponent": "Sevilla",
-      "date": "2026-11-06"
-     }
-    ]
-   },
-   "away_team": {
-    "id": 156,
-    "name": "Elche",
-    "position": 19,
-    "played": 16,
-    "points": 12.0,
-    "record": "2V 6E 8D",
-    "goals_for": 17,
-    "goals_against": 26,
-    "last5": "DLLDL",
-    "recent": [
-     {
-      "result": "D",
-      "score": "0-0",
-      "home": true,
-      "opponent": "Sevilla",
-      "date": "2026-12-11"
-     },
-     {
-      "result": "L",
-      "score": "0-2",
-      "home": false,
-      "opponent": "Osasuna",
-      "date": "2026-12-06"
-     },
-     {
-      "result": "L",
-      "score": "2-3",
-      "home": true,
-      "opponent": "Atletico Madrid",
-      "date": "2026-11-28"
-     },
-     {
-      "result": "D",
-      "score": "1-1",
-      "home": false,
-      "opponent": "Levante",
-      "date": "2026-11-23"
-     },
-     {
-      "result": "L",
-      "score": "0-2",
-      "home": true,
-      "opponent": "Real Betis",
-      "date": "2026-11-08"
-     }
-    ]
-   },
-   "kickoff_local": "2026-12-20T14:30:00-03:00",
-   "has_odds": true,
-   "odds_bookmaker": "365Scores",
-   "is_cup": false,
-   "result": "pending",
-   "clear": true
-  },
-  {
    "id": 4741583,
    "s365_competition_id": 61,
    "competition_name": "Scottish Premiership",
@@ -1015,31 +697,31 @@
    "away_score": -1.0,
    "model": {
     "lambda_home": 1.14,
-    "lambda_away": 2.12,
-    "expected_goals": 3.26,
+    "lambda_away": 2.13,
+    "expected_goals": 3.27,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.1958,
-     "DRAW": 0.2044,
-     "AWAY": 0.5998,
-     "1X": 0.4002,
-     "X2": 0.8042,
-     "12": 0.7956,
-     "OVER25": 0.6322,
-     "UNDER25": 0.3678,
-     "BTTS_YES": 0.5975,
-     "BTTS_NO": 0.4025
+     "HOME": 0.1956,
+     "DRAW": 0.2041,
+     "AWAY": 0.6003,
+     "1X": 0.3997,
+     "X2": 0.8044,
+     "12": 0.7959,
+     "OVER25": 0.6334,
+     "UNDER25": 0.3666,
+     "BTTS_YES": 0.5983,
+     "BTTS_NO": 0.4017
     }
    },
    "pick": {
     "selection": "AWAY",
     "family": "1x2",
     "label": "Vitória do Celtic",
-    "model_prob": 0.5998,
+    "model_prob": 0.6003,
     "trend_alignment": 1.0,
     "confidence": 67,
     "eligible": true,
-    "odd": 1.46,
+    "odd": 1.43,
     "low_conviction": false
    },
    "alt_markets": [
@@ -1047,19 +729,19 @@
      "selection": "X2",
      "family": "double_chance",
      "label": "Dupla chance: Celtic ou empate (X2)",
-     "model_prob": 0.8042,
+     "model_prob": 0.8044,
      "trend_alignment": 1.0,
      "confidence": 67,
      "eligible": true,
-     "odd": 1.15
+     "odd": 1.14
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.6322,
+     "model_prob": 0.6334,
      "trend_alignment": 0.322,
-     "confidence": 28,
+     "confidence": 29,
      "eligible": true,
      "odd": 2.1
     },
@@ -1067,7 +749,7 @@
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.5975,
+     "model_prob": 0.5983,
      "trend_alignment": 0.322,
      "confidence": 24,
      "eligible": false,
@@ -1077,11 +759,11 @@
      "selection": "HOME",
      "family": "1x2",
      "label": "Vitória do Aberdeen",
-     "model_prob": 0.1958,
+     "model_prob": 0.1956,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 5.77
+     "odd": 6.0
     }
    ],
    "trends": [
@@ -1140,7 +822,7 @@
      "kind": "atk_rank"
     },
     {
-     "label": "Aberdeen é 9º · Celtic é 2º",
+     "label": "Aberdeen é 10º · Celtic é 2º",
      "strength": 0.0,
      "favors": null,
      "team": null,
@@ -1149,8 +831,8 @@
      "kind": "positions"
     },
     {
-     "label": "Celtic está 7 posições à frente",
-     "strength": 0.5,
+     "label": "Celtic está 8 posições à frente",
+     "strength": 0.571,
      "favors": "AWAY",
      "team": null,
      "side": null,
@@ -1205,8 +887,8 @@
      "kind": "atk_rank"
     },
     {
-     "label": "Celtic está 7 posições à frente",
-     "strength": 0.5,
+     "label": "Celtic está 8 posições à frente",
+     "strength": 0.571,
      "favors": "AWAY",
      "team": null,
      "side": null,
@@ -1223,7 +905,7 @@
    "home_team": {
     "id": 761,
     "name": "Aberdeen",
-    "position": 9,
+    "position": 10,
     "played": 18,
     "points": 18.0,
     "record": "5V 3E 10D",
@@ -1341,32 +1023,32 @@
    "home_score": -1.0,
    "away_score": -1.0,
    "model": {
-    "lambda_home": 1.76,
-    "lambda_away": 0.95,
-    "expected_goals": 2.71,
+    "lambda_home": 1.75,
+    "lambda_away": 0.94,
+    "expected_goals": 2.69,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.5644,
-     "DRAW": 0.2341,
-     "AWAY": 0.2015,
-     "1X": 0.7985,
-     "X2": 0.4356,
-     "12": 0.7659,
-     "OVER25": 0.5079,
-     "UNDER25": 0.4921,
-     "BTTS_YES": 0.5069,
-     "BTTS_NO": 0.4931
+     "HOME": 0.563,
+     "DRAW": 0.2352,
+     "AWAY": 0.2018,
+     "1X": 0.7982,
+     "X2": 0.437,
+     "12": 0.7648,
+     "OVER25": 0.5035,
+     "UNDER25": 0.4965,
+     "BTTS_YES": 0.5038,
+     "BTTS_NO": 0.4962
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do Igdir Fk",
-    "model_prob": 0.5644,
+    "model_prob": 0.563,
     "trend_alignment": 1.0,
     "confidence": 67,
     "eligible": true,
-    "odd": 1.58,
+    "odd": 1.66,
     "low_conviction": false
    },
    "alt_markets": [
@@ -1374,41 +1056,41 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: Igdir Fk ou empate (1X)",
-     "model_prob": 0.7985,
+     "model_prob": 0.7982,
      "trend_alignment": 1.0,
      "confidence": 67,
      "eligible": true,
-     "odd": 1.15
-    },
-    {
-     "selection": "OVER25",
-     "family": "over_under",
-     "label": "Mais de 2.5 gols",
-     "model_prob": 0.5079,
-     "trend_alignment": 0.287,
-     "confidence": 11,
-     "eligible": false,
-     "odd": 1.86
+     "odd": 1.18
     },
     {
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.5069,
+     "model_prob": 0.5038,
      "trend_alignment": 0.287,
      "confidence": 11,
      "eligible": false,
      "odd": null
     },
     {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.5035,
+     "trend_alignment": 0.287,
+     "confidence": 10,
+     "eligible": false,
+     "odd": 1.86
+    },
+    {
      "selection": "AWAY",
      "family": "1x2",
      "label": "Vitória do Van Spor FK",
-     "model_prob": 0.2015,
+     "model_prob": 0.2018,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 5.54
+     "odd": 5.04
     }
    ],
    "trends": [
@@ -1449,7 +1131,7 @@
      "kind": "def_rank"
     },
     {
-     "label": "Igdir Fk é 3º · Van Spor FK é 14º",
+     "label": "Igdir Fk é 4º · Van Spor FK é 14º",
      "strength": 0.0,
      "favors": null,
      "team": null,
@@ -1458,8 +1140,8 @@
      "kind": "positions"
     },
     {
-     "label": "Igdir Fk está 11 posições à frente",
-     "strength": 0.786,
+     "label": "Igdir Fk está 10 posições à frente",
+     "strength": 0.714,
      "favors": "HOME",
      "team": null,
      "side": null,
@@ -1496,8 +1178,8 @@
      "kind": "def_rank"
     },
     {
-     "label": "Igdir Fk está 11 posições à frente",
-     "strength": 0.786,
+     "label": "Igdir Fk está 10 posições à frente",
+     "strength": 0.714,
      "favors": "HOME",
      "team": null,
      "side": null,
@@ -1514,7 +1196,7 @@
    "home_team": {
     "id": 72152,
     "name": "Igdir Fk",
-    "position": 3,
+    "position": 4,
     "played": 18,
     "points": 35.0,
     "record": "10V 5E 3D",
@@ -1608,6 +1290,270 @@
     ]
    },
    "kickoff_local": "2026-12-20T10:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  },
+  {
+   "id": 4748358,
+   "s365_competition_id": 136,
+   "competition_name": "Liga 1",
+   "start_time": "2026-12-20T15:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 2056,
+    "name": "UTA Arad"
+   },
+   "away": {
+    "id": 2057,
+    "name": "Universitatea Cluj"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.09,
+    "lambda_away": 1.81,
+    "expected_goals": 2.89,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.2268,
+     "DRAW": 0.2307,
+     "AWAY": 0.5424,
+     "1X": 0.4576,
+     "X2": 0.7732,
+     "12": 0.7693,
+     "OVER25": 0.5522,
+     "UNDER25": 0.4478,
+     "BTTS_YES": 0.5535,
+     "BTTS_NO": 0.4465
+    }
+   },
+   "pick": {
+    "selection": "X2",
+    "family": "double_chance",
+    "label": "Dupla chance: Universitatea Cluj ou empate (X2)",
+    "model_prob": 0.7732,
+    "trend_alignment": 0.953,
+    "confidence": 62,
+    "eligible": true,
+    "odd": 1.5,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Universitatea Cluj",
+     "model_prob": 0.5424,
+     "trend_alignment": 0.953,
+     "confidence": 53,
+     "eligible": true,
+     "odd": 2.5
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.5522,
+     "trend_alignment": 0.0,
+     "confidence": 7,
+     "eligible": false,
+     "odd": 1.84
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.5535,
+     "trend_alignment": 0.0,
+     "confidence": 7,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "HOME",
+     "family": "1x2",
+     "label": "Vitória do UTA Arad",
+     "model_prob": 0.2268,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 2.5
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "AWAY",
+     "team": "UTA Arad",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "Universitatea Cluj",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "UTA Arad é 10º · Universitatea Cluj é 4º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Universitatea Cluj está 6 posições à frente",
+     "strength": 0.429,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "AWAY",
+     "team": "UTA Arad",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "Universitatea Cluj",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Universitatea Cluj está 6 posições à frente",
+     "strength": 0.429,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 62,
+   "league": {
+    "key": "romania",
+    "name": "Liga 1",
+    "country": "Romênia"
+   },
+   "home_team": {
+    "id": 2056,
+    "name": "UTA Arad",
+    "position": 10,
+    "played": 19,
+    "points": 22.0,
+    "record": "6V 4E 9D",
+    "goals_for": 21,
+    "goals_against": 29,
+    "last5": "DWLLL",
+    "recent": [
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": false,
+      "opponent": "Rapid Bucuresti",
+      "date": "2026-12-13"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "FC Voluntari",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": false,
+      "opponent": "Otelul Galati",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "L",
+      "score": "2-6",
+      "home": true,
+      "opponent": "CS Universitatea Craiova",
+      "date": "2026-11-22"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": true,
+      "opponent": "Petrolul Ploiesti",
+      "date": "2026-11-06"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 2057,
+    "name": "Universitatea Cluj",
+    "position": 4,
+    "played": 19,
+    "points": 35.0,
+    "record": "11V 2E 6D",
+    "goals_for": 35,
+    "goals_against": 24,
+    "last5": "WWLWD",
+    "recent": [
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "CFR Cluj",
+      "date": "2026-12-11"
+     },
+     {
+      "result": "W",
+      "score": "4-1",
+      "home": false,
+      "opponent": "FC Botosani",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": true,
+      "opponent": "Sepsi",
+      "date": "2026-11-27"
+     },
+     {
+      "result": "W",
+      "score": "3-2",
+      "home": false,
+      "opponent": "Farul Constanta",
+      "date": "2026-11-20"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": false,
+      "opponent": "Csíkszereda Miercurea Ciuc",
+      "date": "2026-11-07"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-20T12:00:00-03:00",
    "has_odds": true,
    "odds_bookmaker": "365Scores",
    "is_cup": false,

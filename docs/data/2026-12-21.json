@@ -1,0 +1,1065 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-19T19:48:39.026486-03:00",
+ "version": "0.1.0",
+ "count": 3,
+ "clear_count": 1,
+ "day_total": 10,
+ "games": [
+  {
+   "id": 4876161,
+   "s365_competition_id": 649,
+   "competition_name": "Saudi League",
+   "start_time": "2026-12-21T14:45:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 12135,
+    "name": "Al Riyadh SC"
+   },
+   "away": {
+    "id": 5457,
+    "name": "Al Hilal Riyadh"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 0.84,
+    "lambda_away": 2.83,
+    "expected_goals": 3.67,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.0836,
+     "DRAW": 0.1336,
+     "AWAY": 0.7828,
+     "1X": 0.2172,
+     "X2": 0.9164,
+     "12": 0.8664,
+     "OVER25": 0.7087,
+     "UNDER25": 0.2913,
+     "BTTS_YES": 0.5352,
+     "BTTS_NO": 0.4648
+    }
+   },
+   "pick": {
+    "selection": "AWAY",
+    "family": "1x2",
+    "label": "Vitória do Al Hilal Riyadh",
+    "model_prob": 0.7828,
+    "trend_alignment": 1.0,
+    "confidence": 83,
+    "eligible": true,
+    "odd": 1.11,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "X2",
+     "family": "double_chance",
+     "label": "Dupla chance: Al Hilal Riyadh ou empate (X2)",
+     "model_prob": 0.9164,
+     "trend_alignment": 1.0,
+     "confidence": 83,
+     "eligible": true,
+     "odd": 1.02
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.7087,
+     "trend_alignment": 0.0,
+     "confidence": 27,
+     "eligible": true,
+     "odd": 1.78
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.5352,
+     "trend_alignment": 0.0,
+     "confidence": 5,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.2913,
+     "trend_alignment": 0.056,
+     "confidence": 2,
+     "eligible": false,
+     "odd": 1.89
+    }
+   ],
+   "trends": [
+    {
+     "label": "Venceu 4 dos últimos 5",
+     "strength": 0.65,
+     "favors": "AWAY",
+     "team": "Al Hilal Riyadh",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Não sofreu gol em 3 dos últimos 5",
+     "strength": 0.39,
+     "favors": "UNDER",
+     "team": "Al Hilal Riyadh",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "clean_sheets"
+    },
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "AWAY",
+     "team": "Al Riyadh SC",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Não marcou em 4 dos últimos 5",
+     "strength": 0.44,
+     "favors": "AWAY",
+     "team": "Al Riyadh SC",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "no_score"
+    },
+    {
+     "label": "Melhor defesa da liga (0.8 sofridos/jogo)",
+     "strength": 0.5,
+     "favors": "AWAY",
+     "team": "Al Hilal Riyadh",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Melhor ataque da liga (2.7 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "AWAY",
+     "team": "Al Hilal Riyadh",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Só 1 derrota(s) em 15 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "AWAY",
+     "team": "Al Hilal Riyadh",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "Pior defesa da liga (2.3 sofridos/jogo)",
+     "strength": 0.34,
+     "favors": "OVER",
+     "team": "Al Riyadh SC",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_bottom"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "Al Riyadh SC",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Invicto há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "Al Hilal Riyadh",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Al Riyadh SC é 15º · Al Hilal Riyadh é 1º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Al Hilal Riyadh está 14 posições à frente",
+     "strength": 0.8,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Venceu 4 dos últimos 5",
+     "strength": 0.65,
+     "favors": "AWAY",
+     "team": "Al Hilal Riyadh",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "AWAY",
+     "team": "Al Riyadh SC",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Não marcou em 4 dos últimos 5",
+     "strength": 0.44,
+     "favors": "AWAY",
+     "team": "Al Riyadh SC",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "no_score"
+    },
+    {
+     "label": "Melhor defesa da liga (0.8 sofridos/jogo)",
+     "strength": 0.5,
+     "favors": "AWAY",
+     "team": "Al Hilal Riyadh",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Melhor ataque da liga (2.7 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "AWAY",
+     "team": "Al Hilal Riyadh",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Só 1 derrota(s) em 15 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "AWAY",
+     "team": "Al Hilal Riyadh",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "Al Riyadh SC",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Invicto há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "Al Hilal Riyadh",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Al Hilal Riyadh está 14 posições à frente",
+     "strength": 0.8,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 83,
+   "league": {
+    "key": "saudi",
+    "name": "Saudi Pro League",
+    "country": "Arábia Saudita"
+   },
+   "home_team": {
+    "id": 12135,
+    "name": "Al Riyadh SC",
+    "position": 15,
+    "played": 15,
+    "points": 13.0,
+    "record": "3V 4E 8D",
+    "goals_for": 13,
+    "goals_against": 34,
+    "last5": "LDLLL",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": true,
+      "opponent": "Ittihad Jeddah",
+      "date": "2026-12-17"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": false,
+      "opponent": "Abha Club",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "L",
+      "score": "2-6",
+      "home": true,
+      "opponent": "Al Hazm",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": false,
+      "opponent": "Al Fateh",
+      "date": "2026-11-26"
+     },
+     {
+      "result": "L",
+      "score": "0-6",
+      "home": true,
+      "opponent": "Qadisiya",
+      "date": "2026-10-29"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 5457,
+    "name": "Al Hilal Riyadh",
+    "position": 1,
+    "played": 15,
+    "points": 40.0,
+    "record": "13V 1E 1D",
+    "goals_for": 41,
+    "goals_against": 12,
+    "last5": "WDWWW",
+    "recent": [
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Abha Club",
+      "date": "2026-12-17"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": false,
+      "opponent": "Al-Kholood",
+      "date": "2026-12-11"
+     },
+     {
+      "result": "W",
+      "score": "3-0",
+      "home": true,
+      "opponent": "Diriyah",
+      "date": "2026-12-03"
+     },
+     {
+      "result": "W",
+      "score": "3-1",
+      "home": false,
+      "opponent": "Al Ettifaq",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Al Fateh",
+      "date": "2026-10-31"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-21T11:45:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  },
+  {
+   "id": 4748354,
+   "s365_competition_id": 136,
+   "competition_name": "Liga 1",
+   "start_time": "2026-12-21T18:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 2048,
+    "name": "CS Universitatea Craiova"
+   },
+   "away": {
+    "id": 2047,
+    "name": "Otelul Galati"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 2.42,
+    "lambda_away": 0.7,
+    "expected_goals": 3.12,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.7545,
+     "DRAW": 0.1572,
+     "AWAY": 0.0883,
+     "1X": 0.9117,
+     "X2": 0.2455,
+     "12": 0.8428,
+     "OVER25": 0.6028,
+     "UNDER25": 0.3972,
+     "BTTS_YES": 0.4581,
+     "BTTS_NO": 0.5419
+    }
+   },
+   "pick": {
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do CS Universitatea Craiova",
+    "model_prob": 0.7545,
+    "trend_alignment": 1.0,
+    "confidence": 82,
+    "eligible": true,
+    "odd": 1.32,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: CS Universitatea Craiova ou empate (1X)",
+     "model_prob": 0.9117,
+     "trend_alignment": 1.0,
+     "confidence": 82,
+     "eligible": true,
+     "odd": 1.08
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.6028,
+     "trend_alignment": 0.291,
+     "confidence": 24,
+     "eligible": true,
+     "odd": 1.8
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.4581,
+     "trend_alignment": 0.291,
+     "confidence": 10,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.5419,
+     "trend_alignment": 0.0,
+     "confidence": 5,
+     "eligible": false,
+     "odd": null
+    }
+   ],
+   "trends": [
+    {
+     "label": "Venceu 5 dos últimos 7",
+     "strength": 0.607,
+     "favors": "HOME",
+     "team": "CS Universitatea Craiova",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Mais de 2.5 gols em 5 dos últimos 7",
+     "strength": 0.436,
+     "favors": "OVER",
+     "team": "CS Universitatea Craiova",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "over"
+    },
+    {
+     "label": "Melhor defesa da liga (0.7 sofridos/jogo)",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "CS Universitatea Craiova",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Melhor ataque da liga (2.4 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "HOME",
+     "team": "CS Universitatea Craiova",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Só 2 derrota(s) em 18 jogos no campeonato",
+     "strength": 0.34,
+     "favors": "HOME",
+     "team": "CS Universitatea Craiova",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "CS Universitatea Craiova é 1º · Otelul Galati é 12º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "CS Universitatea Craiova está 11 posições à frente",
+     "strength": 0.786,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Venceu 5 dos últimos 7",
+     "strength": 0.607,
+     "favors": "HOME",
+     "team": "CS Universitatea Craiova",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Melhor defesa da liga (0.7 sofridos/jogo)",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "CS Universitatea Craiova",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Melhor ataque da liga (2.4 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "HOME",
+     "team": "CS Universitatea Craiova",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Só 2 derrota(s) em 18 jogos no campeonato",
+     "strength": 0.34,
+     "favors": "HOME",
+     "team": "CS Universitatea Craiova",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "CS Universitatea Craiova está 11 posições à frente",
+     "strength": 0.786,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 82,
+   "league": {
+    "key": "romania",
+    "name": "Liga 1",
+    "country": "Romênia"
+   },
+   "home_team": {
+    "id": 2048,
+    "name": "CS Universitatea Craiova",
+    "position": 1,
+    "played": 18,
+    "points": 42.0,
+    "record": "13V 3E 2D",
+    "goals_for": 44,
+    "goals_against": 13,
+    "last5": "LWWWW",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-3",
+      "home": true,
+      "opponent": "FC Copenhagen",
+      "date": "2026-12-17"
+     },
+     {
+      "result": "W",
+      "score": "3-0",
+      "home": false,
+      "opponent": "Kairat Almaty",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": false,
+      "opponent": "Petrolul Ploiesti",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "W",
+      "score": "3-1",
+      "home": true,
+      "opponent": "Dinamo Bucuresti",
+      "date": "2026-11-30"
+     },
+     {
+      "result": "W",
+      "score": "6-2",
+      "home": false,
+      "opponent": "UTA Arad",
+      "date": "2026-11-22"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 2047,
+    "name": "Otelul Galati",
+    "position": 12,
+    "played": 19,
+    "points": 19.0,
+    "record": "4V 7E 8D",
+    "goals_for": 21,
+    "goals_against": 29,
+    "last5": "WLWLD",
+    "recent": [
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Petrolul Ploiesti",
+      "date": "2026-12-14"
+     },
+     {
+      "result": "L",
+      "score": "0-3",
+      "home": false,
+      "opponent": "Dinamo Bucuresti",
+      "date": "2026-12-07"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "UTA Arad",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "L",
+      "score": "2-3",
+      "home": false,
+      "opponent": "CFR Cluj",
+      "date": "2026-11-21"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "FC Botosani",
+      "date": "2026-11-09"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-21T15:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  },
+  {
+   "id": 4757238,
+   "s365_competition_id": 73,
+   "competition_name": "Liga Portugal",
+   "start_time": "2026-12-21T18:45:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 904,
+    "name": "Rio Ave"
+   },
+   "away": {
+    "id": 888,
+    "name": "Benfica"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 0.88,
+    "lambda_away": 2.01,
+    "expected_goals": 2.89,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.1569,
+     "DRAW": 0.2074,
+     "AWAY": 0.6356,
+     "1X": 0.3644,
+     "X2": 0.8431,
+     "12": 0.7926,
+     "OVER25": 0.5506,
+     "UNDER25": 0.4494,
+     "BTTS_YES": 0.5066,
+     "BTTS_NO": 0.4934
+    }
+   },
+   "pick": {
+    "selection": "AWAY",
+    "family": "1x2",
+    "label": "Vitória do Benfica",
+    "model_prob": 0.6356,
+    "trend_alignment": 1.0,
+    "confidence": 73,
+    "eligible": true,
+    "odd": 1.11,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "X2",
+     "family": "double_chance",
+     "label": "Dupla chance: Benfica ou empate (X2)",
+     "model_prob": 0.8431,
+     "trend_alignment": 1.0,
+     "confidence": 73,
+     "eligible": true,
+     "odd": 1.01
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.5506,
+     "trend_alignment": 0.549,
+     "confidence": 26,
+     "eligible": false,
+     "odd": 1.65
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.5066,
+     "trend_alignment": 0.549,
+     "confidence": 20,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "HOME",
+     "family": "1x2",
+     "label": "Vitória do Rio Ave",
+     "model_prob": 0.1569,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 19.0
+    }
+   ],
+   "trends": [
+    {
+     "label": "6 vitórias seguidas",
+     "strength": 1.0,
+     "favors": "AWAY",
+     "team": "Benfica",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "win_streak"
+    },
+    {
+     "label": "Venceu 6 dos últimos 6",
+     "strength": 0.75,
+     "favors": "AWAY",
+     "team": "Benfica",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Mais de 2.5 gols em 5 dos últimos 6",
+     "strength": 0.483,
+     "favors": "OVER",
+     "team": "Benfica",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "over"
+    },
+    {
+     "label": "Só venceu 1 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "Rio Ave",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "winless"
+    },
+    {
+     "label": "Melhor ataque da liga (2.9 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "AWAY",
+     "team": "Benfica",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Só 1 derrota(s) em 14 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "AWAY",
+     "team": "Benfica",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "2ª melhor defesa da liga (0.9 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "AWAY",
+     "team": "Benfica",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Pior defesa da liga (1.9 sofridos/jogo)",
+     "strength": 0.34,
+     "favors": "OVER",
+     "team": "Rio Ave",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_bottom"
+    },
+    {
+     "label": "Rio Ave é 15º · Benfica é 2º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Benfica está 13 posições à frente",
+     "strength": 0.8,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "6 vitórias seguidas",
+     "strength": 1.0,
+     "favors": "AWAY",
+     "team": "Benfica",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "win_streak"
+    },
+    {
+     "label": "Venceu 6 dos últimos 6",
+     "strength": 0.75,
+     "favors": "AWAY",
+     "team": "Benfica",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Só venceu 1 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "Rio Ave",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "winless"
+    },
+    {
+     "label": "Melhor ataque da liga (2.9 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "AWAY",
+     "team": "Benfica",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Só 1 derrota(s) em 14 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "AWAY",
+     "team": "Benfica",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "2ª melhor defesa da liga (0.9 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "AWAY",
+     "team": "Benfica",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Benfica está 13 posições à frente",
+     "strength": 0.8,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 73,
+   "league": {
+    "key": "liga_pt",
+    "name": "Liga Portugal",
+    "country": "Portugal"
+   },
+   "home_team": {
+    "id": 904,
+    "name": "Rio Ave",
+    "position": 15,
+    "played": 14,
+    "points": 12.0,
+    "record": "3V 3E 8D",
+    "goals_for": 13,
+    "goals_against": 27,
+    "last5": "WDDLL",
+    "recent": [
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": false,
+      "opponent": "Maritimo",
+      "date": "2026-12-12"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": true,
+      "opponent": "Casa Pia AC",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": false,
+      "opponent": "Arouca",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": true,
+      "opponent": "SC Braga",
+      "date": "2026-11-08"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": false,
+      "opponent": "Viseu",
+      "date": "2026-11-01"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 888,
+    "name": "Benfica",
+    "position": 2,
+    "played": 14,
+    "points": 37.0,
+    "record": "12V 1E 1D",
+    "goals_for": 41,
+    "goals_against": 12,
+    "last5": "WWWWW",
+    "recent": [
+     {
+      "result": "W",
+      "score": "3-2",
+      "home": true,
+      "opponent": "SC Braga",
+      "date": "2026-12-14"
+     },
+     {
+      "result": "W",
+      "score": "6-1",
+      "home": true,
+      "opponent": "OFI Crete",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "W",
+      "score": "4-0",
+      "home": false,
+      "opponent": "Nacional Madeira",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "W",
+      "score": "4-0",
+      "home": true,
+      "opponent": "Famalicão",
+      "date": "2026-11-30"
+     },
+     {
+      "result": "W",
+      "score": "3-2",
+      "home": false,
+      "opponent": "Estrela da Amadora",
+      "date": "2026-11-08"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-21T15:45:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  }
+ ]
+}
