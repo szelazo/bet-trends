@@ -1,132 +1,105 @@
 {
- "date": "2026-12-19",
- "generated_at": "2026-12-19T19:48:37.016434-03:00",
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T13:02:22.568777-03:00",
  "version": "0.1.0",
  "count": 5,
  "clear_count": 5,
- "day_total": 64,
+ "day_total": 57,
  "games": [
   {
-   "id": 4766854,
-   "s365_competition_id": 81,
-   "competition_name": "1. Lig",
-   "start_time": "2026-12-19T13:00:00+00:00",
+   "id": 4776027,
+   "s365_competition_id": 84,
+   "competition_name": "Super League",
+   "start_time": "2026-12-20T15:30:00+00:00",
    "status_group": 2,
    "round": "Round",
    "home": {
-    "id": 49312,
-    "name": "Erokspor"
+    "id": 1022,
+    "name": "Panathinaikos"
    },
    "away": {
-    "id": 7681,
-    "name": "Bandırmaspor"
+    "id": 1033,
+    "name": "Iraklis"
    },
-   "home_score": 8.0,
-   "away_score": 1.0,
+   "home_score": -1.0,
+   "away_score": -1.0,
    "model": {
-    "lambda_home": 2.58,
-    "lambda_away": 0.74,
-    "expected_goals": 3.31,
+    "lambda_home": 2.9,
+    "lambda_away": 0.82,
+    "expected_goals": 3.72,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.7695,
-     "DRAW": 0.1463,
-     "AWAY": 0.0842,
-     "1X": 0.9158,
-     "X2": 0.2305,
-     "12": 0.8537,
-     "OVER25": 0.6426,
-     "UNDER25": 0.3574,
-     "BTTS_YES": 0.4816,
-     "BTTS_NO": 0.5184
+     "HOME": 0.7955,
+     "DRAW": 0.1273,
+     "AWAY": 0.0772,
+     "1X": 0.9228,
+     "X2": 0.2045,
+     "12": 0.8727,
+     "OVER25": 0.7176,
+     "UNDER25": 0.2824,
+     "BTTS_YES": 0.5301,
+     "BTTS_NO": 0.4699
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
-    "label": "Vitória do Erokspor",
-    "model_prob": 0.7695,
+    "label": "Vitória do Panathinaikos",
+    "model_prob": 0.7955,
     "trend_alignment": 1.0,
-    "confidence": 83,
+    "confidence": 84,
     "eligible": true,
-    "odd": 1.48,
+    "odd": 1.13,
     "low_conviction": false
    },
    "alt_markets": [
     {
      "selection": "1X",
      "family": "double_chance",
-     "label": "Dupla chance: Erokspor ou empate (1X)",
-     "model_prob": 0.9158,
+     "label": "Dupla chance: Panathinaikos ou empate (1X)",
+     "model_prob": 0.9228,
      "trend_alignment": 1.0,
-     "confidence": 83,
+     "confidence": 84,
      "eligible": true,
-     "odd": 1.12
+     "odd": 1.03
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.6426,
-     "trend_alignment": 0.031,
-     "confidence": 20,
+     "model_prob": 0.7176,
+     "trend_alignment": 0.513,
+     "confidence": 46,
      "eligible": true,
-     "odd": 1.69
+     "odd": 2.09
     },
     {
-     "selection": "BTTS_NO",
+     "selection": "BTTS_YES",
      "family": "btts",
-     "label": "Ambos marcam: não",
-     "model_prob": 0.5184,
-     "trend_alignment": 0.031,
-     "confidence": 3,
+     "label": "Ambos os times marcam",
+     "model_prob": 0.5301,
+     "trend_alignment": 0.513,
+     "confidence": 22,
      "eligible": false,
      "odd": null
     },
     {
-     "selection": "UNDER25",
-     "family": "over_under",
-     "label": "Menos de 2.5 gols",
-     "model_prob": 0.3574,
-     "trend_alignment": 0.031,
-     "confidence": 1,
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Iraklis",
+     "model_prob": 0.0772,
+     "trend_alignment": 0.0,
+     "confidence": 0,
      "eligible": false,
-     "odd": 2.09
+     "odd": 13.0
     }
    ],
    "trends": [
     {
-     "label": "5 vitórias seguidas",
-     "strength": 1.0,
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
      "favors": "HOME",
-     "team": "Erokspor",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "win_streak"
-    },
-    {
-     "label": "Venceu 5 dos últimos 5",
-     "strength": 0.75,
-     "favors": "HOME",
-     "team": "Erokspor",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "wins"
-    },
-    {
-     "label": "Não sofreu gol em 4 dos últimos 5",
-     "strength": 0.47,
-     "favors": "UNDER",
-     "team": "Erokspor",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "clean_sheets"
-    },
-    {
-     "label": "Perdeu 3 dos últimos 5",
-     "strength": 0.52,
-     "favors": "HOME",
-     "team": "Bandırmaspor",
+     "team": "Iraklis",
      "side": "AWAY",
      "group": "geral",
      "kind": "losses"
@@ -135,340 +108,58 @@
      "label": "Mais de 2.5 gols em 4 dos últimos 5",
      "strength": 0.47,
      "favors": "OVER",
-     "team": "Bandırmaspor",
+     "team": "Iraklis",
      "side": "AWAY",
      "group": "geral",
      "kind": "over"
     },
     {
-     "label": "Erokspor é 7º · Bandırmaspor é 16º",
-     "strength": 0.0,
-     "favors": null,
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "positions"
-    },
-    {
-     "label": "Erokspor está 9 posições à frente",
-     "strength": 0.643,
+     "label": "Venceu 5 dos últimos 7",
+     "strength": 0.607,
      "favors": "HOME",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "aligned_trends": [
-    {
-     "label": "5 vitórias seguidas",
-     "strength": 1.0,
-     "favors": "HOME",
-     "team": "Erokspor",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "win_streak"
-    },
-    {
-     "label": "Venceu 5 dos últimos 5",
-     "strength": 0.75,
-     "favors": "HOME",
-     "team": "Erokspor",
+     "team": "Panathinaikos",
      "side": "HOME",
      "group": "geral",
      "kind": "wins"
     },
     {
-     "label": "Perdeu 3 dos últimos 5",
-     "strength": 0.52,
-     "favors": "HOME",
-     "team": "Bandırmaspor",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Erokspor está 9 posições à frente",
-     "strength": 0.643,
-     "favors": "HOME",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "confidence": 83,
-   "league": {
-    "key": "turkey2",
-    "name": "1. Lig",
-    "country": "Turquia"
-   },
-   "home_team": {
-    "id": 49312,
-    "name": "Erokspor",
-    "position": 7,
-    "played": 18,
-    "points": 30.0,
-    "record": "8V 6E 4D",
-    "goals_for": 27,
-    "goals_against": 19,
-    "last5": "WWWWW",
-    "recent": [
-     {
-      "result": "W",
-      "score": "2-0",
-      "home": false,
-      "opponent": "Van Spor FK",
-      "date": "2026-12-14"
-     },
-     {
-      "result": "W",
-      "score": "1-0",
-      "home": true,
-      "opponent": "Pendikspor",
-      "date": "2026-12-07"
-     },
-     {
-      "result": "W",
-      "score": "2-0",
-      "home": false,
-      "opponent": "Boluspor",
-      "date": "2026-11-29"
-     },
-     {
-      "result": "W",
-      "score": "2-1",
-      "home": true,
-      "opponent": "Antalyaspor",
-      "date": "2026-11-22"
-     },
-     {
-      "result": "W",
-      "score": "5-0",
-      "home": false,
-      "opponent": "Muglaspor",
-      "date": "2026-11-07"
-     }
-    ]
-   },
-   "away_team": {
-    "id": 7681,
-    "name": "Bandırmaspor",
-    "position": 16,
-    "played": 18,
-    "points": 18.0,
-    "record": "4V 6E 8D",
-    "goals_for": 22,
-    "goals_against": 26,
-    "last5": "LDLWL",
-    "recent": [
-     {
-      "result": "L",
-      "score": "2-4",
-      "home": true,
-      "opponent": "Kayserispor",
-      "date": "2026-12-13"
-     },
-     {
-      "result": "D",
-      "score": "0-0",
-      "home": false,
-      "opponent": "Manisa FK",
-      "date": "2026-12-05"
-     },
-     {
-      "result": "L",
-      "score": "1-4",
-      "home": true,
-      "opponent": "Batman Petrolspor",
-      "date": "2026-11-28"
-     },
-     {
-      "result": "W",
-      "score": "2-1",
-      "home": false,
-      "opponent": "Mardin 1969",
-      "date": "2026-11-21"
-     },
-     {
-      "result": "L",
-      "score": "0-4",
-      "home": true,
-      "opponent": "Fatih Karagümrük",
-      "date": "2026-11-08"
-     }
-    ]
-   },
-   "kickoff_local": "2026-12-19T10:00:00-03:00",
-   "has_odds": true,
-   "odds_bookmaker": "365Scores",
-   "is_cup": false,
-   "result": "hit",
-   "clear": true
-  },
-  {
-   "id": 4764340,
-   "s365_competition_id": 78,
-   "competition_name": "Super Lig",
-   "start_time": "2026-12-19T16:00:00+00:00",
-   "status_group": 2,
-   "round": "Round",
-   "home": {
-    "id": 945,
-    "name": "Galatasaray"
-   },
-   "away": {
-    "id": 1009,
-    "name": "Alanyaspor"
-   },
-   "home_score": 1.0,
-   "away_score": 1.0,
-   "model": {
-    "lambda_home": 2.8,
-    "lambda_away": 0.86,
-    "expected_goals": 3.65,
-    "sample_factor": 1.0,
-    "probs": {
-     "HOME": 0.7755,
-     "DRAW": 0.1369,
-     "AWAY": 0.0876,
-     "1X": 0.9124,
-     "X2": 0.2245,
-     "12": 0.8631,
-     "OVER25": 0.706,
-     "UNDER25": 0.294,
-     "BTTS_YES": 0.5402,
-     "BTTS_NO": 0.4598
-    }
-   },
-   "pick": {
-    "selection": "HOME",
-    "family": "1x2",
-    "label": "Vitória do Galatasaray",
-    "model_prob": 0.7755,
-    "trend_alignment": 1.0,
-    "confidence": 82,
-    "eligible": true,
-    "odd": 1.14,
-    "low_conviction": false
-   },
-   "alt_markets": [
-    {
-     "selection": "1X",
-     "family": "double_chance",
-     "label": "Dupla chance: Galatasaray ou empate (1X)",
-     "model_prob": 0.9124,
-     "trend_alignment": 1.0,
-     "confidence": 82,
-     "eligible": true,
-     "odd": 1.05
-    },
-    {
-     "selection": "OVER25",
-     "family": "over_under",
-     "label": "Mais de 2.5 gols",
-     "model_prob": 0.706,
-     "trend_alignment": 0.609,
-     "confidence": 48,
-     "eligible": true,
-     "odd": 1.84
-    },
-    {
-     "selection": "BTTS_YES",
-     "family": "btts",
-     "label": "Ambos os times marcam",
-     "model_prob": 0.5402,
-     "trend_alignment": 0.609,
-     "confidence": 27,
-     "eligible": false,
-     "odd": null
-    },
-    {
-     "selection": "AWAY",
-     "family": "1x2",
-     "label": "Vitória do Alanyaspor",
-     "model_prob": 0.0876,
-     "trend_alignment": 0.0,
-     "confidence": 0,
-     "eligible": false,
-     "odd": 11.0
-    }
-   ],
-   "trends": [
-    {
-     "label": "Perdeu 4 dos últimos 5",
-     "strength": 0.61,
-     "favors": "HOME",
-     "team": "Alanyaspor",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Ambos marcaram em 4 dos últimos 5",
-     "strength": 0.43,
-     "favors": "BTTS_YES",
-     "team": "Alanyaspor",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "btts"
-    },
-    {
-     "label": "Invicto em 6 dos últimos 6",
-     "strength": 0.55,
-     "favors": "HOME",
-     "team": "Galatasaray",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "unbeaten"
-    },
-    {
-     "label": "Mais de 2.5 gols em 5 dos últimos 6",
-     "strength": 0.483,
+     "label": "Marcou em todos os últimos 7",
+     "strength": 0.3,
      "favors": "OVER",
-     "team": "Galatasaray",
+     "team": "Panathinaikos",
      "side": "HOME",
      "group": "geral",
-     "kind": "over"
+     "kind": "always_score"
     },
     {
-     "label": "Invicto há 6+ jogos",
+     "label": "Melhor defesa da liga (0.4 sofridos/jogo)",
      "strength": 0.5,
      "favors": "HOME",
-     "team": "Galatasaray",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "unbeaten_streak"
-    },
-    {
-     "label": "Melhor ataque da liga (2.5 marcados/jogo)",
-     "strength": 0.44,
-     "favors": "HOME",
-     "team": "Galatasaray",
+     "team": "Panathinaikos",
      "side": "HOME",
      "group": "temporada",
-     "kind": "atk_rank"
+     "kind": "def_rank"
     },
     {
-     "label": "Só 1 derrota(s) em 15 jogos no campeonato",
+     "label": "Só 1 derrota(s) em 14 jogos no campeonato",
      "strength": 0.42,
      "favors": "HOME",
-     "team": "Galatasaray",
+     "team": "Panathinaikos",
      "side": "HOME",
      "group": "temporada",
      "kind": "few_losses"
     },
     {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
+     "label": "2º melhor ataque da liga (2.3 marcados/jogo)",
+     "strength": 0.32,
      "favors": "HOME",
-     "team": "Alanyaspor",
-     "side": "AWAY",
-     "group": "sequencia",
-     "kind": "winless_streak"
+     "team": "Panathinaikos",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
     },
     {
-     "label": "Galatasaray é 1º · Alanyaspor é 15º",
+     "label": "Panathinaikos é 1º · Iraklis é 10º",
      "strength": 0.0,
      "favors": null,
      "team": null,
@@ -477,8 +168,8 @@
      "kind": "positions"
     },
     {
-     "label": "Galatasaray está 14 posições à frente",
-     "strength": 0.8,
+     "label": "Panathinaikos está 9 posições à frente",
+     "strength": 0.643,
      "favors": "HOME",
      "team": null,
      "side": null,
@@ -491,59 +182,50 @@
      "label": "Perdeu 4 dos últimos 5",
      "strength": 0.61,
      "favors": "HOME",
-     "team": "Alanyaspor",
+     "team": "Iraklis",
      "side": "AWAY",
      "group": "geral",
      "kind": "losses"
     },
     {
-     "label": "Invicto em 6 dos últimos 6",
-     "strength": 0.55,
+     "label": "Venceu 5 dos últimos 7",
+     "strength": 0.607,
      "favors": "HOME",
-     "team": "Galatasaray",
+     "team": "Panathinaikos",
      "side": "HOME",
      "group": "geral",
-     "kind": "unbeaten"
+     "kind": "wins"
     },
     {
-     "label": "Invicto há 6+ jogos",
+     "label": "Melhor defesa da liga (0.4 sofridos/jogo)",
      "strength": 0.5,
      "favors": "HOME",
-     "team": "Galatasaray",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "unbeaten_streak"
-    },
-    {
-     "label": "Melhor ataque da liga (2.5 marcados/jogo)",
-     "strength": 0.44,
-     "favors": "HOME",
-     "team": "Galatasaray",
+     "team": "Panathinaikos",
      "side": "HOME",
      "group": "temporada",
-     "kind": "atk_rank"
+     "kind": "def_rank"
     },
     {
-     "label": "Só 1 derrota(s) em 15 jogos no campeonato",
+     "label": "Só 1 derrota(s) em 14 jogos no campeonato",
      "strength": 0.42,
      "favors": "HOME",
-     "team": "Galatasaray",
+     "team": "Panathinaikos",
      "side": "HOME",
      "group": "temporada",
      "kind": "few_losses"
     },
     {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
+     "label": "2º melhor ataque da liga (2.3 marcados/jogo)",
+     "strength": 0.32,
      "favors": "HOME",
-     "team": "Alanyaspor",
-     "side": "AWAY",
-     "group": "sequencia",
-     "kind": "winless_streak"
+     "team": "Panathinaikos",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
     },
     {
-     "label": "Galatasaray está 14 posições à frente",
-     "strength": 0.8,
+     "label": "Panathinaikos está 9 posições à frente",
+     "strength": 0.643,
      "favors": "HOME",
      "team": null,
      "side": null,
@@ -551,209 +233,227 @@
      "kind": "table_gap"
     }
    ],
-   "confidence": 82,
+   "confidence": 84,
    "league": {
-    "key": "turkey",
-    "name": "Süper Lig",
-    "country": "Turquia"
+    "key": "greece",
+    "name": "Super League",
+    "country": "Grécia"
    },
    "home_team": {
-    "id": 945,
-    "name": "Galatasaray",
+    "id": 1022,
+    "name": "Panathinaikos",
     "position": 1,
-    "played": 15,
-    "points": 38.0,
-    "record": "12V 2E 1D",
-    "goals_for": 37,
-    "goals_against": 19,
-    "last5": "WDWDW",
+    "played": 14,
+    "points": 39.0,
+    "record": "13V 0E 1D",
+    "goals_for": 32,
+    "goals_against": 6,
+    "last5": "DWLWW",
     "recent": [
-     {
-      "result": "W",
-      "score": "4-0",
-      "home": false,
-      "opponent": "Eyupspor",
-      "date": "2026-12-12"
-     },
-     {
-      "result": "D",
-      "score": "3-3",
-      "home": false,
-      "opponent": "AEK Athens",
-      "date": "2026-12-08"
-     },
-     {
-      "result": "W",
-      "score": "3-2",
-      "home": true,
-      "opponent": "Rizespor",
-      "date": "2026-12-04"
-     },
      {
       "result": "D",
       "score": "1-1",
-      "home": false,
-      "opponent": "Besiktas",
-      "date": "2026-11-30"
+      "home": true,
+      "opponent": "Brighton",
+      "date": "2026-12-17"
      },
      {
       "result": "W",
       "score": "2-1",
+      "home": false,
+      "opponent": "PAOK",
+      "date": "2026-12-13"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": false,
+      "opponent": "Freiburg",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
       "home": true,
-      "opponent": "Samsunspor",
-      "date": "2026-11-21"
+      "opponent": "Aris Salonica",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "W",
+      "score": "4-0",
+      "home": false,
+      "opponent": "Atromitos Athinon",
+      "date": "2026-11-29"
      }
     ]
    },
    "away_team": {
-    "id": 1009,
-    "name": "Alanyaspor",
-    "position": 15,
-    "played": 15,
+    "id": 1033,
+    "name": "Iraklis",
+    "position": 10,
+    "played": 14,
     "points": 13.0,
-    "record": "3V 4E 8D",
-    "goals_for": 13,
-    "goals_against": 25,
-    "last5": "LDLLL",
+    "record": "3V 4E 7D",
+    "goals_for": 17,
+    "goals_against": 24,
+    "last5": "LLWLL",
     "recent": [
      {
       "result": "L",
       "score": "1-2",
       "home": true,
-      "opponent": "Samsunspor",
+      "opponent": "Aris Salonica",
       "date": "2026-12-12"
-     },
-     {
-      "result": "D",
-      "score": "1-1",
-      "home": false,
-      "opponent": "Amed SK",
-      "date": "2026-12-05"
-     },
-     {
-      "result": "L",
-      "score": "1-2",
-      "home": true,
-      "opponent": "Konyaspor",
-      "date": "2026-11-27"
-     },
-     {
-      "result": "L",
-      "score": "1-2",
-      "home": false,
-      "opponent": "Kasimpasa",
-      "date": "2026-11-22"
      },
      {
       "result": "L",
       "score": "0-2",
+      "home": false,
+      "opponent": "OFI Crete",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "W",
+      "score": "3-0",
       "home": true,
-      "opponent": "Trabzonspor",
+      "opponent": "Panetolikos",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "L",
+      "score": "2-6",
+      "home": false,
+      "opponent": "Olympiacos",
+      "date": "2026-11-22"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": true,
+      "opponent": "Panathinaikos",
       "date": "2026-11-08"
      }
     ]
    },
-   "kickoff_local": "2026-12-19T13:00:00-03:00",
+   "kickoff_local": "2026-12-20T12:30:00-03:00",
    "has_odds": true,
    "odds_bookmaker": "365Scores",
    "is_cup": false,
-   "result": "miss",
+   "result": "pending",
    "clear": true
   },
   {
-   "id": 4764336,
-   "s365_competition_id": 78,
-   "competition_name": "Super Lig",
-   "start_time": "2026-12-19T13:00:00+00:00",
+   "id": 4784244,
+   "s365_competition_id": 18,
+   "competition_name": "Serie B",
+   "start_time": "2026-12-20T16:15:00+00:00",
    "status_group": 2,
    "round": "Round",
    "home": {
-    "id": 958,
-    "name": "Başakşehir"
+    "id": 233,
+    "name": "Palermo"
    },
    "away": {
-    "id": 14693,
-    "name": "Erzurumspor FK"
+    "id": 9799,
+    "name": "Virtus Entella"
    },
-   "home_score": 1.0,
-   "away_score": 1.0,
+   "home_score": -1.0,
+   "away_score": -1.0,
    "model": {
-    "lambda_home": 2.49,
-    "lambda_away": 0.97,
-    "expected_goals": 3.46,
+    "lambda_home": 2.41,
+    "lambda_away": 0.77,
+    "expected_goals": 3.18,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.7037,
-     "DRAW": 0.1682,
-     "AWAY": 0.1282,
-     "1X": 0.8718,
-     "X2": 0.2963,
-     "12": 0.8318,
-     "OVER25": 0.6715,
-     "UNDER25": 0.3285,
-     "BTTS_YES": 0.5705,
-     "BTTS_NO": 0.4295
+     "HOME": 0.7378,
+     "DRAW": 0.1626,
+     "AWAY": 0.0996,
+     "1X": 0.9004,
+     "X2": 0.2622,
+     "12": 0.8374,
+     "OVER25": 0.6149,
+     "UNDER25": 0.3851,
+     "BTTS_YES": 0.4868,
+     "BTTS_NO": 0.5132
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
-    "label": "Vitória do Başakşehir",
-    "model_prob": 0.7037,
+    "label": "Vitória do Palermo",
+    "model_prob": 0.7378,
     "trend_alignment": 1.0,
-    "confidence": 77,
+    "confidence": 80,
     "eligible": true,
-    "odd": 1.52,
+    "odd": 1.32,
     "low_conviction": false
    },
    "alt_markets": [
     {
      "selection": "1X",
      "family": "double_chance",
-     "label": "Dupla chance: Başakşehir ou empate (1X)",
-     "model_prob": 0.8718,
+     "label": "Dupla chance: Palermo ou empate (1X)",
+     "model_prob": 0.9004,
      "trend_alignment": 1.0,
-     "confidence": 77,
+     "confidence": 80,
      "eligible": true,
-     "odd": 1.16
+     "odd": 1.08
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.6715,
-     "trend_alignment": 0.58,
-     "confidence": 43,
+     "model_prob": 0.6149,
+     "trend_alignment": 0.467,
+     "confidence": 31,
      "eligible": true,
-     "odd": 1.56
+     "odd": 1.7
     },
     {
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.5705,
-     "trend_alignment": 0.58,
-     "confidence": 29,
+     "model_prob": 0.4868,
+     "trend_alignment": 0.467,
+     "confidence": 16,
      "eligible": false,
      "odd": null
     },
     {
-     "selection": "AWAY",
-     "family": "1x2",
-     "label": "Vitória do Erzurumspor FK",
-     "model_prob": 0.1282,
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.5132,
      "trend_alignment": 0.0,
-     "confidence": 0,
+     "confidence": 2,
      "eligible": false,
-     "odd": 5.27
+     "odd": null
     }
    ],
    "trends": [
     {
-     "label": "Perdeu 4 dos últimos 5",
-     "strength": 0.61,
+     "label": "Invicto em 6 dos últimos 6",
+     "strength": 0.55,
      "favors": "HOME",
-     "team": "Erzurumspor FK",
+     "team": "Palermo",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Marcou em todos os últimos 6",
+     "strength": 0.3,
+     "favors": "OVER",
+     "team": "Palermo",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "always_score"
+    },
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "HOME",
+     "team": "Virtus Entella",
      "side": "AWAY",
      "group": "geral",
      "kind": "losses"
@@ -762,40 +462,40 @@
      "label": "Sofreu gol em todos os últimos 5",
      "strength": 0.4,
      "favors": "OVER",
-     "team": "Erzurumspor FK",
+     "team": "Virtus Entella",
      "side": "AWAY",
      "group": "geral",
      "kind": "always_concede"
     },
     {
-     "label": "Invicto em 4 dos últimos 5",
-     "strength": 0.48,
+     "label": "Invicto há 6+ jogos",
+     "strength": 0.5,
      "favors": "HOME",
-     "team": "Başakşehir",
+     "team": "Palermo",
      "side": "HOME",
-     "group": "geral",
-     "kind": "unbeaten"
-    },
-    {
-     "label": "Mais de 2.5 gols em 4 dos últimos 5",
-     "strength": 0.47,
-     "favors": "OVER",
-     "team": "Başakşehir",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "over"
-    },
-    {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
-     "favors": "HOME",
-     "team": "Erzurumspor FK",
-     "side": "AWAY",
      "group": "sequencia",
-     "kind": "winless_streak"
+     "kind": "unbeaten_streak"
     },
     {
-     "label": "Başakşehir é 8º · Erzurumspor FK é 13º",
+     "label": "Melhor ataque da liga (2.2 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "HOME",
+     "team": "Palermo",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Só 1 derrota(s) em 17 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "HOME",
+     "team": "Palermo",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "Palermo é 2º · Virtus Entella é 18º",
      "strength": 0.0,
      "favors": null,
      "team": null,
@@ -804,8 +504,8 @@
      "kind": "positions"
     },
     {
-     "label": "Başakşehir está 5 posições à frente",
-     "strength": 0.357,
+     "label": "Palermo está 16 posições à frente",
+     "strength": 0.8,
      "favors": "HOME",
      "team": null,
      "side": null,
@@ -815,35 +515,53 @@
    ],
    "aligned_trends": [
     {
-     "label": "Perdeu 4 dos últimos 5",
-     "strength": 0.61,
+     "label": "Invicto em 6 dos últimos 6",
+     "strength": 0.55,
      "favors": "HOME",
-     "team": "Erzurumspor FK",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Invicto em 4 dos últimos 5",
-     "strength": 0.48,
-     "favors": "HOME",
-     "team": "Başakşehir",
+     "team": "Palermo",
      "side": "HOME",
      "group": "geral",
      "kind": "unbeaten"
     },
     {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
      "favors": "HOME",
-     "team": "Erzurumspor FK",
+     "team": "Virtus Entella",
      "side": "AWAY",
-     "group": "sequencia",
-     "kind": "winless_streak"
+     "group": "geral",
+     "kind": "losses"
     },
     {
-     "label": "Başakşehir está 5 posições à frente",
-     "strength": 0.357,
+     "label": "Invicto há 6+ jogos",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Palermo",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Melhor ataque da liga (2.2 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "HOME",
+     "team": "Palermo",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Só 1 derrota(s) em 17 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "HOME",
+     "team": "Palermo",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "Palermo está 16 posições à frente",
+     "strength": 0.8,
      "favors": "HOME",
      "team": null,
      "side": null,
@@ -851,179 +569,506 @@
      "kind": "table_gap"
     }
    ],
-   "confidence": 77,
+   "confidence": 80,
    "league": {
-    "key": "turkey",
-    "name": "Süper Lig",
-    "country": "Turquia"
+    "key": "serie_b_ita",
+    "name": "Serie B",
+    "country": "Itália"
    },
    "home_team": {
-    "id": 958,
-    "name": "Başakşehir",
-    "position": 8,
-    "played": 15,
-    "points": 24.0,
-    "record": "7V 3E 5D",
-    "goals_for": 30,
-    "goals_against": 24,
-    "last5": "LDWWW",
+    "id": 233,
+    "name": "Palermo",
+    "position": 2,
+    "played": 17,
+    "points": 38.0,
+    "record": "11V 5E 1D",
+    "goals_for": 38,
+    "goals_against": 21,
+    "last5": "DWDDW",
     "recent": [
-     {
-      "result": "L",
-      "score": "0-2",
-      "home": false,
-      "opponent": "Rizespor",
-      "date": "2026-12-13"
-     },
      {
       "result": "D",
-      "score": "2-2",
-      "home": true,
-      "opponent": "Fenerbahçe SK",
-      "date": "2026-12-05"
-     },
-     {
-      "result": "W",
-      "score": "5-1",
+      "score": "1-1",
       "home": false,
-      "opponent": "Eyupspor",
-      "date": "2026-11-29"
+      "opponent": "Bologna",
+      "date": "2026-12-15"
      },
      {
       "result": "W",
-      "score": "4-2",
-      "home": true,
-      "opponent": "Corum FK",
-      "date": "2026-11-23"
-     },
-     {
-      "result": "W",
-      "score": "2-1",
+      "score": "1-0",
       "home": false,
-      "opponent": "Goztepe",
-      "date": "2026-11-07"
-     }
-    ]
-   },
-   "away_team": {
-    "id": 14693,
-    "name": "Erzurumspor FK",
-    "position": 13,
-    "played": 15,
-    "points": 15.0,
-    "record": "4V 3E 8D",
-    "goals_for": 12,
-    "goals_against": 24,
-    "last5": "LDLLL",
-    "recent": [
-     {
-      "result": "L",
-      "score": "0-1",
-      "home": true,
-      "opponent": "Kasimpasa",
+      "opponent": "Cesena",
       "date": "2026-12-12"
      },
      {
       "result": "D",
       "score": "2-2",
       "home": true,
-      "opponent": "Kocaelispor",
+      "opponent": "Cremonese",
+      "date": "2026-12-09"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": false,
+      "opponent": "Hellas Verona",
       "date": "2026-12-06"
      },
      {
-      "result": "L",
-      "score": "0-3",
-      "home": false,
-      "opponent": "Fenerbahçe SK",
-      "date": "2026-11-29"
-     },
+      "result": "W",
+      "score": "3-0",
+      "home": true,
+      "opponent": "Benevento",
+      "date": "2026-11-28"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 9799,
+    "name": "Virtus Entella",
+    "position": 18,
+    "played": 17,
+    "points": 14.0,
+    "record": "3V 5E 9D",
+    "goals_for": 15,
+    "goals_against": 23,
+    "last5": "LLDLW",
+    "recent": [
      {
       "result": "L",
       "score": "0-1",
       "home": true,
-      "opponent": "Goztepe",
-      "date": "2026-11-22"
+      "opponent": "Arezzo",
+      "date": "2026-12-13"
+     },
+     {
+      "result": "L",
+      "score": "1-3",
+      "home": false,
+      "opponent": "Catanzaro",
+      "date": "2026-12-09"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Empoli",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": false,
+      "opponent": "Ascoli",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": true,
+      "opponent": "Hellas Verona",
+      "date": "2026-11-24"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-20T13:15:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  },
+  {
+   "id": 4741583,
+   "s365_competition_id": 61,
+   "competition_name": "Scottish Premiership",
+   "start_time": "2026-12-20T12:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 761,
+    "name": "Aberdeen"
+   },
+   "away": {
+    "id": 754,
+    "name": "Celtic"
+   },
+   "home_score": 0.0,
+   "away_score": 3.0,
+   "model": {
+    "lambda_home": 1.14,
+    "lambda_away": 2.13,
+    "expected_goals": 3.27,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.1956,
+     "DRAW": 0.2041,
+     "AWAY": 0.6003,
+     "1X": 0.3997,
+     "X2": 0.8044,
+     "12": 0.7959,
+     "OVER25": 0.6334,
+     "UNDER25": 0.3666,
+     "BTTS_YES": 0.5983,
+     "BTTS_NO": 0.4017
+    }
+   },
+   "pick": {
+    "selection": "AWAY",
+    "family": "1x2",
+    "label": "Vitória do Celtic",
+    "model_prob": 0.6003,
+    "trend_alignment": 1.0,
+    "confidence": 67,
+    "eligible": true,
+    "odd": 1.43,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "X2",
+     "family": "double_chance",
+     "label": "Dupla chance: Celtic ou empate (X2)",
+     "model_prob": 0.8044,
+     "trend_alignment": 1.0,
+     "confidence": 67,
+     "eligible": true,
+     "odd": 1.14
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.6334,
+     "trend_alignment": 0.322,
+     "confidence": 29,
+     "eligible": true,
+     "odd": 2.1
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.5983,
+     "trend_alignment": 0.322,
+     "confidence": 24,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "HOME",
+     "family": "1x2",
+     "label": "Vitória do Aberdeen",
+     "model_prob": 0.1956,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 6.0
+    }
+   ],
+   "trends": [
+    {
+     "label": "Venceu 5 dos últimos 6",
+     "strength": 0.667,
+     "favors": "AWAY",
+     "team": "Celtic",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Mais de 2.5 gols em 5 dos últimos 6",
+     "strength": 0.483,
+     "favors": "OVER",
+     "team": "Celtic",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "over"
+    },
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "AWAY",
+     "team": "Aberdeen",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "3 vitórias seguidas",
+     "strength": 0.5,
+     "favors": "AWAY",
+     "team": "Celtic",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "win_streak"
+    },
+    {
+     "label": "2ª melhor defesa da liga (0.9 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "AWAY",
+     "team": "Celtic",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "2º melhor ataque da liga (2.4 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "AWAY",
+     "team": "Celtic",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Aberdeen é 10º · Celtic é 2º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Celtic está 8 posições à frente",
+     "strength": 0.571,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Venceu 5 dos últimos 6",
+     "strength": 0.667,
+     "favors": "AWAY",
+     "team": "Celtic",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "AWAY",
+     "team": "Aberdeen",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "3 vitórias seguidas",
+     "strength": 0.5,
+     "favors": "AWAY",
+     "team": "Celtic",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "win_streak"
+    },
+    {
+     "label": "2ª melhor defesa da liga (0.9 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "AWAY",
+     "team": "Celtic",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "2º melhor ataque da liga (2.4 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "AWAY",
+     "team": "Celtic",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Celtic está 8 posições à frente",
+     "strength": 0.571,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 67,
+   "league": {
+    "key": "scotland",
+    "name": "Scottish Premiership",
+    "country": "Escócia"
+   },
+   "home_team": {
+    "id": 761,
+    "name": "Aberdeen",
+    "position": 10,
+    "played": 18,
+    "points": 18.0,
+    "record": "5V 3E 10D",
+    "goals_for": 22,
+    "goals_against": 29,
+    "last5": "DLLWL",
+    "recent": [
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": false,
+      "opponent": "Falkirk",
+      "date": "2026-12-12"
      },
      {
       "result": "L",
       "score": "1-2",
+      "home": true,
+      "opponent": "Dundee United",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "L",
+      "score": "1-4",
       "home": false,
-      "opponent": "Rizespor",
-      "date": "2026-11-08"
+      "opponent": "Hearts",
+      "date": "2026-12-02"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Dundee",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "L",
+      "score": "2-3",
+      "home": false,
+      "opponent": "Rangers",
+      "date": "2026-11-24"
      }
     ]
    },
-   "kickoff_local": "2026-12-19T10:00:00-03:00",
+   "away_team": {
+    "id": 754,
+    "name": "Celtic",
+    "position": 2,
+    "played": 17,
+    "points": 40.0,
+    "record": "13V 1E 3D",
+    "goals_for": 41,
+    "goals_against": 16,
+    "last5": "WWWLW",
+    "recent": [
+     {
+      "result": "W",
+      "score": "3-2",
+      "home": false,
+      "opponent": "Omonia Nicosia",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "W",
+      "score": "5-1",
+      "home": true,
+      "opponent": "St. Johnstone",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "W",
+      "score": "3-1",
+      "home": false,
+      "opponent": "Dundee",
+      "date": "2026-12-02"
+     },
+     {
+      "result": "L",
+      "score": "1-3",
+      "home": false,
+      "opponent": "Hearts",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "W",
+      "score": "4-1",
+      "home": true,
+      "opponent": "St. Mirren",
+      "date": "2026-11-21"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-20T09:00:00-03:00",
    "has_odds": true,
    "odds_bookmaker": "365Scores",
    "is_cup": false,
-   "result": "miss",
+   "result": "hit",
    "clear": true
   },
   {
-   "id": 4741946,
-   "s365_competition_id": 7,
-   "competition_name": "Premier League",
-   "start_time": "2026-12-19T15:00:00+00:00",
+   "id": 4766859,
+   "s365_competition_id": 81,
+   "competition_name": "1. Lig",
+   "start_time": "2026-12-20T13:00:00+00:00",
    "status_group": 2,
    "round": "Round",
    "home": {
-    "id": 36,
-    "name": "Leeds United"
+    "id": 72152,
+    "name": "Igdir Fk"
    },
    "away": {
-    "id": 120,
-    "name": "Fulham"
+    "id": 28461,
+    "name": "Van Spor FK"
    },
-   "home_score": 3.0,
+   "home_score": 2.0,
    "away_score": 0.0,
    "model": {
-    "lambda_home": 1.73,
-    "lambda_away": 0.69,
-    "expected_goals": 2.42,
+    "lambda_home": 1.75,
+    "lambda_away": 0.94,
+    "expected_goals": 2.69,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.6235,
-     "DRAW": 0.2317,
-     "AWAY": 0.1448,
-     "1X": 0.8552,
-     "X2": 0.3765,
-     "12": 0.7683,
-     "OVER25": 0.4343,
-     "UNDER25": 0.5657,
-     "BTTS_YES": 0.4093,
-     "BTTS_NO": 0.5907
+     "HOME": 0.563,
+     "DRAW": 0.2352,
+     "AWAY": 0.2018,
+     "1X": 0.7982,
+     "X2": 0.437,
+     "12": 0.7648,
+     "OVER25": 0.5035,
+     "UNDER25": 0.4965,
+     "BTTS_YES": 0.5038,
+     "BTTS_NO": 0.4962
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
-    "label": "Vitória do Leeds United",
-    "model_prob": 0.6235,
+    "label": "Vitória do Igdir Fk",
+    "model_prob": 0.563,
     "trend_alignment": 1.0,
-    "confidence": 74,
+    "confidence": 67,
     "eligible": true,
-    "odd": 1.81,
+    "odd": 1.66,
     "low_conviction": false
    },
    "alt_markets": [
     {
      "selection": "1X",
      "family": "double_chance",
-     "label": "Dupla chance: Leeds United ou empate (1X)",
-     "model_prob": 0.8552,
+     "label": "Dupla chance: Igdir Fk ou empate (1X)",
+     "model_prob": 0.7982,
      "trend_alignment": 1.0,
-     "confidence": 74,
+     "confidence": 67,
      "eligible": true,
-     "odd": 1.23
+     "odd": 1.18
     },
     {
-     "selection": "BTTS_NO",
+     "selection": "BTTS_YES",
      "family": "btts",
-     "label": "Ambos marcam: não",
-     "model_prob": 0.5907,
-     "trend_alignment": 0.0,
-     "confidence": 12,
+     "label": "Ambos os times marcam",
+     "model_prob": 0.5038,
+     "trend_alignment": 0.287,
+     "confidence": 11,
      "eligible": false,
      "odd": null
     },
@@ -1031,38 +1076,38 @@
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.4343,
+     "model_prob": 0.5035,
      "trend_alignment": 0.287,
      "confidence": 10,
      "eligible": false,
-     "odd": 2.0
+     "odd": 1.86
     },
     {
-     "selection": "BTTS_YES",
-     "family": "btts",
-     "label": "Ambos os times marcam",
-     "model_prob": 0.4093,
-     "trend_alignment": 0.287,
-     "confidence": 10,
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Van Spor FK",
+     "model_prob": 0.2018,
+     "trend_alignment": 0.0,
+     "confidence": 0,
      "eligible": false,
-     "odd": null
+     "odd": 5.04
     }
    ],
    "trends": [
     {
-     "label": "Não venceu nenhum dos últimos 5",
-     "strength": 0.55,
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
      "favors": "HOME",
-     "team": "Fulham",
+     "team": "Van Spor FK",
      "side": "AWAY",
      "group": "geral",
-     "kind": "winless"
+     "kind": "losses"
     },
     {
      "label": "Ambos marcaram em 4 dos últimos 5",
      "strength": 0.43,
      "favors": "BTTS_YES",
-     "team": "Fulham",
+     "team": "Van Spor FK",
      "side": "AWAY",
      "group": "geral",
      "kind": "btts"
@@ -1071,31 +1116,22 @@
      "label": "Invicto em 4 dos últimos 5",
      "strength": 0.48,
      "favors": "HOME",
-     "team": "Leeds United",
+     "team": "Igdir Fk",
      "side": "HOME",
      "group": "geral",
      "kind": "unbeaten"
     },
     {
-     "label": "3ª melhor defesa da liga (0.8 sofridos/jogo)",
+     "label": "2ª melhor defesa da liga (0.9 sofridos/jogo)",
      "strength": 0.36,
      "favors": "HOME",
-     "team": "Leeds United",
+     "team": "Igdir Fk",
      "side": "HOME",
      "group": "temporada",
      "kind": "def_rank"
     },
     {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
-     "favors": "HOME",
-     "team": "Fulham",
-     "side": "AWAY",
-     "group": "sequencia",
-     "kind": "winless_streak"
-    },
-    {
-     "label": "Leeds United é 7º · Fulham é 16º",
+     "label": "Igdir Fk é 4º · Van Spor FK é 14º",
      "strength": 0.0,
      "favors": null,
      "team": null,
@@ -1104,8 +1140,8 @@
      "kind": "positions"
     },
     {
-     "label": "Leeds United está 9 posições à frente",
-     "strength": 0.643,
+     "label": "Igdir Fk está 10 posições à frente",
+     "strength": 0.714,
      "favors": "HOME",
      "team": null,
      "side": null,
@@ -1115,44 +1151,35 @@
    ],
    "aligned_trends": [
     {
-     "label": "Não venceu nenhum dos últimos 5",
-     "strength": 0.55,
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
      "favors": "HOME",
-     "team": "Fulham",
+     "team": "Van Spor FK",
      "side": "AWAY",
      "group": "geral",
-     "kind": "winless"
+     "kind": "losses"
     },
     {
      "label": "Invicto em 4 dos últimos 5",
      "strength": 0.48,
      "favors": "HOME",
-     "team": "Leeds United",
+     "team": "Igdir Fk",
      "side": "HOME",
      "group": "geral",
      "kind": "unbeaten"
     },
     {
-     "label": "3ª melhor defesa da liga (0.8 sofridos/jogo)",
+     "label": "2ª melhor defesa da liga (0.9 sofridos/jogo)",
      "strength": 0.36,
      "favors": "HOME",
-     "team": "Leeds United",
+     "team": "Igdir Fk",
      "side": "HOME",
      "group": "temporada",
      "kind": "def_rank"
     },
     {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
-     "favors": "HOME",
-     "team": "Fulham",
-     "side": "AWAY",
-     "group": "sequencia",
-     "kind": "winless_streak"
-    },
-    {
-     "label": "Leeds United está 9 posições à frente",
-     "strength": 0.643,
+     "label": "Igdir Fk está 10 posições à frente",
+     "strength": 0.714,
      "favors": "HOME",
      "team": null,
      "side": null,
@@ -1160,109 +1187,109 @@
      "kind": "table_gap"
     }
    ],
-   "confidence": 74,
+   "confidence": 67,
    "league": {
-    "key": "epl",
-    "name": "Premier League",
-    "country": "Inglaterra"
+    "key": "turkey2",
+    "name": "1. Lig",
+    "country": "Turquia"
    },
    "home_team": {
-    "id": 36,
-    "name": "Leeds United",
-    "position": 7,
-    "played": 15,
-    "points": 24.0,
-    "record": "6V 6E 3D",
-    "goals_for": 19,
-    "goals_against": 12,
-    "last5": "DWLWW",
+    "id": 72152,
+    "name": "Igdir Fk",
+    "position": 4,
+    "played": 18,
+    "points": 35.0,
+    "record": "10V 5E 3D",
+    "goals_for": 24,
+    "goals_against": 17,
+    "last5": "WWLDD",
     "recent": [
-     {
-      "result": "D",
-      "score": "0-0",
-      "home": false,
-      "opponent": "Liverpool",
-      "date": "2026-12-12"
-     },
      {
       "result": "W",
       "score": "2-1",
-      "home": true,
-      "opponent": "Ipswich",
-      "date": "2026-12-05"
-     },
-     {
-      "result": "L",
-      "score": "0-2",
       "home": false,
-      "opponent": "Manchester City",
-      "date": "2026-12-02"
-     },
-     {
-      "result": "W",
-      "score": "3-0",
-      "home": true,
-      "opponent": "Coventry",
-      "date": "2026-11-28"
-     },
-     {
-      "result": "W",
-      "score": "4-1",
-      "home": false,
-      "opponent": "Chelsea",
-      "date": "2026-11-21"
-     }
-    ]
-   },
-   "away_team": {
-    "id": 120,
-    "name": "Fulham",
-    "position": 16,
-    "played": 15,
-    "points": 13.0,
-    "record": "2V 7E 6D",
-    "goals_for": 15,
-    "goals_against": 20,
-    "last5": "LDDLD",
-    "recent": [
-     {
-      "result": "L",
-      "score": "0-2",
-      "home": true,
-      "opponent": "Brentford",
+      "opponent": "Bodrumspor",
       "date": "2026-12-12"
      },
      {
-      "result": "D",
-      "score": "2-2",
-      "home": false,
-      "opponent": "Everton",
-      "date": "2026-12-06"
-     },
-     {
-      "result": "D",
-      "score": "1-1",
-      "home": false,
-      "opponent": "Tottenham",
-      "date": "2026-12-03"
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Sivasspor",
+      "date": "2026-12-07"
      },
      {
       "result": "L",
-      "score": "1-2",
-      "home": true,
-      "opponent": "Bournemouth",
+      "score": "0-3",
+      "home": false,
+      "opponent": "Pendikspor",
       "date": "2026-11-29"
      },
      {
       "result": "D",
+      "score": "2-2",
+      "home": true,
+      "opponent": "Ümraniyespor",
+      "date": "2026-11-20"
+     },
+     {
+      "result": "D",
       "score": "1-1",
       "home": false,
-      "opponent": "Manchester City",
-      "date": "2026-11-21"
+      "opponent": "Sariyer",
+      "date": "2026-11-06"
      }
     ]
    },
-   "kickoff_local": "2026-12-19T12:00:00-03:00",
+   "away_team": {
+    "id": 28461,
+    "name": "Van Spor FK",
+    "position": 14,
+    "played": 18,
+    "points": 19.0,
+    "record": "5V 4E 9D",
+    "goals_for": 20,
+    "goals_against": 31,
+    "last5": "LLDLW",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": true,
+      "opponent": "Erokspor",
+      "date": "2026-12-14"
+     },
+     {
+      "result": "L",
+      "score": "1-3",
+      "home": false,
+      "opponent": "Fatih Karagümrük",
+      "date": "2026-12-07"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Bursaspor",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": false,
+      "opponent": "Bodrumspor",
+      "date": "2026-11-23"
+     },
+     {
+      "result": "W",
+      "score": "3-1",
+      "home": true,
+      "opponent": "Sivasspor",
+      "date": "2026-11-07"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-20T10:00:00-03:00",
    "has_odds": true,
    "odds_bookmaker": "365Scores",
    "is_cup": false,
@@ -1270,150 +1297,114 @@
    "clear": true
   },
   {
-   "id": 4757576,
-   "s365_competition_id": 26,
-   "competition_name": "Bundesliga 2",
-   "start_time": "2026-12-19T12:00:00+00:00",
+   "id": 4748358,
+   "s365_competition_id": 136,
+   "competition_name": "Liga 1",
+   "start_time": "2026-12-20T15:00:00+00:00",
    "status_group": 2,
    "round": "Round",
    "home": {
-    "id": 336,
-    "name": "Karlsruher"
+    "id": 2056,
+    "name": "UTA Arad"
    },
    "away": {
-    "id": 396,
-    "name": "Dynamo Dresden"
+    "id": 2057,
+    "name": "Universitatea Cluj"
    },
-   "home_score": 3.0,
-   "away_score": 4.0,
+   "home_score": -1.0,
+   "away_score": -1.0,
    "model": {
-    "lambda_home": 1.03,
-    "lambda_away": 1.99,
-    "expected_goals": 3.03,
+    "lambda_home": 1.09,
+    "lambda_away": 1.81,
+    "expected_goals": 2.89,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.1902,
-     "DRAW": 0.2132,
-     "AWAY": 0.5966,
-     "1X": 0.4034,
-     "X2": 0.8098,
-     "12": 0.7868,
-     "OVER25": 0.5823,
-     "UNDER25": 0.4177,
-     "BTTS_YES": 0.5559,
-     "BTTS_NO": 0.4441
+     "HOME": 0.2268,
+     "DRAW": 0.2307,
+     "AWAY": 0.5424,
+     "1X": 0.4576,
+     "X2": 0.7732,
+     "12": 0.7693,
+     "OVER25": 0.5522,
+     "UNDER25": 0.4478,
+     "BTTS_YES": 0.5535,
+     "BTTS_NO": 0.4465
     }
    },
    "pick": {
     "selection": "X2",
     "family": "double_chance",
-    "label": "Dupla chance: Dynamo Dresden ou empate (X2)",
-    "model_prob": 0.8098,
-    "trend_alignment": 1.0,
-    "confidence": 68,
+    "label": "Dupla chance: Universitatea Cluj ou empate (X2)",
+    "model_prob": 0.7732,
+    "trend_alignment": 0.953,
+    "confidence": 62,
     "eligible": true,
-    "odd": 1.49,
+    "odd": 1.5,
     "low_conviction": false
    },
    "alt_markets": [
     {
      "selection": "AWAY",
      "family": "1x2",
-     "label": "Vitória do Dynamo Dresden",
-     "model_prob": 0.5966,
-     "trend_alignment": 1.0,
-     "confidence": 60,
+     "label": "Vitória do Universitatea Cluj",
+     "model_prob": 0.5424,
+     "trend_alignment": 0.953,
+     "confidence": 53,
      "eligible": true,
-     "odd": 2.33
+     "odd": 2.5
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.5823,
-     "trend_alignment": 0.549,
-     "confidence": 30,
+     "model_prob": 0.5522,
+     "trend_alignment": 0.0,
+     "confidence": 7,
      "eligible": false,
-     "odd": 1.58
+     "odd": 1.84
     },
     {
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.5559,
-     "trend_alignment": 0.549,
-     "confidence": 26,
+     "model_prob": 0.5535,
+     "trend_alignment": 0.0,
+     "confidence": 7,
      "eligible": false,
      "odd": null
     },
     {
      "selection": "HOME",
      "family": "1x2",
-     "label": "Vitória do Karlsruher",
-     "model_prob": 0.1902,
+     "label": "Vitória do UTA Arad",
+     "model_prob": 0.2268,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 2.6
+     "odd": 2.5
     }
    ],
    "trends": [
     {
-     "label": "Perdeu 4 dos últimos 5",
-     "strength": 0.61,
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
      "favors": "AWAY",
-     "team": "Karlsruher",
+     "team": "UTA Arad",
      "side": "HOME",
      "group": "geral",
      "kind": "losses"
     },
     {
-     "label": "Não marcou em 3 dos últimos 5",
-     "strength": 0.38,
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
      "favors": "AWAY",
-     "team": "Karlsruher",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "no_score"
-    },
-    {
-     "label": "Invicto em 5 dos últimos 6",
-     "strength": 0.492,
-     "favors": "AWAY",
-     "team": "Dynamo Dresden",
+     "team": "Universitatea Cluj",
      "side": "AWAY",
      "group": "geral",
      "kind": "unbeaten"
     },
     {
-     "label": "Mais de 2.5 gols em 5 dos últimos 6",
-     "strength": 0.483,
-     "favors": "OVER",
-     "team": "Dynamo Dresden",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "over"
-    },
-    {
-     "label": "Pior defesa da liga (2.2 sofridos/jogo)",
-     "strength": 0.34,
-     "favors": "OVER",
-     "team": "Karlsruher",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "def_bottom"
-    },
-    {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
-     "favors": "AWAY",
-     "team": "Karlsruher",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "winless_streak"
-    },
-    {
-     "label": "Karlsruher é 18º · Dynamo Dresden é 8º",
+     "label": "UTA Arad é 10º · Universitatea Cluj é 4º",
      "strength": 0.0,
      "favors": null,
      "team": null,
@@ -1422,8 +1413,8 @@
      "kind": "positions"
     },
     {
-     "label": "Dynamo Dresden está 10 posições à frente",
-     "strength": 0.714,
+     "label": "Universitatea Cluj está 6 posições à frente",
+     "strength": 0.429,
      "favors": "AWAY",
      "team": null,
      "side": null,
@@ -1433,44 +1424,26 @@
    ],
    "aligned_trends": [
     {
-     "label": "Perdeu 4 dos últimos 5",
-     "strength": 0.61,
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
      "favors": "AWAY",
-     "team": "Karlsruher",
+     "team": "UTA Arad",
      "side": "HOME",
      "group": "geral",
      "kind": "losses"
     },
     {
-     "label": "Não marcou em 3 dos últimos 5",
-     "strength": 0.38,
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
      "favors": "AWAY",
-     "team": "Karlsruher",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "no_score"
-    },
-    {
-     "label": "Invicto em 5 dos últimos 6",
-     "strength": 0.492,
-     "favors": "AWAY",
-     "team": "Dynamo Dresden",
+     "team": "Universitatea Cluj",
      "side": "AWAY",
      "group": "geral",
      "kind": "unbeaten"
     },
     {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
-     "favors": "AWAY",
-     "team": "Karlsruher",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "winless_streak"
-    },
-    {
-     "label": "Dynamo Dresden está 10 posições à frente",
-     "strength": 0.714,
+     "label": "Universitatea Cluj está 6 posições à frente",
+     "strength": 0.429,
      "favors": "AWAY",
      "team": null,
      "side": null,
@@ -1478,113 +1451,113 @@
      "kind": "table_gap"
     }
    ],
-   "confidence": 68,
+   "confidence": 62,
    "league": {
-    "key": "bundesliga2",
-    "name": "2. Bundesliga",
-    "country": "Alemanha"
+    "key": "romania",
+    "name": "Liga 1",
+    "country": "Romênia"
    },
    "home_team": {
-    "id": 336,
-    "name": "Karlsruher",
-    "position": 18,
-    "played": 15,
-    "points": 12.0,
-    "record": "3V 3E 9D",
-    "goals_for": 17,
-    "goals_against": 33,
-    "last5": "LLLDL",
+    "id": 2056,
+    "name": "UTA Arad",
+    "position": 10,
+    "played": 19,
+    "points": 22.0,
+    "record": "6V 4E 9D",
+    "goals_for": 21,
+    "goals_against": 29,
+    "last5": "DWLLL",
     "recent": [
      {
-      "result": "L",
-      "score": "2-4",
+      "result": "D",
+      "score": "2-2",
       "home": false,
-      "opponent": "Eintracht Braunschweig",
-      "date": "2026-12-12"
+      "opponent": "Rapid Bucuresti",
+      "date": "2026-12-13"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "FC Voluntari",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": false,
+      "opponent": "Otelul Galati",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "L",
+      "score": "2-6",
+      "home": true,
+      "opponent": "CS Universitatea Craiova",
+      "date": "2026-11-22"
      },
      {
       "result": "L",
       "score": "0-1",
       "home": true,
-      "opponent": "Holstein Kiel",
-      "date": "2026-12-05"
-     },
-     {
-      "result": "L",
-      "score": "0-4",
-      "home": false,
-      "opponent": "Hertha Berlin",
-      "date": "2026-11-28"
-     },
-     {
-      "result": "D",
-      "score": "0-0",
-      "home": true,
-      "opponent": "Osnabrück",
-      "date": "2026-11-22"
-     },
-     {
-      "result": "L",
-      "score": "2-3",
-      "home": false,
-      "opponent": "VfL Bochum",
-      "date": "2026-11-08"
+      "opponent": "Petrolul Ploiesti",
+      "date": "2026-11-06"
      }
     ]
    },
    "away_team": {
-    "id": 396,
-    "name": "Dynamo Dresden",
-    "position": 8,
-    "played": 15,
-    "points": 19.0,
-    "record": "5V 4E 6D",
-    "goals_for": 22,
-    "goals_against": 23,
-    "last5": "WDLWD",
+    "id": 2057,
+    "name": "Universitatea Cluj",
+    "position": 4,
+    "played": 19,
+    "points": 35.0,
+    "record": "11V 2E 6D",
+    "goals_for": 35,
+    "goals_against": 24,
+    "last5": "WWLWD",
     "recent": [
      {
       "result": "W",
-      "score": "3-0",
+      "score": "2-0",
       "home": true,
-      "opponent": "Energie Cottbus",
-      "date": "2026-12-12"
+      "opponent": "CFR Cluj",
+      "date": "2026-12-11"
+     },
+     {
+      "result": "W",
+      "score": "4-1",
+      "home": false,
+      "opponent": "FC Botosani",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": true,
+      "opponent": "Sepsi",
+      "date": "2026-11-27"
+     },
+     {
+      "result": "W",
+      "score": "3-2",
+      "home": false,
+      "opponent": "Farul Constanta",
+      "date": "2026-11-20"
      },
      {
       "result": "D",
       "score": "0-0",
       "home": false,
-      "opponent": "Arminia Bielefeld",
-      "date": "2026-12-04"
-     },
-     {
-      "result": "L",
-      "score": "1-2",
-      "home": false,
-      "opponent": "Stuttgart",
-      "date": "2026-12-01"
-     },
-     {
-      "result": "W",
-      "score": "2-1",
-      "home": true,
-      "opponent": "St. Pauli",
-      "date": "2026-11-28"
-     },
-     {
-      "result": "D",
-      "score": "2-2",
-      "home": false,
-      "opponent": "FC Kaiserslautern",
-      "date": "2026-11-22"
+      "opponent": "Csíkszereda Miercurea Ciuc",
+      "date": "2026-11-07"
      }
     ]
    },
-   "kickoff_local": "2026-12-19T09:00:00-03:00",
+   "kickoff_local": "2026-12-20T12:00:00-03:00",
    "has_odds": true,
    "odds_bookmaker": "365Scores",
    "is_cup": false,
-   "result": "hit",
+   "result": "pending",
    "clear": true
   }
  ]

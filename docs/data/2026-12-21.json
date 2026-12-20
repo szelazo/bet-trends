@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generated_at": "2026-12-19T19:48:39.026486-03:00",
+ "generated_at": "2026-12-20T13:02:23.409078-03:00",
  "version": "0.1.0",
  "count": 3,
  "clear_count": 1,
@@ -49,7 +49,7 @@
     "trend_alignment": 1.0,
     "confidence": 83,
     "eligible": true,
-    "odd": 1.11,
+    "odd": 1.08,
     "low_conviction": false
    },
    "alt_markets": [
@@ -61,7 +61,7 @@
      "trend_alignment": 1.0,
      "confidence": 83,
      "eligible": true,
-     "odd": 1.02
+     "odd": 1.01
     },
     {
      "selection": "OVER25",
@@ -419,27 +419,27 @@
     "expected_goals": 3.12,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.7545,
-     "DRAW": 0.1572,
+     "HOME": 0.7544,
+     "DRAW": 0.1573,
      "AWAY": 0.0883,
      "1X": 0.9117,
-     "X2": 0.2455,
-     "12": 0.8428,
-     "OVER25": 0.6028,
-     "UNDER25": 0.3972,
-     "BTTS_YES": 0.4581,
-     "BTTS_NO": 0.5419
+     "X2": 0.2456,
+     "12": 0.8427,
+     "OVER25": 0.6025,
+     "UNDER25": 0.3975,
+     "BTTS_YES": 0.4579,
+     "BTTS_NO": 0.5421
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do CS Universitatea Craiova",
-    "model_prob": 0.7545,
+    "model_prob": 0.7544,
     "trend_alignment": 1.0,
     "confidence": 82,
     "eligible": true,
-    "odd": 1.32,
+    "odd": 1.26,
     "low_conviction": false
    },
    "alt_markets": [
@@ -451,23 +451,23 @@
      "trend_alignment": 1.0,
      "confidence": 82,
      "eligible": true,
-     "odd": 1.08
+     "odd": 1.06
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.6028,
+     "model_prob": 0.6025,
      "trend_alignment": 0.291,
-     "confidence": 24,
+     "confidence": 23,
      "eligible": true,
-     "odd": 1.8
+     "odd": 1.76
     },
     {
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.4581,
+     "model_prob": 0.4579,
      "trend_alignment": 0.291,
      "confidence": 10,
      "eligible": false,
@@ -477,7 +477,7 @@
      "selection": "BTTS_NO",
      "family": "btts",
      "label": "Ambos marcam: não",
-     "model_prob": 0.5419,
+     "model_prob": 0.5421,
      "trend_alignment": 0.0,
      "confidence": 5,
      "eligible": false,
@@ -725,27 +725,27 @@
    "away_score": -1.0,
    "model": {
     "lambda_home": 0.88,
-    "lambda_away": 2.01,
-    "expected_goals": 2.89,
+    "lambda_away": 2.0,
+    "expected_goals": 2.88,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.1569,
-     "DRAW": 0.2074,
-     "AWAY": 0.6356,
-     "1X": 0.3644,
-     "X2": 0.8431,
-     "12": 0.7926,
-     "OVER25": 0.5506,
-     "UNDER25": 0.4494,
-     "BTTS_YES": 0.5066,
-     "BTTS_NO": 0.4934
+     "HOME": 0.1575,
+     "DRAW": 0.2078,
+     "AWAY": 0.6347,
+     "1X": 0.3653,
+     "X2": 0.8425,
+     "12": 0.7922,
+     "OVER25": 0.5502,
+     "UNDER25": 0.4498,
+     "BTTS_YES": 0.5068,
+     "BTTS_NO": 0.4932
     }
    },
    "pick": {
     "selection": "AWAY",
     "family": "1x2",
     "label": "Vitória do Benfica",
-    "model_prob": 0.6356,
+    "model_prob": 0.6347,
     "trend_alignment": 1.0,
     "confidence": 73,
     "eligible": true,
@@ -757,7 +757,7 @@
      "selection": "X2",
      "family": "double_chance",
      "label": "Dupla chance: Benfica ou empate (X2)",
-     "model_prob": 0.8431,
+     "model_prob": 0.8425,
      "trend_alignment": 1.0,
      "confidence": 73,
      "eligible": true,
@@ -767,7 +767,7 @@
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.5506,
+     "model_prob": 0.5502,
      "trend_alignment": 0.549,
      "confidence": 26,
      "eligible": false,
@@ -777,7 +777,7 @@
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.5066,
+     "model_prob": 0.5068,
      "trend_alignment": 0.549,
      "confidence": 20,
      "eligible": false,
@@ -787,7 +787,7 @@
      "selection": "HOME",
      "family": "1x2",
      "label": "Vitória do Rio Ave",
-     "model_prob": 0.1569,
+     "model_prob": 0.1575,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,

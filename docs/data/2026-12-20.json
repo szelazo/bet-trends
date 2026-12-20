@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-19T19:48:38.277019-03:00",
+ "generated_at": "2026-12-20T13:02:22.568777-03:00",
  "version": "0.1.0",
  "count": 5,
  "clear_count": 5,
@@ -361,31 +361,31 @@
    "away_score": -1.0,
    "model": {
     "lambda_home": 2.41,
-    "lambda_away": 0.76,
-    "expected_goals": 3.17,
+    "lambda_away": 0.77,
+    "expected_goals": 3.18,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.7376,
-     "DRAW": 0.1627,
-     "AWAY": 0.0997,
-     "1X": 0.9003,
-     "X2": 0.2624,
-     "12": 0.8373,
-     "OVER25": 0.6145,
-     "UNDER25": 0.3855,
-     "BTTS_YES": 0.4866,
-     "BTTS_NO": 0.5134
+     "HOME": 0.7378,
+     "DRAW": 0.1626,
+     "AWAY": 0.0996,
+     "1X": 0.9004,
+     "X2": 0.2622,
+     "12": 0.8374,
+     "OVER25": 0.6149,
+     "UNDER25": 0.3851,
+     "BTTS_YES": 0.4868,
+     "BTTS_NO": 0.5132
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do Palermo",
-    "model_prob": 0.7376,
+    "model_prob": 0.7378,
     "trend_alignment": 1.0,
     "confidence": 80,
     "eligible": true,
-    "odd": 1.4,
+    "odd": 1.32,
     "low_conviction": false
    },
    "alt_markets": [
@@ -393,27 +393,27 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: Palermo ou empate (1X)",
-     "model_prob": 0.9003,
+     "model_prob": 0.9004,
      "trend_alignment": 1.0,
      "confidence": 80,
      "eligible": true,
-     "odd": 1.09
+     "odd": 1.08
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.6145,
+     "model_prob": 0.6149,
      "trend_alignment": 0.467,
      "confidence": 31,
      "eligible": true,
-     "odd": 1.73
+     "odd": 1.7
     },
     {
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.4866,
+     "model_prob": 0.4868,
      "trend_alignment": 0.467,
      "confidence": 16,
      "eligible": false,
@@ -423,7 +423,7 @@
      "selection": "BTTS_NO",
      "family": "btts",
      "label": "Ambos marcam: não",
-     "model_prob": 0.5134,
+     "model_prob": 0.5132,
      "trend_alignment": 0.0,
      "confidence": 2,
      "eligible": false,
@@ -693,8 +693,8 @@
     "id": 754,
     "name": "Celtic"
    },
-   "home_score": -1.0,
-   "away_score": -1.0,
+   "home_score": 0.0,
+   "away_score": 3.0,
    "model": {
     "lambda_home": 1.14,
     "lambda_away": 2.13,
@@ -1002,7 +1002,7 @@
    "has_odds": true,
    "odds_bookmaker": "365Scores",
    "is_cup": false,
-   "result": "pending",
+   "result": "hit",
    "clear": true
   },
   {
@@ -1020,8 +1020,8 @@
     "id": 28461,
     "name": "Van Spor FK"
    },
-   "home_score": -1.0,
-   "away_score": -1.0,
+   "home_score": 2.0,
+   "away_score": 0.0,
    "model": {
     "lambda_home": 1.75,
     "lambda_away": 0.94,
@@ -1293,7 +1293,7 @@
    "has_odds": true,
    "odds_bookmaker": "365Scores",
    "is_cup": false,
-   "result": "pending",
+   "result": "hit",
    "clear": true
   },
   {
