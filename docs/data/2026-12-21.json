@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generated_at": "2026-12-20T13:02:23.409078-03:00",
+ "generated_at": "2026-12-20T20:05:54.842990-03:00",
  "version": "0.1.0",
  "count": 3,
  "clear_count": 1,
@@ -414,32 +414,32 @@
    "home_score": -1.0,
    "away_score": -1.0,
    "model": {
-    "lambda_home": 2.42,
+    "lambda_home": 2.43,
     "lambda_away": 0.7,
-    "expected_goals": 3.12,
+    "expected_goals": 3.13,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.7544,
-     "DRAW": 0.1573,
-     "AWAY": 0.0883,
-     "1X": 0.9117,
-     "X2": 0.2456,
-     "12": 0.8427,
-     "OVER25": 0.6025,
-     "UNDER25": 0.3975,
-     "BTTS_YES": 0.4579,
-     "BTTS_NO": 0.5421
+     "HOME": 0.7549,
+     "DRAW": 0.1569,
+     "AWAY": 0.0882,
+     "1X": 0.9118,
+     "X2": 0.2451,
+     "12": 0.8431,
+     "OVER25": 0.604,
+     "UNDER25": 0.396,
+     "BTTS_YES": 0.4589,
+     "BTTS_NO": 0.5411
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do CS Universitatea Craiova",
-    "model_prob": 0.7544,
+    "model_prob": 0.7549,
     "trend_alignment": 1.0,
     "confidence": 82,
     "eligible": true,
-    "odd": 1.26,
+    "odd": 1.24,
     "low_conviction": false
    },
    "alt_markets": [
@@ -447,27 +447,27 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: CS Universitatea Craiova ou empate (1X)",
-     "model_prob": 0.9117,
+     "model_prob": 0.9118,
      "trend_alignment": 1.0,
      "confidence": 82,
      "eligible": true,
-     "odd": 1.06
+     "odd": 1.05
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.6025,
+     "model_prob": 0.604,
      "trend_alignment": 0.291,
-     "confidence": 23,
+     "confidence": 24,
      "eligible": true,
-     "odd": 1.76
+     "odd": 1.73
     },
     {
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.4579,
+     "model_prob": 0.4589,
      "trend_alignment": 0.291,
      "confidence": 10,
      "eligible": false,
@@ -477,7 +477,7 @@
      "selection": "BTTS_NO",
      "family": "btts",
      "label": "Ambos marcam: não",
-     "model_prob": 0.5421,
+     "model_prob": 0.5411,
      "trend_alignment": 0.0,
      "confidence": 5,
      "eligible": false,
@@ -531,7 +531,7 @@
      "kind": "few_losses"
     },
     {
-     "label": "CS Universitatea Craiova é 1º · Otelul Galati é 12º",
+     "label": "CS Universitatea Craiova é 2º · Otelul Galati é 12º",
      "strength": 0.0,
      "favors": null,
      "team": null,
@@ -540,8 +540,8 @@
      "kind": "positions"
     },
     {
-     "label": "CS Universitatea Craiova está 11 posições à frente",
-     "strength": 0.786,
+     "label": "CS Universitatea Craiova está 10 posições à frente",
+     "strength": 0.714,
      "favors": "HOME",
      "team": null,
      "side": null,
@@ -587,8 +587,8 @@
      "kind": "few_losses"
     },
     {
-     "label": "CS Universitatea Craiova está 11 posições à frente",
-     "strength": 0.786,
+     "label": "CS Universitatea Craiova está 10 posições à frente",
+     "strength": 0.714,
      "favors": "HOME",
      "team": null,
      "side": null,
@@ -605,7 +605,7 @@
    "home_team": {
     "id": 2048,
     "name": "CS Universitatea Craiova",
-    "position": 1,
+    "position": 2,
     "played": 18,
     "points": 42.0,
     "record": "13V 3E 2D",
@@ -729,14 +729,14 @@
     "expected_goals": 2.88,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.1575,
-     "DRAW": 0.2078,
-     "AWAY": 0.6347,
-     "1X": 0.3653,
-     "X2": 0.8425,
-     "12": 0.7922,
-     "OVER25": 0.5502,
-     "UNDER25": 0.4498,
+     "HOME": 0.1576,
+     "DRAW": 0.2079,
+     "AWAY": 0.6345,
+     "1X": 0.3655,
+     "X2": 0.8424,
+     "12": 0.7921,
+     "OVER25": 0.5501,
+     "UNDER25": 0.4499,
      "BTTS_YES": 0.5068,
      "BTTS_NO": 0.4932
     }
@@ -745,7 +745,7 @@
     "selection": "AWAY",
     "family": "1x2",
     "label": "Vitória do Benfica",
-    "model_prob": 0.6347,
+    "model_prob": 0.6345,
     "trend_alignment": 1.0,
     "confidence": 73,
     "eligible": true,
@@ -757,7 +757,7 @@
      "selection": "X2",
      "family": "double_chance",
      "label": "Dupla chance: Benfica ou empate (X2)",
-     "model_prob": 0.8425,
+     "model_prob": 0.8424,
      "trend_alignment": 1.0,
      "confidence": 73,
      "eligible": true,
@@ -767,11 +767,11 @@
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.5502,
+     "model_prob": 0.5501,
      "trend_alignment": 0.549,
      "confidence": 26,
      "eligible": false,
-     "odd": 1.65
+     "odd": 1.71
     },
     {
      "selection": "BTTS_YES",
@@ -787,7 +787,7 @@
      "selection": "HOME",
      "family": "1x2",
      "label": "Vitória do Rio Ave",
-     "model_prob": 0.1575,
+     "model_prob": 0.1576,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
