@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-21T22:58:36.504327-03:00",
+ "generated_at": "2026-12-22T14:54:59.231887-03:00",
  "version": "0.1.0",
  "count": 3,
  "clear_count": 1,
@@ -49,7 +49,7 @@
     "trend_alignment": 1.0,
     "confidence": 85,
     "eligible": true,
-    "odd": 1.15,
+    "odd": 1.18,
     "low_conviction": false
    },
    "alt_markets": [
@@ -61,7 +61,7 @@
      "trend_alignment": 1.0,
      "confidence": 85,
      "eligible": true,
-     "odd": 1.03
+     "odd": 1.04
     },
     {
      "selection": "OVER25",
@@ -71,7 +71,7 @@
      "trend_alignment": 0.0,
      "confidence": 20,
      "eligible": true,
-     "odd": 1.83
+     "odd": 1.8
     },
     {
      "selection": "BTTS_NO",
@@ -91,7 +91,7 @@
      "trend_alignment": 0.278,
      "confidence": 10,
      "eligible": false,
-     "odd": 1.83
+     "odd": 1.91
     }
    ],
    "trends": [
@@ -338,27 +338,27 @@
     "expected_goals": 2.64,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.5847,
-     "DRAW": 0.2321,
-     "AWAY": 0.1831,
-     "1X": 0.8169,
-     "X2": 0.4153,
-     "12": 0.7679,
-     "OVER25": 0.4911,
-     "UNDER25": 0.5089,
-     "BTTS_YES": 0.4827,
-     "BTTS_NO": 0.5173
+     "HOME": 0.5853,
+     "DRAW": 0.2317,
+     "AWAY": 0.183,
+     "1X": 0.817,
+     "X2": 0.4147,
+     "12": 0.7683,
+     "OVER25": 0.4926,
+     "UNDER25": 0.5074,
+     "BTTS_YES": 0.4837,
+     "BTTS_NO": 0.5163
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do National Bank Of Egypt",
-    "model_prob": 0.5847,
+    "model_prob": 0.5853,
     "trend_alignment": 1.0,
     "confidence": 69,
     "eligible": true,
-    "odd": 1.74,
+    "odd": 1.69,
     "low_conviction": false
    },
    "alt_markets": [
@@ -366,17 +366,17 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: National Bank Of Egypt ou empate (1X)",
-     "model_prob": 0.8169,
+     "model_prob": 0.817,
      "trend_alignment": 1.0,
      "confidence": 69,
      "eligible": true,
-     "odd": 1.2
+     "odd": 1.17
     },
     {
      "selection": "BTTS_NO",
      "family": "btts",
      "label": "Ambos marcam: não",
-     "model_prob": 0.5173,
+     "model_prob": 0.5163,
      "trend_alignment": 0.313,
      "confidence": 13,
      "eligible": false,
@@ -386,21 +386,21 @@
      "selection": "UNDER25",
      "family": "over_under",
      "label": "Menos de 2.5 gols",
-     "model_prob": 0.5089,
+     "model_prob": 0.5074,
      "trend_alignment": 0.313,
      "confidence": 12,
      "eligible": false,
-     "odd": 1.74
+     "odd": 1.63
     },
     {
      "selection": "AWAY",
      "family": "1x2",
      "label": "Vitória do El Qanah FC",
-     "model_prob": 0.1831,
+     "model_prob": 0.183,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 4.47
+     "odd": 4.96
     }
    ],
    "trends": [
@@ -441,7 +441,7 @@
      "kind": "winless_streak"
     },
     {
-     "label": "National Bank Of Egypt é 9º · El Qanah FC é 16º",
+     "label": "National Bank Of Egypt é 10º · El Qanah FC é 17º",
      "strength": 0.0,
      "favors": null,
      "team": null,
@@ -506,7 +506,7 @@
    "home_team": {
     "id": 50527,
     "name": "National Bank Of Egypt",
-    "position": 9,
+    "position": 10,
     "played": 11,
     "points": 15.0,
     "record": "4V 3E 4D",
@@ -554,7 +554,7 @@
    "away_team": {
     "id": 12252,
     "name": "El Qanah FC",
-    "position": 16,
+    "position": 17,
     "played": 11,
     "points": 9.0,
     "record": "1V 6E 4D",
@@ -622,8 +622,8 @@
     "id": 8300,
     "name": "ENPPI"
    },
-   "home_score": -1.0,
-   "away_score": -1.0,
+   "home_score": 1.0,
+   "away_score": 2.0,
    "model": {
     "lambda_home": 1.05,
     "lambda_away": 1.53,
@@ -904,7 +904,7 @@
    "has_odds": true,
    "odds_bookmaker": "365Scores",
    "is_cup": false,
-   "result": "pending",
+   "result": "hit",
    "clear": false,
    "below_bar": true
   }

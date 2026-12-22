@@ -1,85 +1,85 @@
 {
- "date": "2026-12-21",
- "generated_at": "2026-12-21T22:58:35.780711-03:00",
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T14:54:59.231887-03:00",
  "version": "0.1.0",
  "count": 3,
  "clear_count": 1,
- "day_total": 10,
+ "day_total": 7,
  "games": [
   {
-   "id": 4876161,
-   "s365_competition_id": 649,
-   "competition_name": "Saudi League",
-   "start_time": "2026-12-21T14:45:00+00:00",
+   "id": 4757240,
+   "s365_competition_id": 73,
+   "competition_name": "Liga Portugal",
+   "start_time": "2026-12-22T20:45:00+00:00",
    "status_group": 2,
    "round": "Round",
    "home": {
-    "id": 12135,
-    "name": "Al Riyadh SC"
+    "id": 890,
+    "name": "Sporting CP"
    },
    "away": {
-    "id": 5457,
-    "name": "Al Hilal Riyadh"
+    "id": 909,
+    "name": "Estoril"
    },
-   "home_score": 0.0,
-   "away_score": 4.0,
+   "home_score": -1.0,
+   "away_score": -1.0,
    "model": {
-    "lambda_home": 0.84,
-    "lambda_away": 2.83,
-    "expected_goals": 3.67,
+    "lambda_home": 2.71,
+    "lambda_away": 0.66,
+    "expected_goals": 3.38,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.0836,
-     "DRAW": 0.1336,
-     "AWAY": 0.7828,
-     "1X": 0.2172,
-     "X2": 0.9164,
-     "12": 0.8664,
-     "OVER25": 0.7087,
-     "UNDER25": 0.2913,
-     "BTTS_YES": 0.5352,
-     "BTTS_NO": 0.4648
+     "HOME": 0.8039,
+     "DRAW": 0.1297,
+     "AWAY": 0.0664,
+     "1X": 0.9336,
+     "X2": 0.1961,
+     "12": 0.8703,
+     "OVER25": 0.6552,
+     "UNDER25": 0.3448,
+     "BTTS_YES": 0.4525,
+     "BTTS_NO": 0.5475
     }
    },
    "pick": {
-    "selection": "AWAY",
+    "selection": "HOME",
     "family": "1x2",
-    "label": "Vitória do Al Hilal Riyadh",
-    "model_prob": 0.7828,
+    "label": "Vitória do Sporting CP",
+    "model_prob": 0.8039,
     "trend_alignment": 1.0,
-    "confidence": 83,
+    "confidence": 85,
     "eligible": true,
-    "odd": 1.08,
+    "odd": 1.18,
     "low_conviction": false
    },
    "alt_markets": [
     {
-     "selection": "X2",
+     "selection": "1X",
      "family": "double_chance",
-     "label": "Dupla chance: Al Hilal Riyadh ou empate (X2)",
-     "model_prob": 0.9164,
+     "label": "Dupla chance: Sporting CP ou empate (1X)",
+     "model_prob": 0.9336,
      "trend_alignment": 1.0,
-     "confidence": 83,
+     "confidence": 85,
      "eligible": true,
-     "odd": 1.01
+     "odd": 1.04
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.7087,
+     "model_prob": 0.6552,
      "trend_alignment": 0.0,
-     "confidence": 27,
+     "confidence": 20,
      "eligible": true,
-     "odd": 1.78
+     "odd": 1.8
     },
     {
-     "selection": "BTTS_YES",
+     "selection": "BTTS_NO",
      "family": "btts",
-     "label": "Ambos os times marcam",
-     "model_prob": 0.5352,
-     "trend_alignment": 0.0,
-     "confidence": 5,
+     "label": "Ambos marcam: não",
+     "model_prob": 0.5475,
+     "trend_alignment": 0.278,
+     "confidence": 16,
      "eligible": false,
      "odd": null
     },
@@ -87,973 +87,820 @@
      "selection": "UNDER25",
      "family": "over_under",
      "label": "Menos de 2.5 gols",
-     "model_prob": 0.2913,
-     "trend_alignment": 0.056,
-     "confidence": 2,
+     "model_prob": 0.3448,
+     "trend_alignment": 0.278,
+     "confidence": 10,
      "eligible": false,
-     "odd": 1.89
+     "odd": 1.91
     }
    ],
    "trends": [
     {
-     "label": "Venceu 4 dos últimos 5",
-     "strength": 0.65,
-     "favors": "AWAY",
-     "team": "Al Hilal Riyadh",
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "HOME",
+     "team": "Estoril",
      "side": "AWAY",
      "group": "geral",
-     "kind": "wins"
+     "kind": "losses"
     },
     {
-     "label": "Não sofreu gol em 3 dos últimos 5",
-     "strength": 0.39,
+     "label": "Invicto em 5 dos últimos 6",
+     "strength": 0.492,
+     "favors": "HOME",
+     "team": "Sporting CP",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Não sofreu gol em 4 dos últimos 6",
+     "strength": 0.417,
      "favors": "UNDER",
-     "team": "Al Hilal Riyadh",
-     "side": "AWAY",
+     "team": "Sporting CP",
+     "side": "HOME",
      "group": "geral",
      "kind": "clean_sheets"
     },
     {
-     "label": "Perdeu 4 dos últimos 5",
-     "strength": 0.61,
-     "favors": "AWAY",
-     "team": "Al Riyadh SC",
+     "label": "Só 2 derrota(s) em 14 jogos no campeonato",
+     "strength": 0.34,
+     "favors": "HOME",
+     "team": "Sporting CP",
      "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "3º melhor ataque da liga (2.2 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "HOME",
+     "team": "Sporting CP",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Sporting CP é 3º · Estoril é 18º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Sporting CP está 15 posições à frente",
+     "strength": 0.8,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "HOME",
+     "team": "Estoril",
+     "side": "AWAY",
      "group": "geral",
      "kind": "losses"
     },
     {
-     "label": "Não marcou em 4 dos últimos 5",
-     "strength": 0.44,
-     "favors": "AWAY",
-     "team": "Al Riyadh SC",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "no_score"
-    },
-    {
-     "label": "Melhor defesa da liga (0.8 sofridos/jogo)",
-     "strength": 0.5,
-     "favors": "AWAY",
-     "team": "Al Hilal Riyadh",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "def_rank"
-    },
-    {
-     "label": "Melhor ataque da liga (2.7 marcados/jogo)",
-     "strength": 0.44,
-     "favors": "AWAY",
-     "team": "Al Hilal Riyadh",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "atk_rank"
-    },
-    {
-     "label": "Só 1 derrota(s) em 15 jogos no campeonato",
-     "strength": 0.42,
-     "favors": "AWAY",
-     "team": "Al Hilal Riyadh",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "few_losses"
-    },
-    {
-     "label": "Pior defesa da liga (2.3 sofridos/jogo)",
-     "strength": 0.34,
-     "favors": "OVER",
-     "team": "Al Riyadh SC",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "def_bottom"
-    },
-    {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
-     "favors": "AWAY",
-     "team": "Al Riyadh SC",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "winless_streak"
-    },
-    {
-     "label": "Invicto há 5+ jogos",
-     "strength": 0.333,
-     "favors": "AWAY",
-     "team": "Al Hilal Riyadh",
-     "side": "AWAY",
-     "group": "sequencia",
-     "kind": "unbeaten_streak"
-    },
-    {
-     "label": "Al Riyadh SC é 15º · Al Hilal Riyadh é 1º",
-     "strength": 0.0,
-     "favors": null,
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "positions"
-    },
-    {
-     "label": "Al Hilal Riyadh está 14 posições à frente",
-     "strength": 0.8,
-     "favors": "AWAY",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "aligned_trends": [
-    {
-     "label": "Venceu 4 dos últimos 5",
-     "strength": 0.65,
-     "favors": "AWAY",
-     "team": "Al Hilal Riyadh",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "wins"
-    },
-    {
-     "label": "Perdeu 4 dos últimos 5",
-     "strength": 0.61,
-     "favors": "AWAY",
-     "team": "Al Riyadh SC",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Não marcou em 4 dos últimos 5",
-     "strength": 0.44,
-     "favors": "AWAY",
-     "team": "Al Riyadh SC",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "no_score"
-    },
-    {
-     "label": "Melhor defesa da liga (0.8 sofridos/jogo)",
-     "strength": 0.5,
-     "favors": "AWAY",
-     "team": "Al Hilal Riyadh",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "def_rank"
-    },
-    {
-     "label": "Melhor ataque da liga (2.7 marcados/jogo)",
-     "strength": 0.44,
-     "favors": "AWAY",
-     "team": "Al Hilal Riyadh",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "atk_rank"
-    },
-    {
-     "label": "Só 1 derrota(s) em 15 jogos no campeonato",
-     "strength": 0.42,
-     "favors": "AWAY",
-     "team": "Al Hilal Riyadh",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "few_losses"
-    },
-    {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
-     "favors": "AWAY",
-     "team": "Al Riyadh SC",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "winless_streak"
-    },
-    {
-     "label": "Invicto há 5+ jogos",
-     "strength": 0.333,
-     "favors": "AWAY",
-     "team": "Al Hilal Riyadh",
-     "side": "AWAY",
-     "group": "sequencia",
-     "kind": "unbeaten_streak"
-    },
-    {
-     "label": "Al Hilal Riyadh está 14 posições à frente",
-     "strength": 0.8,
-     "favors": "AWAY",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "confidence": 83,
-   "league": {
-    "key": "saudi",
-    "name": "Saudi Pro League",
-    "country": "Arábia Saudita"
-   },
-   "home_team": {
-    "id": 12135,
-    "name": "Al Riyadh SC",
-    "position": 15,
-    "played": 15,
-    "points": 13.0,
-    "record": "3V 4E 8D",
-    "goals_for": 13,
-    "goals_against": 34,
-    "last5": "LDLLL",
-    "recent": [
-     {
-      "result": "L",
-      "score": "0-2",
-      "home": true,
-      "opponent": "Ittihad Jeddah",
-      "date": "2026-12-17"
-     },
-     {
-      "result": "D",
-      "score": "0-0",
-      "home": false,
-      "opponent": "Abha Club",
-      "date": "2026-12-10"
-     },
-     {
-      "result": "L",
-      "score": "2-6",
-      "home": true,
-      "opponent": "Al Hazm",
-      "date": "2026-12-05"
-     },
-     {
-      "result": "L",
-      "score": "0-1",
-      "home": false,
-      "opponent": "Al Fateh",
-      "date": "2026-11-26"
-     },
-     {
-      "result": "L",
-      "score": "0-6",
-      "home": true,
-      "opponent": "Qadisiya",
-      "date": "2026-10-29"
-     }
-    ]
-   },
-   "away_team": {
-    "id": 5457,
-    "name": "Al Hilal Riyadh",
-    "position": 1,
-    "played": 15,
-    "points": 40.0,
-    "record": "13V 1E 1D",
-    "goals_for": 41,
-    "goals_against": 12,
-    "last5": "WDWWW",
-    "recent": [
-     {
-      "result": "W",
-      "score": "1-0",
-      "home": true,
-      "opponent": "Abha Club",
-      "date": "2026-12-17"
-     },
-     {
-      "result": "D",
-      "score": "2-2",
-      "home": false,
-      "opponent": "Al-Kholood",
-      "date": "2026-12-11"
-     },
-     {
-      "result": "W",
-      "score": "3-0",
-      "home": true,
-      "opponent": "Diriyah",
-      "date": "2026-12-03"
-     },
-     {
-      "result": "W",
-      "score": "3-1",
-      "home": false,
-      "opponent": "Al Ettifaq",
-      "date": "2026-11-28"
-     },
-     {
-      "result": "W",
-      "score": "2-0",
-      "home": true,
-      "opponent": "Al Fateh",
-      "date": "2026-10-31"
-     }
-    ]
-   },
-   "kickoff_local": "2026-12-21T11:45:00-03:00",
-   "has_odds": true,
-   "odds_bookmaker": "365Scores",
-   "is_cup": false,
-   "result": "hit",
-   "clear": true
-  },
-  {
-   "id": 4748354,
-   "s365_competition_id": 136,
-   "competition_name": "Liga 1",
-   "start_time": "2026-12-21T18:00:00+00:00",
-   "status_group": 2,
-   "round": "Round",
-   "home": {
-    "id": 2048,
-    "name": "CS Universitatea Craiova"
-   },
-   "away": {
-    "id": 2047,
-    "name": "Otelul Galati"
-   },
-   "home_score": 6.0,
-   "away_score": 0.0,
-   "model": {
-    "lambda_home": 2.43,
-    "lambda_away": 0.7,
-    "expected_goals": 3.13,
-    "sample_factor": 1.0,
-    "probs": {
-     "HOME": 0.7549,
-     "DRAW": 0.1569,
-     "AWAY": 0.0882,
-     "1X": 0.9118,
-     "X2": 0.2451,
-     "12": 0.8431,
-     "OVER25": 0.604,
-     "UNDER25": 0.396,
-     "BTTS_YES": 0.4589,
-     "BTTS_NO": 0.5411
-    }
-   },
-   "pick": {
-    "selection": "HOME",
-    "family": "1x2",
-    "label": "Vitória do CS Universitatea Craiova",
-    "model_prob": 0.7549,
-    "trend_alignment": 1.0,
-    "confidence": 82,
-    "eligible": true,
-    "odd": 1.24,
-    "low_conviction": false
-   },
-   "alt_markets": [
-    {
-     "selection": "1X",
-     "family": "double_chance",
-     "label": "Dupla chance: CS Universitatea Craiova ou empate (1X)",
-     "model_prob": 0.9118,
-     "trend_alignment": 1.0,
-     "confidence": 82,
-     "eligible": true,
-     "odd": 1.05
-    },
-    {
-     "selection": "OVER25",
-     "family": "over_under",
-     "label": "Mais de 2.5 gols",
-     "model_prob": 0.604,
-     "trend_alignment": 0.291,
-     "confidence": 24,
-     "eligible": true,
-     "odd": 1.73
-    },
-    {
-     "selection": "BTTS_YES",
-     "family": "btts",
-     "label": "Ambos os times marcam",
-     "model_prob": 0.4589,
-     "trend_alignment": 0.291,
-     "confidence": 10,
-     "eligible": false,
-     "odd": null
-    },
-    {
-     "selection": "BTTS_NO",
-     "family": "btts",
-     "label": "Ambos marcam: não",
-     "model_prob": 0.5411,
-     "trend_alignment": 0.0,
-     "confidence": 5,
-     "eligible": false,
-     "odd": null
-    }
-   ],
-   "trends": [
-    {
-     "label": "Venceu 5 dos últimos 7",
-     "strength": 0.607,
+     "label": "Invicto em 5 dos últimos 6",
+     "strength": 0.492,
      "favors": "HOME",
-     "team": "CS Universitatea Craiova",
+     "team": "Sporting CP",
      "side": "HOME",
      "group": "geral",
-     "kind": "wins"
+     "kind": "unbeaten"
     },
     {
-     "label": "Mais de 2.5 gols em 5 dos últimos 7",
-     "strength": 0.436,
-     "favors": "OVER",
-     "team": "CS Universitatea Craiova",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "over"
-    },
-    {
-     "label": "Melhor defesa da liga (0.7 sofridos/jogo)",
-     "strength": 0.5,
-     "favors": "HOME",
-     "team": "CS Universitatea Craiova",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "def_rank"
-    },
-    {
-     "label": "Melhor ataque da liga (2.4 marcados/jogo)",
-     "strength": 0.44,
-     "favors": "HOME",
-     "team": "CS Universitatea Craiova",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "atk_rank"
-    },
-    {
-     "label": "Só 2 derrota(s) em 18 jogos no campeonato",
+     "label": "Só 2 derrota(s) em 14 jogos no campeonato",
      "strength": 0.34,
      "favors": "HOME",
-     "team": "CS Universitatea Craiova",
+     "team": "Sporting CP",
      "side": "HOME",
      "group": "temporada",
      "kind": "few_losses"
     },
     {
-     "label": "CS Universitatea Craiova é 2º · Otelul Galati é 12º",
-     "strength": 0.0,
-     "favors": null,
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "positions"
-    },
-    {
-     "label": "CS Universitatea Craiova está 10 posições à frente",
-     "strength": 0.714,
+     "label": "3º melhor ataque da liga (2.2 marcados/jogo)",
+     "strength": 0.32,
      "favors": "HOME",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "aligned_trends": [
-    {
-     "label": "Venceu 5 dos últimos 7",
-     "strength": 0.607,
-     "favors": "HOME",
-     "team": "CS Universitatea Craiova",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "wins"
-    },
-    {
-     "label": "Melhor defesa da liga (0.7 sofridos/jogo)",
-     "strength": 0.5,
-     "favors": "HOME",
-     "team": "CS Universitatea Craiova",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "def_rank"
-    },
-    {
-     "label": "Melhor ataque da liga (2.4 marcados/jogo)",
-     "strength": 0.44,
-     "favors": "HOME",
-     "team": "CS Universitatea Craiova",
+     "team": "Sporting CP",
      "side": "HOME",
      "group": "temporada",
      "kind": "atk_rank"
     },
     {
-     "label": "Só 2 derrota(s) em 18 jogos no campeonato",
-     "strength": 0.34,
-     "favors": "HOME",
-     "team": "CS Universitatea Craiova",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "few_losses"
-    },
-    {
-     "label": "CS Universitatea Craiova está 10 posições à frente",
-     "strength": 0.714,
-     "favors": "HOME",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "confidence": 82,
-   "league": {
-    "key": "romania",
-    "name": "Liga 1",
-    "country": "Romênia"
-   },
-   "home_team": {
-    "id": 2048,
-    "name": "CS Universitatea Craiova",
-    "position": 2,
-    "played": 18,
-    "points": 42.0,
-    "record": "13V 3E 2D",
-    "goals_for": 44,
-    "goals_against": 13,
-    "last5": "LWWWW",
-    "recent": [
-     {
-      "result": "L",
-      "score": "0-3",
-      "home": true,
-      "opponent": "FC Copenhagen",
-      "date": "2026-12-17"
-     },
-     {
-      "result": "W",
-      "score": "3-0",
-      "home": false,
-      "opponent": "Kairat Almaty",
-      "date": "2026-12-10"
-     },
-     {
-      "result": "W",
-      "score": "1-0",
-      "home": false,
-      "opponent": "Petrolul Ploiesti",
-      "date": "2026-12-06"
-     },
-     {
-      "result": "W",
-      "score": "3-1",
-      "home": true,
-      "opponent": "Dinamo Bucuresti",
-      "date": "2026-11-30"
-     },
-     {
-      "result": "W",
-      "score": "6-2",
-      "home": false,
-      "opponent": "UTA Arad",
-      "date": "2026-11-22"
-     }
-    ]
-   },
-   "away_team": {
-    "id": 2047,
-    "name": "Otelul Galati",
-    "position": 12,
-    "played": 19,
-    "points": 19.0,
-    "record": "4V 7E 8D",
-    "goals_for": 21,
-    "goals_against": 29,
-    "last5": "WLWLD",
-    "recent": [
-     {
-      "result": "W",
-      "score": "1-0",
-      "home": true,
-      "opponent": "Petrolul Ploiesti",
-      "date": "2026-12-14"
-     },
-     {
-      "result": "L",
-      "score": "0-3",
-      "home": false,
-      "opponent": "Dinamo Bucuresti",
-      "date": "2026-12-07"
-     },
-     {
-      "result": "W",
-      "score": "1-0",
-      "home": true,
-      "opponent": "UTA Arad",
-      "date": "2026-11-29"
-     },
-     {
-      "result": "L",
-      "score": "2-3",
-      "home": false,
-      "opponent": "CFR Cluj",
-      "date": "2026-11-21"
-     },
-     {
-      "result": "D",
-      "score": "1-1",
-      "home": false,
-      "opponent": "FC Botosani",
-      "date": "2026-11-09"
-     }
-    ]
-   },
-   "kickoff_local": "2026-12-21T15:00:00-03:00",
-   "has_odds": true,
-   "odds_bookmaker": "365Scores",
-   "is_cup": false,
-   "result": "hit",
-   "clear": false,
-   "below_bar": true
-  },
-  {
-   "id": 4757238,
-   "s365_competition_id": 73,
-   "competition_name": "Liga Portugal",
-   "start_time": "2026-12-21T18:45:00+00:00",
-   "status_group": 2,
-   "round": "Round",
-   "home": {
-    "id": 904,
-    "name": "Rio Ave"
-   },
-   "away": {
-    "id": 888,
-    "name": "Benfica"
-   },
-   "home_score": 2.0,
-   "away_score": 5.0,
-   "model": {
-    "lambda_home": 0.88,
-    "lambda_away": 2.0,
-    "expected_goals": 2.88,
-    "sample_factor": 1.0,
-    "probs": {
-     "HOME": 0.1576,
-     "DRAW": 0.2079,
-     "AWAY": 0.6345,
-     "1X": 0.3655,
-     "X2": 0.8424,
-     "12": 0.7921,
-     "OVER25": 0.5501,
-     "UNDER25": 0.4499,
-     "BTTS_YES": 0.5068,
-     "BTTS_NO": 0.4932
-    }
-   },
-   "pick": {
-    "selection": "AWAY",
-    "family": "1x2",
-    "label": "Vitória do Benfica",
-    "model_prob": 0.6345,
-    "trend_alignment": 1.0,
-    "confidence": 73,
-    "eligible": true,
-    "odd": 1.11,
-    "low_conviction": false
-   },
-   "alt_markets": [
-    {
-     "selection": "X2",
-     "family": "double_chance",
-     "label": "Dupla chance: Benfica ou empate (X2)",
-     "model_prob": 0.8424,
-     "trend_alignment": 1.0,
-     "confidence": 73,
-     "eligible": true,
-     "odd": 1.01
-    },
-    {
-     "selection": "OVER25",
-     "family": "over_under",
-     "label": "Mais de 2.5 gols",
-     "model_prob": 0.5501,
-     "trend_alignment": 0.549,
-     "confidence": 26,
-     "eligible": false,
-     "odd": 1.71
-    },
-    {
-     "selection": "BTTS_YES",
-     "family": "btts",
-     "label": "Ambos os times marcam",
-     "model_prob": 0.5068,
-     "trend_alignment": 0.549,
-     "confidence": 20,
-     "eligible": false,
-     "odd": null
-    },
-    {
-     "selection": "HOME",
-     "family": "1x2",
-     "label": "Vitória do Rio Ave",
-     "model_prob": 0.1576,
-     "trend_alignment": 0.0,
-     "confidence": 0,
-     "eligible": false,
-     "odd": 19.0
-    }
-   ],
-   "trends": [
-    {
-     "label": "6 vitórias seguidas",
-     "strength": 1.0,
-     "favors": "AWAY",
-     "team": "Benfica",
-     "side": "AWAY",
-     "group": "sequencia",
-     "kind": "win_streak"
-    },
-    {
-     "label": "Venceu 6 dos últimos 6",
-     "strength": 0.75,
-     "favors": "AWAY",
-     "team": "Benfica",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "wins"
-    },
-    {
-     "label": "Mais de 2.5 gols em 5 dos últimos 6",
-     "strength": 0.483,
-     "favors": "OVER",
-     "team": "Benfica",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "over"
-    },
-    {
-     "label": "Só venceu 1 dos últimos 5",
-     "strength": 0.48,
-     "favors": "AWAY",
-     "team": "Rio Ave",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "winless"
-    },
-    {
-     "label": "Melhor ataque da liga (2.9 marcados/jogo)",
-     "strength": 0.44,
-     "favors": "AWAY",
-     "team": "Benfica",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "atk_rank"
-    },
-    {
-     "label": "Só 1 derrota(s) em 14 jogos no campeonato",
-     "strength": 0.42,
-     "favors": "AWAY",
-     "team": "Benfica",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "few_losses"
-    },
-    {
-     "label": "2ª melhor defesa da liga (0.9 sofridos/jogo)",
-     "strength": 0.36,
-     "favors": "AWAY",
-     "team": "Benfica",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "def_rank"
-    },
-    {
-     "label": "Pior defesa da liga (1.9 sofridos/jogo)",
-     "strength": 0.34,
-     "favors": "OVER",
-     "team": "Rio Ave",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "def_bottom"
-    },
-    {
-     "label": "Rio Ave é 15º · Benfica é 2º",
-     "strength": 0.0,
-     "favors": null,
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "positions"
-    },
-    {
-     "label": "Benfica está 13 posições à frente",
+     "label": "Sporting CP está 15 posições à frente",
      "strength": 0.8,
-     "favors": "AWAY",
+     "favors": "HOME",
      "team": null,
      "side": null,
      "group": "confronto",
      "kind": "table_gap"
     }
    ],
-   "aligned_trends": [
-    {
-     "label": "6 vitórias seguidas",
-     "strength": 1.0,
-     "favors": "AWAY",
-     "team": "Benfica",
-     "side": "AWAY",
-     "group": "sequencia",
-     "kind": "win_streak"
-    },
-    {
-     "label": "Venceu 6 dos últimos 6",
-     "strength": 0.75,
-     "favors": "AWAY",
-     "team": "Benfica",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "wins"
-    },
-    {
-     "label": "Só venceu 1 dos últimos 5",
-     "strength": 0.48,
-     "favors": "AWAY",
-     "team": "Rio Ave",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "winless"
-    },
-    {
-     "label": "Melhor ataque da liga (2.9 marcados/jogo)",
-     "strength": 0.44,
-     "favors": "AWAY",
-     "team": "Benfica",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "atk_rank"
-    },
-    {
-     "label": "Só 1 derrota(s) em 14 jogos no campeonato",
-     "strength": 0.42,
-     "favors": "AWAY",
-     "team": "Benfica",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "few_losses"
-    },
-    {
-     "label": "2ª melhor defesa da liga (0.9 sofridos/jogo)",
-     "strength": 0.36,
-     "favors": "AWAY",
-     "team": "Benfica",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "def_rank"
-    },
-    {
-     "label": "Benfica está 13 posições à frente",
-     "strength": 0.8,
-     "favors": "AWAY",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "confidence": 73,
+   "confidence": 85,
    "league": {
     "key": "liga_pt",
     "name": "Liga Portugal",
     "country": "Portugal"
    },
    "home_team": {
-    "id": 904,
-    "name": "Rio Ave",
-    "position": 15,
+    "id": 890,
+    "name": "Sporting CP",
+    "position": 3,
     "played": 14,
-    "points": 12.0,
-    "record": "3V 3E 8D",
-    "goals_for": 13,
-    "goals_against": 27,
-    "last5": "WDDLL",
+    "points": 30.0,
+    "record": "9V 3E 2D",
+    "goals_for": 31,
+    "goals_against": 15,
+    "last5": "WDWLW",
     "recent": [
      {
       "result": "W",
-      "score": "2-1",
+      "score": "4-0",
       "home": false,
-      "opponent": "Maritimo",
+      "opponent": "Gil Vicente FC",
       "date": "2026-12-12"
-     },
-     {
-      "result": "D",
-      "score": "2-2",
-      "home": true,
-      "opponent": "Casa Pia AC",
-      "date": "2026-12-06"
      },
      {
       "result": "D",
       "score": "0-0",
       "home": false,
-      "opponent": "Arouca",
-      "date": "2026-11-28"
+      "opponent": "AS Roma",
+      "date": "2026-12-08"
+     },
+     {
+      "result": "W",
+      "score": "3-2",
+      "home": true,
+      "opponent": "Maritimo",
+      "date": "2026-12-04"
      },
      {
       "result": "L",
-      "score": "0-1",
+      "score": "0-2",
+      "home": false,
+      "opponent": "FC Porto",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
       "home": true,
-      "opponent": "SC Braga",
-      "date": "2026-11-08"
+      "opponent": "Moreirense",
+      "date": "2026-11-07"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 909,
+    "name": "Estoril",
+    "position": 18,
+    "played": 13,
+    "points": 6.0,
+    "record": "1V 3E 9D",
+    "goals_for": 8,
+    "goals_against": 23,
+    "last5": "WDLLL",
+    "recent": [
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Santa Clara",
+      "date": "2026-12-12"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": true,
+      "opponent": "Guimarães",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "L",
+      "score": "1-4",
+      "home": false,
+      "opponent": "Gil Vicente FC",
+      "date": "2026-11-29"
+     },
+     {
+      "result": "L",
+      "score": "0-4",
+      "home": false,
+      "opponent": "FC Porto",
+      "date": "2026-10-31"
+     },
+     {
+      "result": "L",
+      "score": "1-3",
+      "home": true,
+      "opponent": "Moreirense",
+      "date": "2026-10-25"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-22T17:45:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  },
+  {
+   "id": 4804817,
+   "s365_competition_id": 552,
+   "competition_name": "Premier League",
+   "start_time": "2026-12-22T18:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 50527,
+    "name": "National Bank Of Egypt"
+   },
+   "away": {
+    "id": 12252,
+    "name": "El Qanah FC"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.77,
+    "lambda_away": 0.87,
+    "expected_goals": 2.64,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.5853,
+     "DRAW": 0.2317,
+     "AWAY": 0.183,
+     "1X": 0.817,
+     "X2": 0.4147,
+     "12": 0.7683,
+     "OVER25": 0.4926,
+     "UNDER25": 0.5074,
+     "BTTS_YES": 0.4837,
+     "BTTS_NO": 0.5163
+    }
+   },
+   "pick": {
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do National Bank Of Egypt",
+    "model_prob": 0.5853,
+    "trend_alignment": 1.0,
+    "confidence": 69,
+    "eligible": true,
+    "odd": 1.69,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: National Bank Of Egypt ou empate (1X)",
+     "model_prob": 0.817,
+     "trend_alignment": 1.0,
+     "confidence": 69,
+     "eligible": true,
+     "odd": 1.17
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.5163,
+     "trend_alignment": 0.313,
+     "confidence": 13,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.5074,
+     "trend_alignment": 0.313,
+     "confidence": 12,
+     "eligible": false,
+     "odd": 1.63
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do El Qanah FC",
+     "model_prob": 0.183,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 4.96
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "HOME",
+     "team": "El Qanah FC",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "HOME",
+     "team": "National Bank Of Egypt",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Menos de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "UNDER",
+     "team": "National Bank Of Egypt",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "under"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "El Qanah FC",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "National Bank Of Egypt é 10º · El Qanah FC é 17º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "National Bank Of Egypt está 7 posições à frente",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "HOME",
+     "team": "El Qanah FC",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "HOME",
+     "team": "National Bank Of Egypt",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "El Qanah FC",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "National Bank Of Egypt está 7 posições à frente",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 69,
+   "league": {
+    "key": "egypt",
+    "name": "Premier League",
+    "country": "Egito"
+   },
+   "home_team": {
+    "id": 50527,
+    "name": "National Bank Of Egypt",
+    "position": 10,
+    "played": 11,
+    "points": 15.0,
+    "record": "4V 3E 4D",
+    "goals_for": 13,
+    "goals_against": 12,
+    "last5": "LWDDD",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": false,
+      "opponent": "Pyramids",
+      "date": "2026-12-14"
+     },
+     {
+      "result": "W",
+      "score": "3-0",
+      "home": true,
+      "opponent": "El Gounah",
+      "date": "2026-12-08"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Smouha",
+      "date": "2026-11-24"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Al Masry",
+      "date": "2026-10-28"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Wadi Degla",
+      "date": "2026-10-20"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 12252,
+    "name": "El Qanah FC",
+    "position": 17,
+    "played": 11,
+    "points": 9.0,
+    "record": "1V 6E 4D",
+    "goals_for": 11,
+    "goals_against": 16,
+    "last5": "LDLLD",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": true,
+      "opponent": "Al Ittehad",
+      "date": "2026-12-15"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": false,
+      "opponent": "Modern Sport FC",
+      "date": "2026-12-09"
      },
      {
       "result": "L",
       "score": "1-2",
       "home": false,
-      "opponent": "Viseu",
-      "date": "2026-11-01"
+      "opponent": "Al Mokawloon Al Arab",
+      "date": "2026-11-24"
+     },
+     {
+      "result": "L",
+      "score": "1-3",
+      "home": true,
+      "opponent": "ENPPI",
+      "date": "2026-10-30"
+     },
+     {
+      "result": "D",
+      "score": "3-3",
+      "home": false,
+      "opponent": "Al Ahly SC",
+      "date": "2026-10-21"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-22T15:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  },
+  {
+   "id": 4804814,
+   "s365_competition_id": 552,
+   "competition_name": "Premier League",
+   "start_time": "2026-12-22T15:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 12254,
+    "name": "Petrol Asyut"
+   },
+   "away": {
+    "id": 8300,
+    "name": "ENPPI"
+   },
+   "home_score": 1.0,
+   "away_score": 2.0,
+   "model": {
+    "lambda_home": 1.05,
+    "lambda_away": 1.53,
+    "expected_goals": 2.57,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.2607,
+     "DRAW": 0.2565,
+     "AWAY": 0.4828,
+     "1X": 0.5172,
+     "X2": 0.7393,
+     "12": 0.7435,
+     "OVER25": 0.4752,
+     "UNDER25": 0.5248,
+     "BTTS_YES": 0.5085,
+     "BTTS_NO": 0.4915
+    }
+   },
+   "pick": {
+    "selection": "X2",
+    "family": "double_chance",
+    "label": "Dupla chance: ENPPI ou empate (X2)",
+    "model_prob": 0.7393,
+    "trend_alignment": 1.0,
+    "confidence": 59,
+    "eligible": true,
+    "odd": 1.24,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do ENPPI",
+     "model_prob": 0.4828,
+     "trend_alignment": 1.0,
+     "confidence": 49,
+     "eligible": true,
+     "odd": 1.9
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.5248,
+     "trend_alignment": 0.109,
+     "confidence": 7,
+     "eligible": false,
+     "odd": 1.52
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.4915,
+     "trend_alignment": 0.109,
+     "confidence": 4,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.5085,
+     "trend_alignment": 0.0,
+     "confidence": 1,
+     "eligible": false,
+     "odd": null
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "AWAY",
+     "team": "Petrol Asyut",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Menos de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "UNDER",
+     "team": "Petrol Asyut",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "under"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "ENPPI",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Pior defesa da liga (1.6 sofridos/jogo)",
+     "strength": 0.34,
+     "favors": "OVER",
+     "team": "ENPPI",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_bottom"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "Petrol Asyut",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Petrol Asyut é 19º · ENPPI é 12º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "ENPPI está 7 posições à frente",
+     "strength": 0.5,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "AWAY",
+     "team": "Petrol Asyut",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "ENPPI",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "Petrol Asyut",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "ENPPI está 7 posições à frente",
+     "strength": 0.5,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 59,
+   "league": {
+    "key": "egypt",
+    "name": "Premier League",
+    "country": "Egito"
+   },
+   "home_team": {
+    "id": 12254,
+    "name": "Petrol Asyut",
+    "position": 19,
+    "played": 11,
+    "points": 6.0,
+    "record": "1V 3E 7D",
+    "goals_for": 5,
+    "goals_against": 16,
+    "last5": "LLLDL",
+    "recent": [
+     {
+      "result": "L",
+      "score": "1-4",
+      "home": false,
+      "opponent": "Al Ahly SC",
+      "date": "2026-12-14"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": true,
+      "opponent": "Zed FC",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": false,
+      "opponent": "Al Masry",
+      "date": "2026-11-24"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "El Gounah",
+      "date": "2026-10-30"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": true,
+      "opponent": "Zamalek SC",
+      "date": "2026-10-20"
      }
     ]
    },
    "away_team": {
-    "id": 888,
-    "name": "Benfica",
-    "position": 2,
-    "played": 14,
-    "points": 37.0,
-    "record": "12V 1E 1D",
-    "goals_for": 41,
-    "goals_against": 12,
-    "last5": "WWWWW",
+    "id": 8300,
+    "name": "ENPPI",
+    "position": 12,
+    "played": 11,
+    "points": 14.0,
+    "record": "4V 2E 5D",
+    "goals_for": 15,
+    "goals_against": 18,
+    "last5": "WDWWL",
     "recent": [
      {
       "result": "W",
-      "score": "3-2",
+      "score": "1-0",
       "home": true,
-      "opponent": "SC Braga",
-      "date": "2026-12-14"
+      "opponent": "El Geish",
+      "date": "2026-12-16"
      },
      {
-      "result": "W",
-      "score": "6-1",
-      "home": true,
-      "opponent": "OFI Crete",
-      "date": "2026-12-10"
-     },
-     {
-      "result": "W",
-      "score": "4-0",
+      "result": "D",
+      "score": "2-2",
       "home": false,
-      "opponent": "Nacional Madeira",
-      "date": "2026-12-05"
+      "opponent": "Al Ittehad",
+      "date": "2026-12-08"
      },
      {
       "result": "W",
-      "score": "4-0",
+      "score": "1-0",
       "home": true,
-      "opponent": "Famalicão",
-      "date": "2026-11-30"
+      "opponent": "Ceramica Cleopatra",
+      "date": "2026-11-25"
      },
      {
       "result": "W",
-      "score": "3-2",
+      "score": "3-1",
       "home": false,
-      "opponent": "Estrela da Amadora",
-      "date": "2026-11-08"
+      "opponent": "El Qanah FC",
+      "date": "2026-10-30"
+     },
+     {
+      "result": "L",
+      "score": "0-3",
+      "home": true,
+      "opponent": "Al Mokawloon Al Arab",
+      "date": "2026-10-19"
      }
     ]
    },
-   "kickoff_local": "2026-12-21T15:45:00-03:00",
+   "kickoff_local": "2026-12-22T12:00:00-03:00",
    "has_odds": true,
    "odds_bookmaker": "365Scores",
    "is_cup": false,
