@@ -1,11 +1,312 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-22T14:55:00.687139-03:00",
+ "generated_at": "2026-12-22T21:11:06.594481-03:00",
  "version": "0.1.0",
  "count": 3,
  "clear_count": 0,
  "day_total": 5,
  "games": [
+  {
+   "id": 4804822,
+   "s365_competition_id": 552,
+   "competition_name": "Premier League",
+   "start_time": "2026-12-24T18:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 8302,
+    "name": "Petrojet"
+   },
+   "away": {
+    "id": 50877,
+    "name": "Modern Sport FC"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.01,
+    "lambda_away": 1.55,
+    "expected_goals": 2.56,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.247,
+     "DRAW": 0.2547,
+     "AWAY": 0.4983,
+     "1X": 0.5017,
+     "X2": 0.753,
+     "12": 0.7453,
+     "OVER25": 0.472,
+     "UNDER25": 0.528,
+     "BTTS_YES": 0.5013,
+     "BTTS_NO": 0.4987
+    }
+   },
+   "pick": {
+    "selection": "X2",
+    "family": "double_chance",
+    "label": "Dupla chance: Modern Sport FC ou empate (X2)",
+    "model_prob": 0.753,
+    "trend_alignment": 0.637,
+    "confidence": 49,
+    "eligible": true,
+    "odd": 1.45,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Modern Sport FC",
+     "model_prob": 0.4983,
+     "trend_alignment": 0.637,
+     "confidence": 38,
+     "eligible": true,
+     "odd": 2.56
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.528,
+     "trend_alignment": 0.109,
+     "confidence": 7,
+     "eligible": false,
+     "odd": 1.53
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.4987,
+     "trend_alignment": 0.109,
+     "confidence": 4,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "HOME",
+     "family": "1x2",
+     "label": "Vitória do Petrojet",
+     "model_prob": 0.247,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 2.64
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "AWAY",
+     "team": "Petrojet",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Menos de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "UNDER",
+     "team": "Petrojet",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "under"
+    },
+    {
+     "label": "Só venceu 1 dos últimos 5",
+     "strength": 0.48,
+     "favors": "HOME",
+     "team": "Modern Sport FC",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "winless"
+    },
+    {
+     "label": "Não marcou em 3 dos últimos 5",
+     "strength": 0.38,
+     "favors": "HOME",
+     "team": "Modern Sport FC",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "no_score"
+    },
+    {
+     "label": "Pior defesa da liga (2.0 sofridos/jogo)",
+     "strength": 0.34,
+     "favors": "OVER",
+     "team": "Petrojet",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_bottom"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "Petrojet",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Petrojet é 18º · Modern Sport FC é 7º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Modern Sport FC está 11 posições à frente",
+     "strength": 0.786,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "AWAY",
+     "team": "Petrojet",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "Petrojet",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Modern Sport FC está 11 posições à frente",
+     "strength": 0.786,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 49,
+   "league": {
+    "key": "egypt",
+    "name": "Premier League",
+    "country": "Egito"
+   },
+   "home_team": {
+    "id": 8302,
+    "name": "Petrojet",
+    "position": 18,
+    "played": 11,
+    "points": 9.0,
+    "record": "2V 3E 6D",
+    "goals_for": 13,
+    "goals_against": 22,
+    "last5": "LLLDL",
+    "recent": [
+     {
+      "result": "L",
+      "score": "2-5",
+      "home": false,
+      "opponent": "Zed FC",
+      "date": "2026-12-14"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": true,
+      "opponent": "Pyramids",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": false,
+      "opponent": "Ghazl El-Mehalla",
+      "date": "2026-11-25"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Smouha",
+      "date": "2026-10-31"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": false,
+      "opponent": "Ceramica Cleopatra",
+      "date": "2026-10-21"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 50877,
+    "name": "Modern Sport FC",
+    "position": 7,
+    "played": 11,
+    "points": 18.0,
+    "record": "5V 3E 3D",
+    "goals_for": 15,
+    "goals_against": 11,
+    "last5": "WDDLL",
+    "recent": [
+     {
+      "result": "W",
+      "score": "3-1",
+      "home": false,
+      "opponent": "Al Mokawloon Al Arab",
+      "date": "2026-12-16"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": true,
+      "opponent": "El Qanah FC",
+      "date": "2026-12-09"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": false,
+      "opponent": "El Geish",
+      "date": "2026-11-25"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": true,
+      "opponent": "Al Ahly SC",
+      "date": "2026-10-29"
+     },
+     {
+      "result": "L",
+      "score": "2-3",
+      "home": false,
+      "opponent": "Zed FC",
+      "date": "2026-10-20"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-24T15:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  },
   {
    "id": 4866881,
    "s365_competition_id": 549,
@@ -317,307 +618,6 @@
    "below_bar": true
   },
   {
-   "id": 4804822,
-   "s365_competition_id": 552,
-   "competition_name": "Premier League",
-   "start_time": "2026-12-24T18:00:00+00:00",
-   "status_group": 2,
-   "round": "Round",
-   "home": {
-    "id": 8302,
-    "name": "Petrojet"
-   },
-   "away": {
-    "id": 50877,
-    "name": "Modern Sport FC"
-   },
-   "home_score": -1.0,
-   "away_score": -1.0,
-   "model": {
-    "lambda_home": 1.01,
-    "lambda_away": 1.55,
-    "expected_goals": 2.56,
-    "sample_factor": 1.0,
-    "probs": {
-     "HOME": 0.2478,
-     "DRAW": 0.255,
-     "AWAY": 0.4972,
-     "1X": 0.5028,
-     "X2": 0.7522,
-     "12": 0.745,
-     "OVER25": 0.4717,
-     "UNDER25": 0.5283,
-     "BTTS_YES": 0.5014,
-     "BTTS_NO": 0.4986
-    }
-   },
-   "pick": {
-    "selection": "X2",
-    "family": "double_chance",
-    "label": "Dupla chance: Modern Sport FC ou empate (X2)",
-    "model_prob": 0.7522,
-    "trend_alignment": 0.637,
-    "confidence": 48,
-    "eligible": true,
-    "odd": 1.42,
-    "low_conviction": false
-   },
-   "alt_markets": [
-    {
-     "selection": "AWAY",
-     "family": "1x2",
-     "label": "Vitória do Modern Sport FC",
-     "model_prob": 0.4972,
-     "trend_alignment": 0.637,
-     "confidence": 38,
-     "eligible": true,
-     "odd": 2.46
-    },
-    {
-     "selection": "UNDER25",
-     "family": "over_under",
-     "label": "Menos de 2.5 gols",
-     "model_prob": 0.5283,
-     "trend_alignment": 0.109,
-     "confidence": 8,
-     "eligible": false,
-     "odd": 1.53
-    },
-    {
-     "selection": "BTTS_NO",
-     "family": "btts",
-     "label": "Ambos marcam: não",
-     "model_prob": 0.4986,
-     "trend_alignment": 0.109,
-     "confidence": 4,
-     "eligible": false,
-     "odd": null
-    },
-    {
-     "selection": "HOME",
-     "family": "1x2",
-     "label": "Vitória do Petrojet",
-     "model_prob": 0.2478,
-     "trend_alignment": 0.0,
-     "confidence": 0,
-     "eligible": false,
-     "odd": 2.76
-    }
-   ],
-   "trends": [
-    {
-     "label": "Perdeu 4 dos últimos 5",
-     "strength": 0.61,
-     "favors": "AWAY",
-     "team": "Petrojet",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Menos de 2.5 gols em 4 dos últimos 5",
-     "strength": 0.47,
-     "favors": "UNDER",
-     "team": "Petrojet",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "under"
-    },
-    {
-     "label": "Só venceu 1 dos últimos 5",
-     "strength": 0.48,
-     "favors": "HOME",
-     "team": "Modern Sport FC",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "winless"
-    },
-    {
-     "label": "Não marcou em 3 dos últimos 5",
-     "strength": 0.38,
-     "favors": "HOME",
-     "team": "Modern Sport FC",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "no_score"
-    },
-    {
-     "label": "Pior defesa da liga (2.0 sofridos/jogo)",
-     "strength": 0.34,
-     "favors": "OVER",
-     "team": "Petrojet",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "def_bottom"
-    },
-    {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
-     "favors": "AWAY",
-     "team": "Petrojet",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "winless_streak"
-    },
-    {
-     "label": "Petrojet é 18º · Modern Sport FC é 7º",
-     "strength": 0.0,
-     "favors": null,
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "positions"
-    },
-    {
-     "label": "Modern Sport FC está 11 posições à frente",
-     "strength": 0.786,
-     "favors": "AWAY",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "aligned_trends": [
-    {
-     "label": "Perdeu 4 dos últimos 5",
-     "strength": 0.61,
-     "favors": "AWAY",
-     "team": "Petrojet",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
-     "favors": "AWAY",
-     "team": "Petrojet",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "winless_streak"
-    },
-    {
-     "label": "Modern Sport FC está 11 posições à frente",
-     "strength": 0.786,
-     "favors": "AWAY",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "confidence": 48,
-   "league": {
-    "key": "egypt",
-    "name": "Premier League",
-    "country": "Egito"
-   },
-   "home_team": {
-    "id": 8302,
-    "name": "Petrojet",
-    "position": 18,
-    "played": 11,
-    "points": 9.0,
-    "record": "2V 3E 6D",
-    "goals_for": 13,
-    "goals_against": 22,
-    "last5": "LLLDL",
-    "recent": [
-     {
-      "result": "L",
-      "score": "2-5",
-      "home": false,
-      "opponent": "Zed FC",
-      "date": "2026-12-14"
-     },
-     {
-      "result": "L",
-      "score": "0-2",
-      "home": true,
-      "opponent": "Pyramids",
-      "date": "2026-12-10"
-     },
-     {
-      "result": "L",
-      "score": "0-2",
-      "home": false,
-      "opponent": "Ghazl El-Mehalla",
-      "date": "2026-11-25"
-     },
-     {
-      "result": "D",
-      "score": "1-1",
-      "home": true,
-      "opponent": "Smouha",
-      "date": "2026-10-31"
-     },
-     {
-      "result": "L",
-      "score": "0-2",
-      "home": false,
-      "opponent": "Ceramica Cleopatra",
-      "date": "2026-10-21"
-     }
-    ]
-   },
-   "away_team": {
-    "id": 50877,
-    "name": "Modern Sport FC",
-    "position": 7,
-    "played": 11,
-    "points": 18.0,
-    "record": "5V 3E 3D",
-    "goals_for": 15,
-    "goals_against": 11,
-    "last5": "WDDLL",
-    "recent": [
-     {
-      "result": "W",
-      "score": "3-1",
-      "home": false,
-      "opponent": "Al Mokawloon Al Arab",
-      "date": "2026-12-16"
-     },
-     {
-      "result": "D",
-      "score": "0-0",
-      "home": true,
-      "opponent": "El Qanah FC",
-      "date": "2026-12-09"
-     },
-     {
-      "result": "D",
-      "score": "0-0",
-      "home": false,
-      "opponent": "El Geish",
-      "date": "2026-11-25"
-     },
-     {
-      "result": "L",
-      "score": "0-1",
-      "home": true,
-      "opponent": "Al Ahly SC",
-      "date": "2026-10-29"
-     },
-     {
-      "result": "L",
-      "score": "2-3",
-      "home": false,
-      "opponent": "Zed FC",
-      "date": "2026-10-20"
-     }
-    ]
-   },
-   "kickoff_local": "2026-12-24T15:00:00-03:00",
-   "has_odds": true,
-   "odds_bookmaker": "365Scores",
-   "is_cup": false,
-   "result": "pending",
-   "clear": false,
-   "below_bar": true
-  },
-  {
    "id": 4866885,
    "s365_competition_id": 549,
    "competition_name": "UAE Pro League",
@@ -660,7 +660,7 @@
     "trend_alignment": 0.008,
     "confidence": 32,
     "eligible": true,
-    "odd": 1.44,
+    "odd": 1.54,
     "low_conviction": true
    },
    "alt_markets": [
@@ -692,7 +692,7 @@
      "trend_alignment": 0.008,
      "confidence": 32,
      "eligible": true,
-     "odd": 1.16
+     "odd": 1.2
     },
     {
      "selection": "AWAY",
@@ -702,7 +702,7 @@
      "trend_alignment": 0.059,
      "confidence": 2,
      "eligible": false,
-     "odd": 5.23
+     "odd": 4.48
     }
    ],
    "trends": [
