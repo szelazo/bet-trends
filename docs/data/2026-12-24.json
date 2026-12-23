@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-23T14:49:05.653572-03:00",
+ "generated_at": "2026-12-23T20:57:55.616173-03:00",
  "version": "0.1.0",
  "count": 3,
  "clear_count": 0,
@@ -49,7 +49,7 @@
     "trend_alignment": 0.609,
     "confidence": 49,
     "eligible": true,
-    "odd": 1.92,
+    "odd": 1.96,
     "low_conviction": false
    },
    "alt_markets": [
@@ -61,7 +61,7 @@
      "trend_alignment": 0.609,
      "confidence": 39,
      "eligible": true,
-     "odd": 3.63
+     "odd": 3.73
     },
     {
      "selection": "BTTS_YES",
@@ -81,7 +81,7 @@
      "trend_alignment": 0.2,
      "confidence": 8,
      "eligible": false,
-     "odd": 1.65
+     "odd": 1.61
     },
     {
      "selection": "AWAY",
@@ -91,7 +91,7 @@
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 1.82
+     "odd": 1.77
     }
    ],
    "trends": [
@@ -335,27 +335,27 @@
    "away_score": -1.0,
    "model": {
     "lambda_home": 1.01,
-    "lambda_away": 1.56,
-    "expected_goals": 2.57,
+    "lambda_away": 1.55,
+    "expected_goals": 2.56,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.2443,
-     "DRAW": 0.2539,
-     "AWAY": 0.5019,
-     "1X": 0.4981,
-     "X2": 0.7557,
-     "12": 0.7461,
-     "OVER25": 0.473,
-     "UNDER25": 0.527,
-     "BTTS_YES": 0.5011,
-     "BTTS_NO": 0.4989
+     "HOME": 0.2463,
+     "DRAW": 0.2545,
+     "AWAY": 0.4992,
+     "1X": 0.5008,
+     "X2": 0.7537,
+     "12": 0.7455,
+     "OVER25": 0.4722,
+     "UNDER25": 0.5278,
+     "BTTS_YES": 0.5012,
+     "BTTS_NO": 0.4988
     }
    },
    "pick": {
     "selection": "X2",
     "family": "double_chance",
     "label": "Dupla chance: Modern Sport FC ou empate (X2)",
-    "model_prob": 0.7557,
+    "model_prob": 0.7537,
     "trend_alignment": 0.637,
     "confidence": 49,
     "eligible": true,
@@ -367,7 +367,7 @@
      "selection": "AWAY",
      "family": "1x2",
      "label": "Vitória do Modern Sport FC",
-     "model_prob": 0.5019,
+     "model_prob": 0.4992,
      "trend_alignment": 0.637,
      "confidence": 38,
      "eligible": true,
@@ -377,7 +377,7 @@
      "selection": "UNDER25",
      "family": "over_under",
      "label": "Menos de 2.5 gols",
-     "model_prob": 0.527,
+     "model_prob": 0.5278,
      "trend_alignment": 0.109,
      "confidence": 7,
      "eligible": false,
@@ -387,7 +387,7 @@
      "selection": "BTTS_NO",
      "family": "btts",
      "label": "Ambos marcam: não",
-     "model_prob": 0.4989,
+     "model_prob": 0.4988,
      "trend_alignment": 0.109,
      "confidence": 4,
      "eligible": false,
@@ -397,7 +397,7 @@
      "selection": "HOME",
      "family": "1x2",
      "label": "Vitória do Petrojet",
-     "model_prob": 0.2443,
+     "model_prob": 0.2463,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
