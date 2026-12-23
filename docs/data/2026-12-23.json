@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generated_at": "2026-12-22T21:11:05.836374-03:00",
+ "generated_at": "2026-12-23T14:49:04.903168-03:00",
  "version": "0.1.0",
  "count": 3,
  "clear_count": 1,
@@ -24,32 +24,32 @@
    "home_score": -1.0,
    "away_score": -1.0,
    "model": {
-    "lambda_home": 1.44,
+    "lambda_home": 1.43,
     "lambda_away": 0.53,
     "expected_goals": 1.96,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.5972,
-     "DRAW": 0.2681,
-     "AWAY": 0.1347,
-     "1X": 0.8653,
-     "X2": 0.4028,
-     "12": 0.7319,
-     "OVER25": 0.3137,
-     "UNDER25": 0.6863,
-     "BTTS_YES": 0.3118,
-     "BTTS_NO": 0.6882
+     "HOME": 0.5937,
+     "DRAW": 0.2696,
+     "AWAY": 0.1367,
+     "1X": 0.8633,
+     "X2": 0.4063,
+     "12": 0.7304,
+     "OVER25": 0.3123,
+     "UNDER25": 0.6877,
+     "BTTS_YES": 0.3127,
+     "BTTS_NO": 0.6873
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do Zamalek SC",
-    "model_prob": 0.5972,
+    "model_prob": 0.5937,
     "trend_alignment": 1.0,
-    "confidence": 76,
+    "confidence": 75,
     "eligible": true,
-    "odd": 1.87,
+    "odd": 1.74,
     "low_conviction": false
    },
    "alt_markets": [
@@ -57,27 +57,27 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: Zamalek SC ou empate (1X)",
-     "model_prob": 0.8653,
+     "model_prob": 0.8633,
      "trend_alignment": 1.0,
-     "confidence": 76,
+     "confidence": 75,
      "eligible": true,
-     "odd": 1.21
+     "odd": 1.17
     },
     {
      "selection": "UNDER25",
      "family": "over_under",
      "label": "Menos de 2.5 gols",
-     "model_prob": 0.6863,
+     "model_prob": 0.6877,
      "trend_alignment": 0.313,
      "confidence": 35,
      "eligible": true,
-     "odd": 1.52
+     "odd": 1.49
     },
     {
      "selection": "BTTS_NO",
      "family": "btts",
      "label": "Ambos marcam: não",
-     "model_prob": 0.6882,
+     "model_prob": 0.6873,
      "trend_alignment": 0.313,
      "confidence": 35,
      "eligible": true,
@@ -87,23 +87,14 @@
      "selection": "AWAY",
      "family": "1x2",
      "label": "Vitória do El Geish",
-     "model_prob": 0.1347,
+     "model_prob": 0.1367,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 4.37
+     "odd": 5.04
     }
    ],
    "trends": [
-    {
-     "label": "Venceu 5 dos últimos 7",
-     "strength": 0.607,
-     "favors": "HOME",
-     "team": "Zamalek SC",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "wins"
-    },
     {
      "label": "Não venceu nenhum dos últimos 5",
      "strength": 0.55,
@@ -121,6 +112,15 @@
      "side": "AWAY",
      "group": "geral",
      "kind": "under"
+    },
+    {
+     "label": "Invicto em 5 dos últimos 6",
+     "strength": 0.492,
+     "favors": "HOME",
+     "team": "Zamalek SC",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
     },
     {
      "label": "2ª melhor defesa da liga (0.6 sofridos/jogo)",
@@ -170,15 +170,6 @@
    ],
    "aligned_trends": [
     {
-     "label": "Venceu 5 dos últimos 7",
-     "strength": 0.607,
-     "favors": "HOME",
-     "team": "Zamalek SC",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "wins"
-    },
-    {
      "label": "Não venceu nenhum dos últimos 5",
      "strength": 0.55,
      "favors": "HOME",
@@ -186,6 +177,15 @@
      "side": "AWAY",
      "group": "geral",
      "kind": "winless"
+    },
+    {
+     "label": "Invicto em 5 dos últimos 6",
+     "strength": 0.492,
+     "favors": "HOME",
+     "team": "Zamalek SC",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
     },
     {
      "label": "2ª melhor defesa da liga (0.6 sofridos/jogo)",
@@ -224,7 +224,7 @@
      "kind": "table_gap"
     }
    ],
-   "confidence": 76,
+   "confidence": 75,
    "league": {
     "key": "egypt",
     "name": "Premier League",
@@ -264,17 +264,17 @@
      },
      {
       "result": "W",
-      "score": "1-0",
-      "home": false,
-      "opponent": "MC Alger",
-      "date": "2026-12-04"
-     },
-     {
-      "result": "W",
       "score": "2-1",
       "home": false,
       "opponent": "El Gounah",
       "date": "2026-11-23"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": true,
+      "opponent": "Al Mokawloon Al Arab",
+      "date": "2026-10-28"
      }
     ]
    },
@@ -348,8 +348,8 @@
     "id": 8308,
     "name": "El Gounah"
    },
-   "home_score": -1.0,
-   "away_score": -1.0,
+   "home_score": 5.0,
+   "away_score": 2.0,
    "model": {
     "lambda_home": 1.82,
     "lambda_away": 0.69,
@@ -657,7 +657,7 @@
    "has_odds": true,
    "odds_bookmaker": "365Scores",
    "is_cup": false,
-   "result": "pending",
+   "result": "hit",
    "clear": false,
    "below_bar": true
   },
@@ -680,31 +680,31 @@
    "away_score": -1.0,
    "model": {
     "lambda_home": 0.73,
-    "lambda_away": 1.06,
-    "expected_goals": 1.79,
+    "lambda_away": 1.08,
+    "expected_goals": 1.81,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.248,
-     "DRAW": 0.3238,
-     "AWAY": 0.4282,
-     "1X": 0.5718,
-     "X2": 0.752,
-     "12": 0.6762,
-     "OVER25": 0.2656,
-     "UNDER25": 0.7344,
-     "BTTS_YES": 0.3376,
-     "BTTS_NO": 0.6624
+     "HOME": 0.2462,
+     "DRAW": 0.3207,
+     "AWAY": 0.4331,
+     "1X": 0.5669,
+     "X2": 0.7538,
+     "12": 0.6793,
+     "OVER25": 0.2721,
+     "UNDER25": 0.7279,
+     "BTTS_YES": 0.3425,
+     "BTTS_NO": 0.6575
     }
    },
    "pick": {
     "selection": "X2",
     "family": "double_chance",
     "label": "Dupla chance: Pyramids ou empate (X2)",
-    "model_prob": 0.752,
+    "model_prob": 0.7538,
     "trend_alignment": 1.0,
-    "confidence": 60,
+    "confidence": 61,
     "eligible": true,
-    "odd": 1.1,
+    "odd": 1.09,
     "low_conviction": false
    },
    "alt_markets": [
@@ -712,27 +712,27 @@
      "selection": "UNDER25",
      "family": "over_under",
      "label": "Menos de 2.5 gols",
-     "model_prob": 0.7344,
+     "model_prob": 0.7279,
      "trend_alignment": 0.487,
-     "confidence": 48,
+     "confidence": 47,
      "eligible": true,
-     "odd": 1.56
+     "odd": 2.35
     },
     {
      "selection": "AWAY",
      "family": "1x2",
      "label": "Vitória do Pyramids",
-     "model_prob": 0.4282,
+     "model_prob": 0.4331,
      "trend_alignment": 1.0,
      "confidence": 44,
      "eligible": false,
-     "odd": 1.48
+     "odd": 1.5
     },
     {
      "selection": "BTTS_NO",
      "family": "btts",
      "label": "Ambos marcam: não",
-     "model_prob": 0.6624,
+     "model_prob": 0.6575,
      "trend_alignment": 0.487,
      "confidence": 38,
      "eligible": true,
@@ -742,11 +742,11 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: Smouha ou empate (1X)",
-     "model_prob": 0.5718,
+     "model_prob": 0.5669,
      "trend_alignment": 0.0,
-     "confidence": 3,
+     "confidence": 2,
      "eligible": false,
-     "odd": 2.44
+     "odd": 2.4
     }
    ],
    "trends": [
@@ -850,7 +850,7 @@
      "kind": "def_rank"
     },
     {
-     "label": "Smouha é 11º · Pyramids é 1º",
+     "label": "Smouha é 12º · Pyramids é 1º",
      "strength": 0.0,
      "favors": null,
      "team": null,
@@ -859,8 +859,8 @@
      "kind": "positions"
     },
     {
-     "label": "Pyramids está 10 posições à frente",
-     "strength": 0.714,
+     "label": "Pyramids está 11 posições à frente",
+     "strength": 0.786,
      "favors": "AWAY",
      "team": null,
      "side": null,
@@ -924,8 +924,8 @@
      "kind": "atk_rank"
     },
     {
-     "label": "Pyramids está 10 posições à frente",
-     "strength": 0.714,
+     "label": "Pyramids está 11 posições à frente",
+     "strength": 0.786,
      "favors": "AWAY",
      "team": null,
      "side": null,
@@ -933,7 +933,7 @@
      "kind": "table_gap"
     }
    ],
-   "confidence": 60,
+   "confidence": 61,
    "league": {
     "key": "egypt",
     "name": "Premier League",
@@ -942,7 +942,7 @@
    "home_team": {
     "id": 8309,
     "name": "Smouha",
-    "position": 11,
+    "position": 12,
     "played": 11,
     "points": 15.0,
     "record": "4V 3E 4D",
