@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-24T14:37:51.084133-03:00",
+ "generated_at": "2026-12-24T20:55:39.637558-03:00",
  "version": "0.1.0",
  "count": 3,
  "clear_count": 2,
@@ -71,7 +71,7 @@
      "trend_alignment": 0.74,
      "confidence": 40,
      "eligible": true,
-     "odd": 1.63
+     "odd": 1.58
     },
     {
      "selection": "BTTS_YES",
@@ -687,14 +687,14 @@
     }
    },
    "pick": {
-    "selection": "1X",
-    "family": "double_chance",
-    "label": "Dupla chance: Club Brugge ou empate (1X)",
-    "model_prob": 0.7813,
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do Club Brugge",
+    "model_prob": 0.5886,
     "trend_alignment": 0.76,
     "confidence": 56,
     "eligible": true,
-    "odd": null,
+    "odd": 1.33,
     "low_conviction": false
    },
    "alt_markets": [
@@ -706,7 +706,7 @@
      "trend_alignment": 0.969,
      "confidence": 63,
      "eligible": true,
-     "odd": null
+     "odd": 1.85
     },
     {
      "selection": "BTTS_YES",
@@ -719,14 +719,14 @@
      "odd": null
     },
     {
-     "selection": "HOME",
-     "family": "1x2",
-     "label": "Vitória do Club Brugge",
-     "model_prob": 0.5886,
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: Club Brugge ou empate (1X)",
+     "model_prob": 0.7813,
      "trend_alignment": 0.76,
-     "confidence": 51,
+     "confidence": 56,
      "eligible": true,
-     "odd": null
+     "odd": 1.09
     },
     {
      "selection": "AWAY",
@@ -736,7 +736,7 @@
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": null
+     "odd": 7.5
     }
    ],
    "trends": [
@@ -936,8 +936,8 @@
     ]
    },
    "kickoff_local": "2026-12-26T09:30:00-03:00",
-   "has_odds": false,
-   "odds_bookmaker": null,
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
    "is_cup": false,
    "result": "pending",
    "clear": false,
