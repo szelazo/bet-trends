@@ -1,875 +1,654 @@
 {
- "date": "2026-12-24",
- "generated_at": "2026-12-24T20:55:38.377728-03:00",
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T14:35:21.408737-03:00",
  "version": "0.1.0",
- "count": 3,
- "clear_count": 0,
- "day_total": 5,
+ "count": 2,
+ "clear_count": 1,
+ "day_total": 2,
  "games": [
   {
-   "id": 4866881,
+   "id": 4866884,
    "s365_competition_id": 549,
    "competition_name": "UAE Pro League",
-   "start_time": "2026-12-24T15:35:00+00:00",
+   "start_time": "2026-12-25T12:50:00+00:00",
    "status_group": 2,
    "round": "Round",
    "home": {
-    "id": 8351,
-    "name": "Sharjah SC"
+    "id": 8344,
+    "name": "Jazira Abu Dhabi"
    },
    "away": {
-    "id": 8353,
-    "name": "Al Ain"
+    "id": 8352,
+    "name": "Al Dhafra"
+   },
+   "home_score": 2.0,
+   "away_score": 0.0,
+   "model": {
+    "lambda_home": 2.17,
+    "lambda_away": 0.77,
+    "expected_goals": 2.95,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.6952,
+     "DRAW": 0.1855,
+     "AWAY": 0.1193,
+     "1X": 0.8807,
+     "X2": 0.3048,
+     "12": 0.8145,
+     "OVER25": 0.5642,
+     "UNDER25": 0.4358,
+     "BTTS_YES": 0.4764,
+     "BTTS_NO": 0.5236
+    }
+   },
+   "pick": {
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do Jazira Abu Dhabi",
+    "model_prob": 0.6952,
+    "trend_alignment": 1.0,
+    "confidence": 78,
+    "eligible": true,
+    "odd": 1.21,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: Jazira Abu Dhabi ou empate (1X)",
+     "model_prob": 0.8807,
+     "trend_alignment": 1.0,
+     "confidence": 78,
+     "eligible": true,
+     "odd": 1.07
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.5642,
+     "trend_alignment": 0.287,
+     "confidence": 18,
+     "eligible": false,
+     "odd": 2.09
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.4764,
+     "trend_alignment": 0.287,
+     "confidence": 10,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.5236,
+     "trend_alignment": 0.0,
+     "confidence": 3,
+     "eligible": false,
+     "odd": null
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "HOME",
+     "team": "Al Dhafra",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Invicto em 5 dos últimos 5",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Jazira Abu Dhabi",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Ambos marcaram em 4 dos últimos 5",
+     "strength": 0.43,
+     "favors": "BTTS_YES",
+     "team": "Jazira Abu Dhabi",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "btts"
+    },
+    {
+     "label": "Melhor defesa da liga (0.7 sofridos/jogo)",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Jazira Abu Dhabi",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Só 0 derrota(s) em 10 jogos no campeonato",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Jazira Abu Dhabi",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "Invicto há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Jazira Abu Dhabi",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Jazira Abu Dhabi é 1º · Al Dhafra é 12º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Jazira Abu Dhabi está 11 posições à frente",
+     "strength": 0.786,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "HOME",
+     "team": "Al Dhafra",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Invicto em 5 dos últimos 5",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Jazira Abu Dhabi",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Melhor defesa da liga (0.7 sofridos/jogo)",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Jazira Abu Dhabi",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Só 0 derrota(s) em 10 jogos no campeonato",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Jazira Abu Dhabi",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "Invicto há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Jazira Abu Dhabi",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Jazira Abu Dhabi está 11 posições à frente",
+     "strength": 0.786,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 78,
+   "league": {
+    "key": "uae",
+    "name": "UAE Pro League",
+    "country": "Emirados Árabes"
+   },
+   "home_team": {
+    "id": 8344,
+    "name": "Jazira Abu Dhabi",
+    "position": 1,
+    "played": 10,
+    "points": 24.0,
+    "record": "7V 3E 0D",
+    "goals_for": 19,
+    "goals_against": 7,
+    "last5": "WWDWD",
+    "recent": [
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": false,
+      "opponent": "Dubai United",
+      "date": "2026-12-13"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": true,
+      "opponent": "Al Ain",
+      "date": "2026-12-03"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Khor Fakkan",
+      "date": "2026-11-21"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": true,
+      "opponent": "Al Wasl",
+      "date": "2026-11-08"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": false,
+      "opponent": "Kalba",
+      "date": "2026-10-18"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 8352,
+    "name": "Al Dhafra",
+    "position": 12,
+    "played": 11,
+    "points": 9.0,
+    "record": "3V 0E 8D",
+    "goals_for": 13,
+    "goals_against": 20,
+    "last5": "WLLLL",
+    "recent": [
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Al Nasr Dubai",
+      "date": "2026-12-13"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": true,
+      "opponent": "Baniyas",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "L",
+      "score": "2-4",
+      "home": false,
+      "opponent": "Al Wasl",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": false,
+      "opponent": "Al Ain",
+      "date": "2026-11-19"
+     },
+     {
+      "result": "L",
+      "score": "1-3",
+      "home": true,
+      "opponent": "Kalba",
+      "date": "2026-11-07"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-25T09:50:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "hit",
+   "clear": true
+  },
+  {
+   "id": 4866883,
+   "s365_competition_id": 549,
+   "competition_name": "UAE Pro League",
+   "start_time": "2026-12-25T15:35:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 8347,
+    "name": "Shabab Al Ahly"
+   },
+   "away": {
+    "id": 8350,
+    "name": "Al-Wahda"
    },
    "home_score": 1.0,
    "away_score": 2.0,
    "model": {
-    "lambda_home": 1.66,
-    "lambda_away": 1.05,
-    "expected_goals": 2.71,
+    "lambda_home": 1.75,
+    "lambda_away": 0.73,
+    "expected_goals": 2.49,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.5154,
-     "DRAW": 0.2443,
-     "AWAY": 0.2403,
-     "1X": 0.7597,
-     "X2": 0.4846,
-     "12": 0.7557,
-     "OVER25": 0.5078,
-     "UNDER25": 0.4922,
-     "BTTS_YES": 0.5259,
-     "BTTS_NO": 0.4741
+     "HOME": 0.6172,
+     "DRAW": 0.2301,
+     "AWAY": 0.1527,
+     "1X": 0.8473,
+     "X2": 0.3828,
+     "12": 0.7699,
+     "OVER25": 0.4528,
+     "UNDER25": 0.5472,
+     "BTTS_YES": 0.4302,
+     "BTTS_NO": 0.5698
     }
    },
    "pick": {
     "selection": "1X",
     "family": "double_chance",
-    "label": "Dupla chance: Sharjah SC ou empate (1X)",
-    "model_prob": 0.7597,
-    "trend_alignment": 0.609,
-    "confidence": 49,
+    "label": "Dupla chance: Shabab Al Ahly ou empate (1X)",
+    "model_prob": 0.8473,
+    "trend_alignment": 1.0,
+    "confidence": 73,
     "eligible": true,
-    "odd": 1.96,
+    "odd": 1.35,
     "low_conviction": false
    },
    "alt_markets": [
     {
      "selection": "HOME",
      "family": "1x2",
-     "label": "Vitória do Sharjah SC",
-     "model_prob": 0.5154,
-     "trend_alignment": 0.609,
-     "confidence": 39,
+     "label": "Vitória do Shabab Al Ahly",
+     "model_prob": 0.6172,
+     "trend_alignment": 1.0,
+     "confidence": 62,
      "eligible": true,
-     "odd": 3.73
+     "odd": 1.93
     },
     {
-     "selection": "BTTS_YES",
+     "selection": "BTTS_NO",
      "family": "btts",
-     "label": "Ambos os times marcam",
-     "model_prob": 0.5259,
-     "trend_alignment": 0.2,
-     "confidence": 10,
+     "label": "Ambos marcam: não",
+     "model_prob": 0.5698,
+     "trend_alignment": 0.0,
+     "confidence": 9,
      "eligible": false,
      "odd": null
     },
     {
-     "selection": "OVER25",
+     "selection": "UNDER25",
      "family": "over_under",
-     "label": "Mais de 2.5 gols",
-     "model_prob": 0.5078,
-     "trend_alignment": 0.2,
-     "confidence": 8,
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.5472,
+     "trend_alignment": 0.0,
+     "confidence": 6,
      "eligible": false,
-     "odd": 1.61
+     "odd": 2.17
     },
     {
      "selection": "AWAY",
      "family": "1x2",
-     "label": "Vitória do Al Ain",
-     "model_prob": 0.2403,
+     "label": "Vitória do Al-Wahda",
+     "model_prob": 0.1527,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 1.77
+     "odd": 3.07
     }
    ],
    "trends": [
     {
-     "label": "Invicto em 5 dos últimos 5",
-     "strength": 0.55,
+     "label": "Venceu 4 dos últimos 5",
+     "strength": 0.65,
      "favors": "HOME",
-     "team": "Sharjah SC",
+     "team": "Shabab Al Ahly",
      "side": "HOME",
      "group": "geral",
-     "kind": "unbeaten"
+     "kind": "wins"
     },
     {
-     "label": "Marcou em todos os últimos 5",
-     "strength": 0.3,
-     "favors": "OVER",
-     "team": "Sharjah SC",
+     "label": "3 vitórias seguidas",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Shabab Al Ahly",
      "side": "HOME",
-     "group": "geral",
-     "kind": "always_score"
+     "group": "sequencia",
+     "kind": "win_streak"
     },
     {
-     "label": "3ª melhor defesa da liga (1.0 sofridos/jogo)",
-     "strength": 0.36,
-     "favors": "AWAY",
-     "team": "Al Ain",
+     "label": "Só venceu 1 dos últimos 5",
+     "strength": 0.48,
+     "favors": "HOME",
+     "team": "Al-Wahda",
      "side": "AWAY",
+     "group": "geral",
+     "kind": "winless"
+    },
+    {
+     "label": "2ª melhor defesa da liga (0.9 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "HOME",
+     "team": "Shabab Al Ahly",
+     "side": "HOME",
      "group": "temporada",
      "kind": "def_rank"
     },
     {
      "label": "Só 2 derrota(s) em 10 jogos no campeonato",
      "strength": 0.34,
-     "favors": "AWAY",
-     "team": "Al Ain",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "few_losses"
-    },
-    {
-     "label": "Só 2 derrota(s) em 10 jogos no campeonato",
-     "strength": 0.34,
      "favors": "HOME",
-     "team": "Sharjah SC",
+     "team": "Shabab Al Ahly",
      "side": "HOME",
      "group": "temporada",
      "kind": "few_losses"
     },
     {
-     "label": "2º melhor ataque da liga (2.1 marcados/jogo)",
-     "strength": 0.32,
-     "favors": "HOME",
-     "team": "Sharjah SC",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "atk_rank"
-    },
-    {
-     "label": "Invicto há 5+ jogos",
-     "strength": 0.333,
-     "favors": "HOME",
-     "team": "Sharjah SC",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "unbeaten_streak"
-    },
-    {
-     "label": "Sharjah SC é 5º · Al Ain é 4º",
+     "label": "Shabab Al Ahly é 4º · Al-Wahda é 8º",
      "strength": 0.0,
      "favors": null,
      "team": null,
      "side": null,
      "group": "confronto",
      "kind": "positions"
+    },
+    {
+     "label": "Shabab Al Ahly está 4 posições à frente",
+     "strength": 0.286,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
     }
    ],
    "aligned_trends": [
     {
-     "label": "Invicto em 5 dos últimos 5",
-     "strength": 0.55,
+     "label": "Venceu 4 dos últimos 5",
+     "strength": 0.65,
      "favors": "HOME",
-     "team": "Sharjah SC",
+     "team": "Shabab Al Ahly",
      "side": "HOME",
      "group": "geral",
-     "kind": "unbeaten"
+     "kind": "wins"
+    },
+    {
+     "label": "3 vitórias seguidas",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Shabab Al Ahly",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "win_streak"
+    },
+    {
+     "label": "Só venceu 1 dos últimos 5",
+     "strength": 0.48,
+     "favors": "HOME",
+     "team": "Al-Wahda",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "winless"
+    },
+    {
+     "label": "2ª melhor defesa da liga (0.9 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "HOME",
+     "team": "Shabab Al Ahly",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
     },
     {
      "label": "Só 2 derrota(s) em 10 jogos no campeonato",
      "strength": 0.34,
      "favors": "HOME",
-     "team": "Sharjah SC",
+     "team": "Shabab Al Ahly",
      "side": "HOME",
      "group": "temporada",
      "kind": "few_losses"
     },
     {
-     "label": "2º melhor ataque da liga (2.1 marcados/jogo)",
-     "strength": 0.32,
+     "label": "Shabab Al Ahly está 4 posições à frente",
+     "strength": 0.286,
      "favors": "HOME",
-     "team": "Sharjah SC",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "atk_rank"
-    },
-    {
-     "label": "Invicto há 5+ jogos",
-     "strength": 0.333,
-     "favors": "HOME",
-     "team": "Sharjah SC",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "unbeaten_streak"
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
     }
    ],
-   "confidence": 49,
+   "confidence": 73,
    "league": {
     "key": "uae",
     "name": "UAE Pro League",
     "country": "Emirados Árabes"
    },
    "home_team": {
-    "id": 8351,
-    "name": "Sharjah SC",
-    "position": 5,
+    "id": 8347,
+    "name": "Shabab Al Ahly",
+    "position": 4,
     "played": 10,
-    "points": 20.0,
-    "record": "6V 2E 2D",
-    "goals_for": 21,
-    "goals_against": 11,
-    "last5": "DDWWW",
+    "points": 22.0,
+    "record": "7V 1E 2D",
+    "goals_for": 19,
+    "goals_against": 9,
+    "last5": "WWWLW",
     "recent": [
-     {
-      "result": "D",
-      "score": "1-1",
-      "home": false,
-      "opponent": "Al Wasl",
-      "date": "2026-12-12"
-     },
-     {
-      "result": "D",
-      "score": "2-2",
-      "home": true,
-      "opponent": "Khor Fakkan",
-      "date": "2026-12-05"
-     },
-     {
-      "result": "W",
-      "score": "3-0",
-      "home": false,
-      "opponent": "Kalba",
-      "date": "2026-11-20"
-     },
-     {
-      "result": "W",
-      "score": "2-0",
-      "home": true,
-      "opponent": "Shabab Al Ahly",
-      "date": "2026-11-07"
-     },
      {
       "result": "W",
       "score": "3-1",
       "home": false,
-      "opponent": "Ajman Club",
-      "date": "2026-10-18"
-     }
-    ]
-   },
-   "away_team": {
-    "id": 8353,
-    "name": "Al Ain",
-    "position": 4,
-    "played": 10,
-    "points": 20.0,
-    "record": "6V 2E 2D",
-    "goals_for": 19,
-    "goals_against": 10,
-    "last5": "WLWDL",
-    "recent": [
-     {
-      "result": "W",
-      "score": "4-0",
-      "home": true,
-      "opponent": "Hatta Club",
+      "opponent": "Baniyas",
       "date": "2026-12-12"
      },
      {
-      "result": "L",
-      "score": "1-2",
+      "result": "W",
+      "score": "1-0",
       "home": false,
-      "opponent": "Jazira Abu Dhabi",
-      "date": "2026-12-03"
+      "opponent": "Al Nasr Dubai",
+      "date": "2026-12-04"
      },
      {
       "result": "W",
-      "score": "2-1",
+      "score": "3-1",
       "home": true,
-      "opponent": "Al Dhafra",
-      "date": "2026-11-19"
-     },
-     {
-      "result": "D",
-      "score": "0-0",
-      "home": false,
-      "opponent": "Al-Wahda",
-      "date": "2026-11-08"
+      "opponent": "Ajman Club",
+      "date": "2026-11-20"
      },
      {
       "result": "L",
       "score": "0-2",
       "home": false,
-      "opponent": "Shabab Al Ahly",
+      "opponent": "Sharjah SC",
+      "date": "2026-11-07"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Al Ain",
       "date": "2026-10-17"
      }
     ]
    },
-   "kickoff_local": "2026-12-24T12:35:00-03:00",
+   "away_team": {
+    "id": 8350,
+    "name": "Al-Wahda",
+    "position": 8,
+    "played": 10,
+    "points": 14.0,
+    "record": "4V 2E 4D",
+    "goals_for": 10,
+    "goals_against": 12,
+    "last5": "LLDDW",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": false,
+      "opponent": "Kalba",
+      "date": "2026-12-13"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": true,
+      "opponent": "Al Wasl",
+      "date": "2026-12-03"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Dubai United",
+      "date": "2026-11-21"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": true,
+      "opponent": "Al Ain",
+      "date": "2026-11-08"
+     },
+     {
+      "result": "W",
+      "score": "3-2",
+      "home": false,
+      "opponent": "Khor Fakkan",
+      "date": "2026-10-18"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-25T12:35:00-03:00",
    "has_odds": true,
    "odds_bookmaker": "365Scores",
    "is_cup": false,
    "result": "miss",
-   "clear": false,
-   "below_bar": true
-  },
-  {
-   "id": 4804822,
-   "s365_competition_id": 552,
-   "competition_name": "Premier League",
-   "start_time": "2026-12-24T18:00:00+00:00",
-   "status_group": 2,
-   "round": "Round",
-   "home": {
-    "id": 8302,
-    "name": "Petrojet"
-   },
-   "away": {
-    "id": 50877,
-    "name": "Modern Sport FC"
-   },
-   "home_score": 0.0,
-   "away_score": 1.0,
-   "model": {
-    "lambda_home": 1.01,
-    "lambda_away": 1.55,
-    "expected_goals": 2.56,
-    "sample_factor": 1.0,
-    "probs": {
-     "HOME": 0.2465,
-     "DRAW": 0.2545,
-     "AWAY": 0.499,
-     "1X": 0.501,
-     "X2": 0.7535,
-     "12": 0.7455,
-     "OVER25": 0.4722,
-     "UNDER25": 0.5278,
-     "BTTS_YES": 0.5012,
-     "BTTS_NO": 0.4988
-    }
-   },
-   "pick": {
-    "selection": "X2",
-    "family": "double_chance",
-    "label": "Dupla chance: Modern Sport FC ou empate (X2)",
-    "model_prob": 0.7535,
-    "trend_alignment": 0.637,
-    "confidence": 49,
-    "eligible": true,
-    "odd": 1.34,
-    "low_conviction": false
-   },
-   "alt_markets": [
-    {
-     "selection": "AWAY",
-     "family": "1x2",
-     "label": "Vitória do Modern Sport FC",
-     "model_prob": 0.499,
-     "trend_alignment": 0.637,
-     "confidence": 38,
-     "eligible": true,
-     "odd": 2.16
-    },
-    {
-     "selection": "UNDER25",
-     "family": "over_under",
-     "label": "Menos de 2.5 gols",
-     "model_prob": 0.5278,
-     "trend_alignment": 0.109,
-     "confidence": 7,
-     "eligible": false,
-     "odd": 1.6
-    },
-    {
-     "selection": "BTTS_NO",
-     "family": "btts",
-     "label": "Ambos marcam: não",
-     "model_prob": 0.4988,
-     "trend_alignment": 0.109,
-     "confidence": 4,
-     "eligible": false,
-     "odd": null
-    },
-    {
-     "selection": "HOME",
-     "family": "1x2",
-     "label": "Vitória do Petrojet",
-     "model_prob": 0.2465,
-     "trend_alignment": 0.0,
-     "confidence": 0,
-     "eligible": false,
-     "odd": 3.22
-    }
-   ],
-   "trends": [
-    {
-     "label": "Perdeu 4 dos últimos 5",
-     "strength": 0.61,
-     "favors": "AWAY",
-     "team": "Petrojet",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Menos de 2.5 gols em 4 dos últimos 5",
-     "strength": 0.47,
-     "favors": "UNDER",
-     "team": "Petrojet",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "under"
-    },
-    {
-     "label": "Só venceu 1 dos últimos 5",
-     "strength": 0.48,
-     "favors": "HOME",
-     "team": "Modern Sport FC",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "winless"
-    },
-    {
-     "label": "Não marcou em 3 dos últimos 5",
-     "strength": 0.38,
-     "favors": "HOME",
-     "team": "Modern Sport FC",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "no_score"
-    },
-    {
-     "label": "Pior defesa da liga (2.0 sofridos/jogo)",
-     "strength": 0.34,
-     "favors": "OVER",
-     "team": "Petrojet",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "def_bottom"
-    },
-    {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
-     "favors": "AWAY",
-     "team": "Petrojet",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "winless_streak"
-    },
-    {
-     "label": "Petrojet é 18º · Modern Sport FC é 7º",
-     "strength": 0.0,
-     "favors": null,
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "positions"
-    },
-    {
-     "label": "Modern Sport FC está 11 posições à frente",
-     "strength": 0.786,
-     "favors": "AWAY",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "aligned_trends": [
-    {
-     "label": "Perdeu 4 dos últimos 5",
-     "strength": 0.61,
-     "favors": "AWAY",
-     "team": "Petrojet",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
-     "favors": "AWAY",
-     "team": "Petrojet",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "winless_streak"
-    },
-    {
-     "label": "Modern Sport FC está 11 posições à frente",
-     "strength": 0.786,
-     "favors": "AWAY",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "confidence": 49,
-   "league": {
-    "key": "egypt",
-    "name": "Premier League",
-    "country": "Egito"
-   },
-   "home_team": {
-    "id": 8302,
-    "name": "Petrojet",
-    "position": 18,
-    "played": 11,
-    "points": 9.0,
-    "record": "2V 3E 6D",
-    "goals_for": 13,
-    "goals_against": 22,
-    "last5": "LLLDL",
-    "recent": [
-     {
-      "result": "L",
-      "score": "2-5",
-      "home": false,
-      "opponent": "Zed FC",
-      "date": "2026-12-14"
-     },
-     {
-      "result": "L",
-      "score": "0-2",
-      "home": true,
-      "opponent": "Pyramids",
-      "date": "2026-12-10"
-     },
-     {
-      "result": "L",
-      "score": "0-2",
-      "home": false,
-      "opponent": "Ghazl El-Mehalla",
-      "date": "2026-11-25"
-     },
-     {
-      "result": "D",
-      "score": "1-1",
-      "home": true,
-      "opponent": "Smouha",
-      "date": "2026-10-31"
-     },
-     {
-      "result": "L",
-      "score": "0-2",
-      "home": false,
-      "opponent": "Ceramica Cleopatra",
-      "date": "2026-10-21"
-     }
-    ]
-   },
-   "away_team": {
-    "id": 50877,
-    "name": "Modern Sport FC",
-    "position": 7,
-    "played": 11,
-    "points": 18.0,
-    "record": "5V 3E 3D",
-    "goals_for": 15,
-    "goals_against": 11,
-    "last5": "WDDLL",
-    "recent": [
-     {
-      "result": "W",
-      "score": "3-1",
-      "home": false,
-      "opponent": "Al Mokawloon Al Arab",
-      "date": "2026-12-16"
-     },
-     {
-      "result": "D",
-      "score": "0-0",
-      "home": true,
-      "opponent": "El Qanah FC",
-      "date": "2026-12-09"
-     },
-     {
-      "result": "D",
-      "score": "0-0",
-      "home": false,
-      "opponent": "El Geish",
-      "date": "2026-11-25"
-     },
-     {
-      "result": "L",
-      "score": "0-1",
-      "home": true,
-      "opponent": "Al Ahly SC",
-      "date": "2026-10-29"
-     },
-     {
-      "result": "L",
-      "score": "2-3",
-      "home": false,
-      "opponent": "Zed FC",
-      "date": "2026-10-20"
-     }
-    ]
-   },
-   "kickoff_local": "2026-12-24T15:00:00-03:00",
-   "has_odds": true,
-   "odds_bookmaker": "365Scores",
-   "is_cup": false,
-   "result": "hit",
-   "clear": false,
-   "below_bar": true
-  },
-  {
-   "id": 4866885,
-   "s365_competition_id": 549,
-   "competition_name": "UAE Pro League",
-   "start_time": "2026-12-24T12:50:00+00:00",
-   "status_group": 2,
-   "round": "Round",
-   "home": {
-    "id": 8349,
-    "name": "Al Nasr Dubai"
-   },
-   "away": {
-    "id": 11134,
-    "name": "Khor Fakkan"
-   },
-   "home_score": 3.0,
-   "away_score": 1.0,
-   "model": {
-    "lambda_home": 2.15,
-    "lambda_away": 1.26,
-    "expected_goals": 3.41,
-    "sample_factor": 1.0,
-    "probs": {
-     "HOME": 0.5773,
-     "DRAW": 0.2049,
-     "AWAY": 0.2178,
-     "1X": 0.7822,
-     "X2": 0.4227,
-     "12": 0.7951,
-     "OVER25": 0.6617,
-     "UNDER25": 0.3383,
-     "BTTS_YES": 0.6324,
-     "BTTS_NO": 0.3676
-    }
-   },
-   "pick": {
-    "selection": "HOME",
-    "family": "1x2",
-    "label": "Vitória do Al Nasr Dubai",
-    "model_prob": 0.5773,
-    "trend_alignment": 0.008,
-    "confidence": 32,
-    "eligible": true,
-    "odd": 1.49,
-    "low_conviction": true
-   },
-   "alt_markets": [
-    {
-     "selection": "OVER25",
-     "family": "over_under",
-     "label": "Mais de 2.5 gols",
-     "model_prob": 0.6617,
-     "trend_alignment": 0.56,
-     "confidence": 41,
-     "eligible": true,
-     "odd": 2.2
-    },
-    {
-     "selection": "BTTS_YES",
-     "family": "btts",
-     "label": "Ambos os times marcam",
-     "model_prob": 0.6324,
-     "trend_alignment": 0.56,
-     "confidence": 37,
-     "eligible": true,
-     "odd": null
-    },
-    {
-     "selection": "1X",
-     "family": "double_chance",
-     "label": "Dupla chance: Al Nasr Dubai ou empate (1X)",
-     "model_prob": 0.7822,
-     "trend_alignment": 0.008,
-     "confidence": 32,
-     "eligible": true,
-     "odd": 1.18
-    },
-    {
-     "selection": "AWAY",
-     "family": "1x2",
-     "label": "Vitória do Khor Fakkan",
-     "model_prob": 0.2178,
-     "trend_alignment": 0.059,
-     "confidence": 2,
-     "eligible": false,
-     "odd": 4.73
-    }
-   ],
-   "trends": [
-    {
-     "label": "Perdeu 3 dos últimos 5",
-     "strength": 0.52,
-     "favors": "AWAY",
-     "team": "Al Nasr Dubai",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Ambos marcaram em 5 dos últimos 5",
-     "strength": 0.5,
-     "favors": "BTTS_YES",
-     "team": "Khor Fakkan",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "btts"
-    },
-    {
-     "label": "Só venceu 1 dos últimos 5",
-     "strength": 0.48,
-     "favors": "HOME",
-     "team": "Khor Fakkan",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "winless"
-    },
-    {
-     "label": "Pior defesa da liga (2.4 sofridos/jogo)",
-     "strength": 0.34,
-     "favors": "OVER",
-     "team": "Khor Fakkan",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "def_bottom"
-    },
-    {
-     "label": "Al Nasr Dubai é 9º · Khor Fakkan é 11º",
-     "strength": 0.0,
-     "favors": null,
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "positions"
-    }
-   ],
-   "aligned_trends": [
-    {
-     "label": "Só venceu 1 dos últimos 5",
-     "strength": 0.48,
-     "favors": "HOME",
-     "team": "Khor Fakkan",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "winless"
-    }
-   ],
-   "confidence": 32,
-   "league": {
-    "key": "uae",
-    "name": "UAE Pro League",
-    "country": "Emirados Árabes"
-   },
-   "home_team": {
-    "id": 8349,
-    "name": "Al Nasr Dubai",
-    "position": 9,
-    "played": 10,
-    "points": 11.0,
-    "record": "3V 2E 5D",
-    "goals_for": 13,
-    "goals_against": 12,
-    "last5": "LLLWW",
-    "recent": [
-     {
-      "result": "L",
-      "score": "0-1",
-      "home": false,
-      "opponent": "Al Dhafra",
-      "date": "2026-12-13"
-     },
-     {
-      "result": "L",
-      "score": "0-1",
-      "home": true,
-      "opponent": "Shabab Al Ahly",
-      "date": "2026-12-04"
-     },
-     {
-      "result": "L",
-      "score": "1-2",
-      "home": false,
-      "opponent": "Baniyas",
-      "date": "2026-11-21"
-     },
-     {
-      "result": "W",
-      "score": "4-1",
-      "home": true,
-      "opponent": "Dubai United",
-      "date": "2026-11-08"
-     },
-     {
-      "result": "W",
-      "score": "2-0",
-      "home": true,
-      "opponent": "Hatta Club",
-      "date": "2026-10-17"
-     }
-    ]
-   },
-   "away_team": {
-    "id": 11134,
-    "name": "Khor Fakkan",
-    "position": 11,
-    "played": 10,
-    "points": 9.0,
-    "record": "2V 3E 5D",
-    "goals_for": 16,
-    "goals_against": 24,
-    "last5": "LDDWL",
-    "recent": [
-     {
-      "result": "L",
-      "score": "4-5",
-      "home": true,
-      "opponent": "Ajman Club",
-      "date": "2026-12-13"
-     },
-     {
-      "result": "D",
-      "score": "2-2",
-      "home": false,
-      "opponent": "Sharjah SC",
-      "date": "2026-12-05"
-     },
-     {
-      "result": "D",
-      "score": "1-1",
-      "home": true,
-      "opponent": "Jazira Abu Dhabi",
-      "date": "2026-11-21"
-     },
-     {
-      "result": "W",
-      "score": "2-1",
-      "home": false,
-      "opponent": "Hatta Club",
-      "date": "2026-11-07"
-     },
-     {
-      "result": "L",
-      "score": "2-3",
-      "home": true,
-      "opponent": "Al-Wahda",
-      "date": "2026-10-18"
-     }
-    ]
-   },
-   "kickoff_local": "2026-12-24T09:50:00-03:00",
-   "has_odds": true,
-   "odds_bookmaker": "365Scores",
-   "is_cup": false,
-   "result": "hit",
    "clear": false,
    "below_bar": true
   }

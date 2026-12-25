@@ -1,0 +1,975 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-25T14:35:22.900546-03:00",
+ "version": "0.1.0",
+ "count": 3,
+ "clear_count": 1,
+ "day_total": 10,
+ "games": [
+  {
+   "id": 4740647,
+   "s365_competition_id": 98,
+   "competition_name": "Jupiler Pro League",
+   "start_time": "2026-12-27T18:15:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 1182,
+    "name": "KV Mechelen"
+   },
+   "away": {
+    "id": 1175,
+    "name": "Zulte Waregem"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.48,
+    "lambda_away": 2.2,
+    "expected_goals": 3.68,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.2563,
+     "DRAW": 0.2041,
+     "AWAY": 0.5396,
+     "1X": 0.4604,
+     "X2": 0.7437,
+     "12": 0.7959,
+     "OVER25": 0.7109,
+     "UNDER25": 0.2891,
+     "BTTS_YES": 0.6866,
+     "BTTS_NO": 0.3134
+    }
+   },
+   "pick": {
+    "selection": "X2",
+    "family": "double_chance",
+    "label": "Dupla chance: Zulte Waregem ou empate (X2)",
+    "model_prob": 0.7437,
+    "trend_alignment": 1.0,
+    "confidence": 59,
+    "eligible": true,
+    "odd": 1.44,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.7109,
+     "trend_alignment": 0.807,
+     "confidence": 56,
+     "eligible": true,
+     "odd": 1.8
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Zulte Waregem",
+     "model_prob": 0.5396,
+     "trend_alignment": 1.0,
+     "confidence": 55,
+     "eligible": true,
+     "odd": 2.31
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.6866,
+     "trend_alignment": 0.807,
+     "confidence": 52,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "HOME",
+     "family": "1x2",
+     "label": "Vitória do KV Mechelen",
+     "model_prob": 0.2563,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 2.81
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "AWAY",
+     "team": "KV Mechelen",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Sofreu gol em todos os últimos 5",
+     "strength": 0.4,
+     "favors": "OVER",
+     "team": "KV Mechelen",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "always_concede"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "Zulte Waregem",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Mais de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "OVER",
+     "team": "Zulte Waregem",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "over"
+    },
+    {
+     "label": "Pior defesa da liga (2.2 sofridos/jogo)",
+     "strength": 0.34,
+     "favors": "OVER",
+     "team": "KV Mechelen",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_bottom"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "KV Mechelen",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "KV Mechelen é 16º · Zulte Waregem é 8º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Zulte Waregem está 8 posições à frente",
+     "strength": 0.571,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "AWAY",
+     "team": "KV Mechelen",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "Zulte Waregem",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "KV Mechelen",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Zulte Waregem está 8 posições à frente",
+     "strength": 0.571,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 59,
+   "league": {
+    "key": "belgium",
+    "name": "Jupiler Pro League",
+    "country": "Bélgica"
+   },
+   "home_team": {
+    "id": 1182,
+    "name": "KV Mechelen",
+    "position": 16,
+    "played": 15,
+    "points": 13.0,
+    "record": "3V 4E 8D",
+    "goals_for": 16,
+    "goals_against": 33,
+    "last5": "DLLLL",
+    "recent": [
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "SK Beveren",
+      "date": "2026-12-19"
+     },
+     {
+      "result": "L",
+      "score": "0-4",
+      "home": true,
+      "opponent": "Union St. Gilloise",
+      "date": "2026-12-13"
+     },
+     {
+      "result": "L",
+      "score": "1-3",
+      "home": false,
+      "opponent": "Cercle Brugge",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "L",
+      "score": "1-5",
+      "home": true,
+      "opponent": "Club Brugge",
+      "date": "2026-11-21"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": false,
+      "opponent": "Oud-Heverlee Leuven",
+      "date": "2026-11-07"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 1175,
+    "name": "Zulte Waregem",
+    "position": 8,
+    "played": 15,
+    "points": 19.0,
+    "record": "5V 4E 6D",
+    "goals_for": 23,
+    "goals_against": 27,
+    "last5": "DWWDL",
+    "recent": [
+     {
+      "result": "D",
+      "score": "3-3",
+      "home": false,
+      "opponent": "Cercle Brugge",
+      "date": "2026-12-19"
+     },
+     {
+      "result": "W",
+      "score": "4-2",
+      "home": true,
+      "opponent": "Standard de Liège",
+      "date": "2026-12-12"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": false,
+      "opponent": "Lommel United",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": true,
+      "opponent": "Royal Antwerp FC",
+      "date": "2026-11-21"
+     },
+     {
+      "result": "L",
+      "score": "1-4",
+      "home": false,
+      "opponent": "STVV",
+      "date": "2026-11-08"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-27T15:15:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  },
+  {
+   "id": 4804928,
+   "s365_competition_id": 552,
+   "competition_name": "Premier League",
+   "start_time": "2026-12-27T18:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 22143,
+    "name": "Pyramids"
+   },
+   "away": {
+    "id": 8201,
+    "name": "Zamalek SC"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.31,
+    "lambda_away": 0.74,
+    "expected_goals": 2.05,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.5005,
+     "DRAW": 0.2875,
+     "AWAY": 0.2119,
+     "1X": 0.7881,
+     "X2": 0.4995,
+     "12": 0.7125,
+     "OVER25": 0.3367,
+     "UNDER25": 0.6633,
+     "BTTS_YES": 0.3822,
+     "BTTS_NO": 0.6178
+    }
+   },
+   "pick": {
+    "selection": "1X",
+    "family": "double_chance",
+    "label": "Dupla chance: Pyramids ou empate (1X)",
+    "model_prob": 0.7881,
+    "trend_alignment": 0.945,
+    "confidence": 63,
+    "eligible": true,
+    "odd": 1.21,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "HOME",
+     "family": "1x2",
+     "label": "Vitória do Pyramids",
+     "model_prob": 0.5005,
+     "trend_alignment": 0.945,
+     "confidence": 49,
+     "eligible": true,
+     "odd": 1.72
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.6633,
+     "trend_alignment": 0.322,
+     "confidence": 32,
+     "eligible": true,
+     "odd": 1.66
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.6178,
+     "trend_alignment": 0.322,
+     "confidence": 27,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Zamalek SC",
+     "model_prob": 0.2119,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 4.31
+    }
+   ],
+   "trends": [
+    {
+     "label": "Invicto em 6 dos últimos 6",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Menos de 2.5 gols em 5 dos últimos 6",
+     "strength": 0.483,
+     "favors": "UNDER",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "under"
+    },
+    {
+     "label": "Invicto há 6+ jogos",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Melhor defesa da liga (0.3 sofridos/jogo)",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Só 0 derrota(s) em 12 jogos no campeonato",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "Melhor ataque da liga (2.1 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "HOME",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Invicto em 5 dos últimos 6",
+     "strength": 0.492,
+     "favors": "AWAY",
+     "team": "Zamalek SC",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "2ª melhor defesa da liga (0.6 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "AWAY",
+     "team": "Zamalek SC",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Só 2 derrota(s) em 12 jogos no campeonato",
+     "strength": 0.34,
+     "favors": "AWAY",
+     "team": "Zamalek SC",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "Pyramids é 1º · Zamalek SC é 3º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Invicto em 6 dos últimos 6",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Invicto há 6+ jogos",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Melhor defesa da liga (0.3 sofridos/jogo)",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Só 0 derrota(s) em 12 jogos no campeonato",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "Melhor ataque da liga (2.1 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "HOME",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    }
+   ],
+   "confidence": 63,
+   "league": {
+    "key": "egypt",
+    "name": "Premier League",
+    "country": "Egito"
+   },
+   "home_team": {
+    "id": 22143,
+    "name": "Pyramids",
+    "position": 1,
+    "played": 12,
+    "points": 34.0,
+    "record": "11V 1E 0D",
+    "goals_for": 25,
+    "goals_against": 4,
+    "last5": "DDWWW",
+    "recent": [
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": false,
+      "opponent": "Smouha",
+      "date": "2026-12-23"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Al Hilal Omdurman",
+      "date": "2026-12-18"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "National Bank Of Egypt",
+      "date": "2026-12-14"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": false,
+      "opponent": "Petrojet",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": false,
+      "opponent": "Al Ahly SC",
+      "date": "2026-11-23"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 8201,
+    "name": "Zamalek SC",
+    "position": 3,
+    "played": 12,
+    "points": 26.0,
+    "record": "8V 2E 2D",
+    "goals_for": 15,
+    "goals_against": 7,
+    "last5": "WWLDW",
+    "recent": [
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "El Geish",
+      "date": "2026-12-23"
+     },
+     {
+      "result": "W",
+      "score": "3-1",
+      "home": true,
+      "opponent": "Young Africans",
+      "date": "2026-12-19"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": false,
+      "opponent": "Smouha",
+      "date": "2026-12-14"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Al Masry",
+      "date": "2026-12-09"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": false,
+      "opponent": "El Gounah",
+      "date": "2026-11-23"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-27T15:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  },
+  {
+   "id": 4741939,
+   "s365_competition_id": 7,
+   "competition_name": "Premier League",
+   "start_time": "2026-12-27T19:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 10,
+    "name": "Crystal Palace"
+   },
+   "away": {
+    "id": 104,
+    "name": "Arsenal"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.53,
+    "lambda_away": 2.24,
+    "expected_goals": 3.77,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.2605,
+     "DRAW": 0.2019,
+     "AWAY": 0.5376,
+     "1X": 0.4624,
+     "X2": 0.7395,
+     "12": 0.7981,
+     "OVER25": 0.7264,
+     "UNDER25": 0.2736,
+     "BTTS_YES": 0.7002,
+     "BTTS_NO": 0.2998
+    }
+   },
+   "pick": {
+    "selection": "X2",
+    "family": "double_chance",
+    "label": "Dupla chance: Arsenal ou empate (X2)",
+    "model_prob": 0.7395,
+    "trend_alignment": 1.0,
+    "confidence": 59,
+    "eligible": true,
+    "odd": 1.09,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.7264,
+     "trend_alignment": 1.0,
+     "confidence": 64,
+     "eligible": true,
+     "odd": 1.56
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.7002,
+     "trend_alignment": 1.0,
+     "confidence": 61,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Arsenal",
+     "model_prob": 0.5376,
+     "trend_alignment": 1.0,
+     "confidence": 54,
+     "eligible": true,
+     "odd": 1.41
+    },
+    {
+     "selection": "HOME",
+     "family": "1x2",
+     "label": "Vitória do Crystal Palace",
+     "model_prob": 0.2605,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 8.0
+    }
+   ],
+   "trends": [
+    {
+     "label": "Mais de 2.5 gols em 6 dos últimos 6",
+     "strength": 0.55,
+     "favors": "OVER",
+     "team": "Crystal Palace",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "over"
+    },
+    {
+     "label": "Ambos marcaram em 6 dos últimos 6",
+     "strength": 0.5,
+     "favors": "BTTS_YES",
+     "team": "Crystal Palace",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "btts"
+    },
+    {
+     "label": "Ambos marcaram em 6 dos últimos 6",
+     "strength": 0.5,
+     "favors": "BTTS_YES",
+     "team": "Arsenal",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "btts"
+    },
+    {
+     "label": "Invicto em 5 dos últimos 6",
+     "strength": 0.492,
+     "favors": "AWAY",
+     "team": "Arsenal",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Só 1 derrota(s) em 16 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "AWAY",
+     "team": "Arsenal",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "3ª melhor defesa da liga (0.9 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "AWAY",
+     "team": "Arsenal",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Pior defesa da liga (2.4 sofridos/jogo)",
+     "strength": 0.34,
+     "favors": "OVER",
+     "team": "Crystal Palace",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_bottom"
+    },
+    {
+     "label": "Crystal Palace é 18º · Arsenal é 1º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Arsenal está 17 posições à frente",
+     "strength": 0.8,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Invicto em 5 dos últimos 6",
+     "strength": 0.492,
+     "favors": "AWAY",
+     "team": "Arsenal",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Só 1 derrota(s) em 16 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "AWAY",
+     "team": "Arsenal",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "3ª melhor defesa da liga (0.9 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "AWAY",
+     "team": "Arsenal",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Arsenal está 17 posições à frente",
+     "strength": 0.8,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 59,
+   "league": {
+    "key": "epl",
+    "name": "Premier League",
+    "country": "Inglaterra"
+   },
+   "home_team": {
+    "id": 10,
+    "name": "Crystal Palace",
+    "position": 18,
+    "played": 16,
+    "points": 12.0,
+    "record": "3V 3E 10D",
+    "goals_for": 22,
+    "goals_against": 38,
+    "last5": "DWDDL",
+    "recent": [
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": false,
+      "opponent": "Sunderland",
+      "date": "2026-12-20"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": true,
+      "opponent": "Manchester United",
+      "date": "2026-12-13"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": false,
+      "opponent": "Jagiellonia",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "D",
+      "score": "3-3",
+      "home": false,
+      "opponent": "Aston Villa",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": false,
+      "opponent": "Chelsea",
+      "date": "2026-12-02"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 104,
+    "name": "Arsenal",
+    "position": 1,
+    "played": 16,
+    "points": 37.0,
+    "record": "11V 4E 1D",
+    "goals_for": 28,
+    "goals_against": 14,
+    "last5": "WWLDD",
+    "recent": [
+     {
+      "result": "W",
+      "score": "3-2",
+      "home": true,
+      "opponent": "Manchester United",
+      "date": "2026-12-20"
+     },
+     {
+      "result": "W",
+      "score": "4-1",
+      "home": true,
+      "opponent": "Bournemouth",
+      "date": "2026-12-13"
+     },
+     {
+      "result": "L",
+      "score": "2-4",
+      "home": true,
+      "opponent": "Real Madrid",
+      "date": "2026-12-09"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Tottenham",
+      "date": "2026-12-06"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Brentford",
+      "date": "2026-12-02"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-27T16:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  }
+ ]
+}
