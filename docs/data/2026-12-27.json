@@ -1,320 +1,11 @@
 {
  "date": "2026-12-27",
- "generated_at": "2026-12-26T13:49:24.262557-03:00",
+ "generated_at": "2026-12-26T20:24:38.291709-03:00",
  "version": "0.1.0",
  "count": 3,
- "clear_count": 1,
+ "clear_count": 0,
  "day_total": 10,
  "games": [
-  {
-   "id": 4740647,
-   "s365_competition_id": 98,
-   "competition_name": "Jupiler Pro League",
-   "start_time": "2026-12-27T18:15:00+00:00",
-   "status_group": 2,
-   "round": "Round",
-   "home": {
-    "id": 1182,
-    "name": "KV Mechelen"
-   },
-   "away": {
-    "id": 1175,
-    "name": "Zulte Waregem"
-   },
-   "home_score": -1.0,
-   "away_score": -1.0,
-   "model": {
-    "lambda_home": 1.48,
-    "lambda_away": 2.2,
-    "expected_goals": 3.68,
-    "sample_factor": 1.0,
-    "probs": {
-     "HOME": 0.2555,
-     "DRAW": 0.2039,
-     "AWAY": 0.5405,
-     "1X": 0.4595,
-     "X2": 0.7445,
-     "12": 0.7961,
-     "OVER25": 0.7112,
-     "UNDER25": 0.2888,
-     "BTTS_YES": 0.6866,
-     "BTTS_NO": 0.3134
-    }
-   },
-   "pick": {
-    "selection": "X2",
-    "family": "double_chance",
-    "label": "Dupla chance: Zulte Waregem ou empate (X2)",
-    "model_prob": 0.7445,
-    "trend_alignment": 1.0,
-    "confidence": 59,
-    "eligible": true,
-    "odd": 1.44,
-    "low_conviction": false
-   },
-   "alt_markets": [
-    {
-     "selection": "OVER25",
-     "family": "over_under",
-     "label": "Mais de 2.5 gols",
-     "model_prob": 0.7112,
-     "trend_alignment": 0.807,
-     "confidence": 56,
-     "eligible": true,
-     "odd": 1.8
-    },
-    {
-     "selection": "AWAY",
-     "family": "1x2",
-     "label": "Vitória do Zulte Waregem",
-     "model_prob": 0.5405,
-     "trend_alignment": 1.0,
-     "confidence": 55,
-     "eligible": true,
-     "odd": 2.31
-    },
-    {
-     "selection": "BTTS_YES",
-     "family": "btts",
-     "label": "Ambos os times marcam",
-     "model_prob": 0.6866,
-     "trend_alignment": 0.807,
-     "confidence": 52,
-     "eligible": true,
-     "odd": null
-    },
-    {
-     "selection": "HOME",
-     "family": "1x2",
-     "label": "Vitória do KV Mechelen",
-     "model_prob": 0.2555,
-     "trend_alignment": 0.0,
-     "confidence": 0,
-     "eligible": false,
-     "odd": 2.81
-    }
-   ],
-   "trends": [
-    {
-     "label": "Perdeu 4 dos últimos 5",
-     "strength": 0.61,
-     "favors": "AWAY",
-     "team": "KV Mechelen",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Sofreu gol em todos os últimos 5",
-     "strength": 0.4,
-     "favors": "OVER",
-     "team": "KV Mechelen",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "always_concede"
-    },
-    {
-     "label": "Invicto em 4 dos últimos 5",
-     "strength": 0.48,
-     "favors": "AWAY",
-     "team": "Zulte Waregem",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "unbeaten"
-    },
-    {
-     "label": "Mais de 2.5 gols em 4 dos últimos 5",
-     "strength": 0.47,
-     "favors": "OVER",
-     "team": "Zulte Waregem",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "over"
-    },
-    {
-     "label": "Pior defesa da liga (2.2 sofridos/jogo)",
-     "strength": 0.34,
-     "favors": "OVER",
-     "team": "KV Mechelen",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "def_bottom"
-    },
-    {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
-     "favors": "AWAY",
-     "team": "KV Mechelen",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "winless_streak"
-    },
-    {
-     "label": "KV Mechelen é 16º · Zulte Waregem é 8º",
-     "strength": 0.0,
-     "favors": null,
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "positions"
-    },
-    {
-     "label": "Zulte Waregem está 8 posições à frente",
-     "strength": 0.571,
-     "favors": "AWAY",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "aligned_trends": [
-    {
-     "label": "Perdeu 4 dos últimos 5",
-     "strength": 0.61,
-     "favors": "AWAY",
-     "team": "KV Mechelen",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Invicto em 4 dos últimos 5",
-     "strength": 0.48,
-     "favors": "AWAY",
-     "team": "Zulte Waregem",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "unbeaten"
-    },
-    {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
-     "favors": "AWAY",
-     "team": "KV Mechelen",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "winless_streak"
-    },
-    {
-     "label": "Zulte Waregem está 8 posições à frente",
-     "strength": 0.571,
-     "favors": "AWAY",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "confidence": 59,
-   "league": {
-    "key": "belgium",
-    "name": "Jupiler Pro League",
-    "country": "Bélgica"
-   },
-   "home_team": {
-    "id": 1182,
-    "name": "KV Mechelen",
-    "position": 16,
-    "played": 15,
-    "points": 13.0,
-    "record": "3V 4E 8D",
-    "goals_for": 16,
-    "goals_against": 33,
-    "last5": "DLLLL",
-    "recent": [
-     {
-      "result": "D",
-      "score": "1-1",
-      "home": false,
-      "opponent": "SK Beveren",
-      "date": "2026-12-19"
-     },
-     {
-      "result": "L",
-      "score": "0-4",
-      "home": true,
-      "opponent": "Union St. Gilloise",
-      "date": "2026-12-13"
-     },
-     {
-      "result": "L",
-      "score": "1-3",
-      "home": false,
-      "opponent": "Cercle Brugge",
-      "date": "2026-11-28"
-     },
-     {
-      "result": "L",
-      "score": "1-5",
-      "home": true,
-      "opponent": "Club Brugge",
-      "date": "2026-11-21"
-     },
-     {
-      "result": "L",
-      "score": "0-2",
-      "home": false,
-      "opponent": "Oud-Heverlee Leuven",
-      "date": "2026-11-07"
-     }
-    ]
-   },
-   "away_team": {
-    "id": 1175,
-    "name": "Zulte Waregem",
-    "position": 8,
-    "played": 15,
-    "points": 19.0,
-    "record": "5V 4E 6D",
-    "goals_for": 23,
-    "goals_against": 27,
-    "last5": "DWWDL",
-    "recent": [
-     {
-      "result": "D",
-      "score": "3-3",
-      "home": false,
-      "opponent": "Cercle Brugge",
-      "date": "2026-12-19"
-     },
-     {
-      "result": "W",
-      "score": "4-2",
-      "home": true,
-      "opponent": "Standard de Liège",
-      "date": "2026-12-12"
-     },
-     {
-      "result": "W",
-      "score": "1-0",
-      "home": false,
-      "opponent": "Lommel United",
-      "date": "2026-11-28"
-     },
-     {
-      "result": "D",
-      "score": "2-2",
-      "home": true,
-      "opponent": "Royal Antwerp FC",
-      "date": "2026-11-21"
-     },
-     {
-      "result": "L",
-      "score": "1-4",
-      "home": false,
-      "opponent": "STVV",
-      "date": "2026-11-08"
-     }
-    ]
-   },
-   "kickoff_local": "2026-12-27T15:15:00-03:00",
-   "has_odds": true,
-   "odds_bookmaker": "365Scores",
-   "is_cup": false,
-   "result": "pending",
-   "clear": true
-  },
   {
    "id": 4804928,
    "s365_competition_id": 552,
@@ -653,6 +344,316 @@
    "below_bar": true
   },
   {
+   "id": 4740647,
+   "s365_competition_id": 98,
+   "competition_name": "Jupiler Pro League",
+   "start_time": "2026-12-27T18:15:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 1182,
+    "name": "KV Mechelen"
+   },
+   "away": {
+    "id": 1175,
+    "name": "Zulte Waregem"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.47,
+    "lambda_away": 2.22,
+    "expected_goals": 3.69,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.2527,
+     "DRAW": 0.2031,
+     "AWAY": 0.5442,
+     "1X": 0.4558,
+     "X2": 0.7473,
+     "12": 0.7969,
+     "OVER25": 0.7125,
+     "UNDER25": 0.2875,
+     "BTTS_YES": 0.6866,
+     "BTTS_NO": 0.3134
+    }
+   },
+   "pick": {
+    "selection": "X2",
+    "family": "double_chance",
+    "label": "Dupla chance: Zulte Waregem ou empate (X2)",
+    "model_prob": 0.7473,
+    "trend_alignment": 1.0,
+    "confidence": 60,
+    "eligible": true,
+    "odd": 1.44,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.7125,
+     "trend_alignment": 0.807,
+     "confidence": 56,
+     "eligible": true,
+     "odd": 1.8
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Zulte Waregem",
+     "model_prob": 0.5442,
+     "trend_alignment": 1.0,
+     "confidence": 55,
+     "eligible": true,
+     "odd": 2.31
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.6866,
+     "trend_alignment": 0.807,
+     "confidence": 52,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "HOME",
+     "family": "1x2",
+     "label": "Vitória do KV Mechelen",
+     "model_prob": 0.2527,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 2.81
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "AWAY",
+     "team": "KV Mechelen",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Sofreu gol em todos os últimos 5",
+     "strength": 0.4,
+     "favors": "OVER",
+     "team": "KV Mechelen",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "always_concede"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "Zulte Waregem",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Mais de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "OVER",
+     "team": "Zulte Waregem",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "over"
+    },
+    {
+     "label": "Pior defesa da liga (2.2 sofridos/jogo)",
+     "strength": 0.34,
+     "favors": "OVER",
+     "team": "KV Mechelen",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_bottom"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "KV Mechelen",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "KV Mechelen é 16º · Zulte Waregem é 9º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Zulte Waregem está 7 posições à frente",
+     "strength": 0.5,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "AWAY",
+     "team": "KV Mechelen",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "Zulte Waregem",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "KV Mechelen",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Zulte Waregem está 7 posições à frente",
+     "strength": 0.5,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 60,
+   "league": {
+    "key": "belgium",
+    "name": "Jupiler Pro League",
+    "country": "Bélgica"
+   },
+   "home_team": {
+    "id": 1182,
+    "name": "KV Mechelen",
+    "position": 16,
+    "played": 15,
+    "points": 13.0,
+    "record": "3V 4E 8D",
+    "goals_for": 16,
+    "goals_against": 33,
+    "last5": "DLLLL",
+    "recent": [
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "SK Beveren",
+      "date": "2026-12-19"
+     },
+     {
+      "result": "L",
+      "score": "0-4",
+      "home": true,
+      "opponent": "Union St. Gilloise",
+      "date": "2026-12-13"
+     },
+     {
+      "result": "L",
+      "score": "1-3",
+      "home": false,
+      "opponent": "Cercle Brugge",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "L",
+      "score": "1-5",
+      "home": true,
+      "opponent": "Club Brugge",
+      "date": "2026-11-21"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": false,
+      "opponent": "Oud-Heverlee Leuven",
+      "date": "2026-11-07"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 1175,
+    "name": "Zulte Waregem",
+    "position": 9,
+    "played": 15,
+    "points": 19.0,
+    "record": "5V 4E 6D",
+    "goals_for": 23,
+    "goals_against": 27,
+    "last5": "DWWDL",
+    "recent": [
+     {
+      "result": "D",
+      "score": "3-3",
+      "home": false,
+      "opponent": "Cercle Brugge",
+      "date": "2026-12-19"
+     },
+     {
+      "result": "W",
+      "score": "4-2",
+      "home": true,
+      "opponent": "Standard de Liège",
+      "date": "2026-12-12"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": false,
+      "opponent": "Lommel United",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": true,
+      "opponent": "Royal Antwerp FC",
+      "date": "2026-11-21"
+     },
+     {
+      "result": "L",
+      "score": "1-4",
+      "home": false,
+      "opponent": "STVV",
+      "date": "2026-11-08"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-27T15:15:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  },
+  {
    "id": 4741939,
    "s365_competition_id": 7,
    "competition_name": "Premier League",
@@ -677,14 +678,14 @@
     "probs": {
      "HOME": 0.2602,
      "DRAW": 0.2012,
-     "AWAY": 0.5385,
-     "1X": 0.4615,
+     "AWAY": 0.5387,
+     "1X": 0.4613,
      "X2": 0.7398,
      "12": 0.7988,
-     "OVER25": 0.7294,
-     "UNDER25": 0.2706,
-     "BTTS_YES": 0.7024,
-     "BTTS_NO": 0.2976
+     "OVER25": 0.7297,
+     "UNDER25": 0.2703,
+     "BTTS_YES": 0.7027,
+     "BTTS_NO": 0.2973
     }
    },
    "pick": {
@@ -703,17 +704,17 @@
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.7294,
+     "model_prob": 0.7297,
      "trend_alignment": 1.0,
      "confidence": 65,
      "eligible": true,
-     "odd": 1.56
+     "odd": 1.61
     },
     {
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.7024,
+     "model_prob": 0.7027,
      "trend_alignment": 1.0,
      "confidence": 61,
      "eligible": true,
@@ -723,7 +724,7 @@
      "selection": "AWAY",
      "family": "1x2",
      "label": "Vitória do Arsenal",
-     "model_prob": 0.5385,
+     "model_prob": 0.5387,
      "trend_alignment": 1.0,
      "confidence": 55,
      "eligible": true,
