@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generated_at": "2026-12-25T20:42:39.682680-03:00",
+ "generated_at": "2026-12-26T13:49:24.262557-03:00",
  "version": "0.1.0",
  "count": 3,
  "clear_count": 1,
@@ -29,14 +29,14 @@
     "expected_goals": 3.68,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.2563,
-     "DRAW": 0.2041,
-     "AWAY": 0.5396,
-     "1X": 0.4604,
-     "X2": 0.7437,
-     "12": 0.7959,
-     "OVER25": 0.7109,
-     "UNDER25": 0.2891,
+     "HOME": 0.2555,
+     "DRAW": 0.2039,
+     "AWAY": 0.5405,
+     "1X": 0.4595,
+     "X2": 0.7445,
+     "12": 0.7961,
+     "OVER25": 0.7112,
+     "UNDER25": 0.2888,
      "BTTS_YES": 0.6866,
      "BTTS_NO": 0.3134
     }
@@ -45,7 +45,7 @@
     "selection": "X2",
     "family": "double_chance",
     "label": "Dupla chance: Zulte Waregem ou empate (X2)",
-    "model_prob": 0.7437,
+    "model_prob": 0.7445,
     "trend_alignment": 1.0,
     "confidence": 59,
     "eligible": true,
@@ -57,7 +57,7 @@
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.7109,
+     "model_prob": 0.7112,
      "trend_alignment": 0.807,
      "confidence": 56,
      "eligible": true,
@@ -67,7 +67,7 @@
      "selection": "AWAY",
      "family": "1x2",
      "label": "Vitória do Zulte Waregem",
-     "model_prob": 0.5396,
+     "model_prob": 0.5405,
      "trend_alignment": 1.0,
      "confidence": 55,
      "eligible": true,
@@ -87,7 +87,7 @@
      "selection": "HOME",
      "family": "1x2",
      "label": "Vitória do KV Mechelen",
-     "model_prob": 0.2563,
+     "model_prob": 0.2555,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
@@ -670,32 +670,32 @@
    "home_score": -1.0,
    "away_score": -1.0,
    "model": {
-    "lambda_home": 1.53,
-    "lambda_away": 2.24,
-    "expected_goals": 3.77,
+    "lambda_home": 1.54,
+    "lambda_away": 2.25,
+    "expected_goals": 3.79,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.2605,
-     "DRAW": 0.2019,
-     "AWAY": 0.5376,
-     "1X": 0.4624,
-     "X2": 0.7395,
-     "12": 0.7981,
-     "OVER25": 0.7264,
-     "UNDER25": 0.2736,
-     "BTTS_YES": 0.7002,
-     "BTTS_NO": 0.2998
+     "HOME": 0.2602,
+     "DRAW": 0.2012,
+     "AWAY": 0.5385,
+     "1X": 0.4615,
+     "X2": 0.7398,
+     "12": 0.7988,
+     "OVER25": 0.7294,
+     "UNDER25": 0.2706,
+     "BTTS_YES": 0.7024,
+     "BTTS_NO": 0.2976
     }
    },
    "pick": {
     "selection": "X2",
     "family": "double_chance",
     "label": "Dupla chance: Arsenal ou empate (X2)",
-    "model_prob": 0.7395,
+    "model_prob": 0.7398,
     "trend_alignment": 1.0,
     "confidence": 59,
     "eligible": true,
-    "odd": 1.09,
+    "odd": 1.1,
     "low_conviction": false
    },
    "alt_markets": [
@@ -703,9 +703,9 @@
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.7264,
+     "model_prob": 0.7294,
      "trend_alignment": 1.0,
-     "confidence": 64,
+     "confidence": 65,
      "eligible": true,
      "odd": 1.56
     },
@@ -713,7 +713,7 @@
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.7002,
+     "model_prob": 0.7024,
      "trend_alignment": 1.0,
      "confidence": 61,
      "eligible": true,
@@ -723,21 +723,21 @@
      "selection": "AWAY",
      "family": "1x2",
      "label": "Vitória do Arsenal",
-     "model_prob": 0.5376,
+     "model_prob": 0.5385,
      "trend_alignment": 1.0,
-     "confidence": 54,
+     "confidence": 55,
      "eligible": true,
-     "odd": 1.41
+     "odd": 1.39
     },
     {
      "selection": "HOME",
      "family": "1x2",
      "label": "Vitória do Crystal Palace",
-     "model_prob": 0.2605,
+     "model_prob": 0.2602,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 8.0
+     "odd": 7.5
     }
    ],
    "trends": [
@@ -805,7 +805,7 @@
      "kind": "def_bottom"
     },
     {
-     "label": "Crystal Palace é 18º · Arsenal é 1º",
+     "label": "Crystal Palace é 19º · Arsenal é 1º",
      "strength": 0.0,
      "favors": null,
      "team": null,
@@ -814,7 +814,7 @@
      "kind": "positions"
     },
     {
-     "label": "Arsenal está 17 posições à frente",
+     "label": "Arsenal está 18 posições à frente",
      "strength": 0.8,
      "favors": "AWAY",
      "team": null,
@@ -852,7 +852,7 @@
      "kind": "def_rank"
     },
     {
-     "label": "Arsenal está 17 posições à frente",
+     "label": "Arsenal está 18 posições à frente",
      "strength": 0.8,
      "favors": "AWAY",
      "team": null,
@@ -870,7 +870,7 @@
    "home_team": {
     "id": 10,
     "name": "Crystal Palace",
-    "position": 18,
+    "position": 19,
     "played": 16,
     "points": 12.0,
     "record": "3V 3E 10D",

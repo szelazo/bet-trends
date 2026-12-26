@@ -1,0 +1,966 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-26T13:49:25.024473-03:00",
+ "version": "0.1.0",
+ "count": 3,
+ "clear_count": 1,
+ "day_total": 7,
+ "games": [
+  {
+   "id": 4757244,
+   "s365_competition_id": 73,
+   "competition_name": "Liga Portugal",
+   "start_time": "2026-12-28T18:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 892,
+    "name": "Maritimo"
+   },
+   "away": {
+    "id": 895,
+    "name": "SC Braga"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.28,
+    "lambda_away": 1.87,
+    "expected_goals": 3.15,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.2621,
+     "DRAW": 0.2261,
+     "AWAY": 0.5117,
+     "1X": 0.4883,
+     "X2": 0.7379,
+     "12": 0.7739,
+     "OVER25": 0.6085,
+     "UNDER25": 0.3915,
+     "BTTS_YES": 0.61,
+     "BTTS_NO": 0.39
+    }
+   },
+   "pick": {
+    "selection": "X2",
+    "family": "double_chance",
+    "label": "Dupla chance: SC Braga ou empate (X2)",
+    "model_prob": 0.7379,
+    "trend_alignment": 1.0,
+    "confidence": 58,
+    "eligible": true,
+    "odd": 1.18,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do SC Braga",
+     "model_prob": 0.5117,
+     "trend_alignment": 1.0,
+     "confidence": 52,
+     "eligible": true,
+     "odd": 1.6
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.6085,
+     "trend_alignment": 0.8,
+     "confidence": 42,
+     "eligible": true,
+     "odd": 1.94
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.61,
+     "trend_alignment": 0.8,
+     "confidence": 42,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "HOME",
+     "family": "1x2",
+     "label": "Vitória do Maritimo",
+     "model_prob": 0.2621,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 4.96
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "AWAY",
+     "team": "Maritimo",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Ambos marcaram em 4 dos últimos 5",
+     "strength": 0.43,
+     "favors": "BTTS_YES",
+     "team": "Maritimo",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "btts"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "SC Braga",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Ambos marcaram em 4 dos últimos 5",
+     "strength": 0.43,
+     "favors": "BTTS_YES",
+     "team": "SC Braga",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "btts"
+    },
+    {
+     "label": "Pior defesa da liga (2.1 sofridos/jogo)",
+     "strength": 0.34,
+     "favors": "OVER",
+     "team": "Maritimo",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_bottom"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "Maritimo",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Maritimo é 17º · SC Braga é 6º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "SC Braga está 11 posições à frente",
+     "strength": 0.786,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "AWAY",
+     "team": "Maritimo",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "SC Braga",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "Maritimo",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "SC Braga está 11 posições à frente",
+     "strength": 0.786,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 58,
+   "league": {
+    "key": "liga_pt",
+    "name": "Liga Portugal",
+    "country": "Portugal"
+   },
+   "home_team": {
+    "id": 892,
+    "name": "Maritimo",
+    "position": 17,
+    "played": 14,
+    "points": 9.0,
+    "record": "2V 3E 9D",
+    "goals_for": 14,
+    "goals_against": 29,
+    "last5": "DLLLL",
+    "recent": [
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Estrela da Amadora",
+      "date": "2026-12-20"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": true,
+      "opponent": "Rio Ave",
+      "date": "2026-12-12"
+     },
+     {
+      "result": "L",
+      "score": "2-3",
+      "home": false,
+      "opponent": "Sporting CP",
+      "date": "2026-12-04"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": true,
+      "opponent": "Nacional Madeira",
+      "date": "2026-11-27"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": true,
+      "opponent": "Santa Clara",
+      "date": "2026-11-01"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 895,
+    "name": "SC Braga",
+    "position": 6,
+    "played": 15,
+    "points": 24.0,
+    "record": "7V 3E 5D",
+    "goals_for": 22,
+    "goals_against": 19,
+    "last5": "WLWDW",
+    "recent": [
+     {
+      "result": "W",
+      "score": "3-2",
+      "home": true,
+      "opponent": "Viseu",
+      "date": "2026-12-22"
+     },
+     {
+      "result": "L",
+      "score": "2-3",
+      "home": false,
+      "opponent": "Benfica",
+      "date": "2026-12-14"
+     },
+     {
+      "result": "W",
+      "score": "3-2",
+      "home": true,
+      "opponent": "Arouca",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Casa Pia AC",
+      "date": "2026-11-30"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": false,
+      "opponent": "Rio Ave",
+      "date": "2026-11-08"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-28T15:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  },
+  {
+   "id": 4757246,
+   "s365_competition_id": 73,
+   "competition_name": "Liga Portugal",
+   "start_time": "2026-12-28T20:45:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 887,
+    "name": "FC Porto"
+   },
+   "away": {
+    "id": 894,
+    "name": "Nacional Madeira"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 2.43,
+    "lambda_away": 0.87,
+    "expected_goals": 3.31,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.7165,
+     "DRAW": 0.1675,
+     "AWAY": 0.1161,
+     "1X": 0.8839,
+     "X2": 0.2835,
+     "12": 0.8325,
+     "OVER25": 0.6413,
+     "UNDER25": 0.3587,
+     "BTTS_YES": 0.5315,
+     "BTTS_NO": 0.4685
+    }
+   },
+   "pick": {
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do FC Porto",
+    "model_prob": 0.7165,
+    "trend_alignment": 1.0,
+    "confidence": 78,
+    "eligible": true,
+    "odd": 1.08,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: FC Porto ou empate (1X)",
+     "model_prob": 0.8839,
+     "trend_alignment": 1.0,
+     "confidence": 78,
+     "eligible": true,
+     "odd": 1.01
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.6413,
+     "trend_alignment": 0.322,
+     "confidence": 30,
+     "eligible": true,
+     "odd": 1.84
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.5315,
+     "trend_alignment": 0.322,
+     "confidence": 15,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Nacional Madeira",
+     "model_prob": 0.1161,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 19.0
+    }
+   ],
+   "trends": [
+    {
+     "label": "Venceu 5 dos últimos 6",
+     "strength": 0.667,
+     "favors": "HOME",
+     "team": "FC Porto",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "Mais de 2.5 gols em 5 dos últimos 6",
+     "strength": 0.483,
+     "favors": "OVER",
+     "team": "FC Porto",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "over"
+    },
+    {
+     "label": "3 vitórias seguidas",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "FC Porto",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "win_streak"
+    },
+    {
+     "label": "Melhor defesa da liga (0.8 sofridos/jogo)",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "FC Porto",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Só 0 derrota(s) em 15 jogos no campeonato",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "FC Porto",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "2º melhor ataque da liga (2.5 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "HOME",
+     "team": "FC Porto",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "Nacional Madeira",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "FC Porto é 1º · Nacional Madeira é 11º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "FC Porto está 10 posições à frente",
+     "strength": 0.714,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Venceu 5 dos últimos 6",
+     "strength": 0.667,
+     "favors": "HOME",
+     "team": "FC Porto",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "wins"
+    },
+    {
+     "label": "3 vitórias seguidas",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "FC Porto",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "win_streak"
+    },
+    {
+     "label": "Melhor defesa da liga (0.8 sofridos/jogo)",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "FC Porto",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Só 0 derrota(s) em 15 jogos no campeonato",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "FC Porto",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "2º melhor ataque da liga (2.5 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "HOME",
+     "team": "FC Porto",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "FC Porto está 10 posições à frente",
+     "strength": 0.714,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 78,
+   "league": {
+    "key": "liga_pt",
+    "name": "Liga Portugal",
+    "country": "Portugal"
+   },
+   "home_team": {
+    "id": 887,
+    "name": "FC Porto",
+    "position": 1,
+    "played": 15,
+    "points": 43.0,
+    "record": "14V 1E 0D",
+    "goals_for": 38,
+    "goals_against": 12,
+    "last5": "WWWDW",
+    "recent": [
+     {
+      "result": "W",
+      "score": "4-3",
+      "home": false,
+      "opponent": "Famalicão",
+      "date": "2026-12-21"
+     },
+     {
+      "result": "W",
+      "score": "3-2",
+      "home": true,
+      "opponent": "Estrela da Amadora",
+      "date": "2026-12-13"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": false,
+      "opponent": "Liverpool",
+      "date": "2026-12-09"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": false,
+      "opponent": "Santa Clara",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Sporting CP",
+      "date": "2026-11-29"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 894,
+    "name": "Nacional Madeira",
+    "position": 11,
+    "played": 15,
+    "points": 17.0,
+    "record": "5V 2E 8D",
+    "goals_for": 15,
+    "goals_against": 25,
+    "last5": "DWLWW",
+    "recent": [
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Moreirense",
+      "date": "2026-12-20"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": false,
+      "opponent": "Casa Pia AC",
+      "date": "2026-12-13"
+     },
+     {
+      "result": "L",
+      "score": "0-4",
+      "home": true,
+      "opponent": "Benfica",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": false,
+      "opponent": "Maritimo",
+      "date": "2026-11-27"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Viseu",
+      "date": "2026-11-08"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-28T17:45:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  },
+  {
+   "id": 4804933,
+   "s365_competition_id": 552,
+   "competition_name": "Premier League",
+   "start_time": "2026-12-28T15:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 8308,
+    "name": "El Gounah"
+   },
+   "away": {
+    "id": 8610,
+    "name": "Ghazl El-Mehalla"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.1,
+    "lambda_away": 1.49,
+    "expected_goals": 2.58,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.2803,
+     "DRAW": 0.2589,
+     "AWAY": 0.4608,
+     "1X": 0.5392,
+     "X2": 0.7197,
+     "12": 0.7411,
+     "OVER25": 0.4777,
+     "UNDER25": 0.5223,
+     "BTTS_YES": 0.5159,
+     "BTTS_NO": 0.4841
+    }
+   },
+   "pick": {
+    "selection": "X2",
+    "family": "double_chance",
+    "label": "Dupla chance: Ghazl El-Mehalla ou empate (X2)",
+    "model_prob": 0.7197,
+    "trend_alignment": 1.0,
+    "confidence": 56,
+    "eligible": true,
+    "odd": 1.41,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Ghazl El-Mehalla",
+     "model_prob": 0.4608,
+     "trend_alignment": 1.0,
+     "confidence": 47,
+     "eligible": true,
+     "odd": 2.54
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.5159,
+     "trend_alignment": 0.713,
+     "confidence": 27,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.4777,
+     "trend_alignment": 0.713,
+     "confidence": 25,
+     "eligible": false,
+     "odd": 1.63
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.5223,
+     "trend_alignment": 0.0,
+     "confidence": 3,
+     "eligible": false,
+     "odd": 2.22
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "AWAY",
+     "team": "El Gounah",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Ambos marcaram em 4 dos últimos 5",
+     "strength": 0.43,
+     "favors": "BTTS_YES",
+     "team": "El Gounah",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "btts"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "Ghazl El-Mehalla",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Marcou em todos os últimos 5",
+     "strength": 0.3,
+     "favors": "OVER",
+     "team": "Ghazl El-Mehalla",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "always_score"
+    },
+    {
+     "label": "Pior defesa da liga (1.8 sofridos/jogo)",
+     "strength": 0.34,
+     "favors": "OVER",
+     "team": "El Gounah",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_bottom"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "El Gounah",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "El Gounah é 20º · Ghazl El-Mehalla é 13º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Ghazl El-Mehalla está 7 posições à frente",
+     "strength": 0.5,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "AWAY",
+     "team": "El Gounah",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "Ghazl El-Mehalla",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "El Gounah",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Ghazl El-Mehalla está 7 posições à frente",
+     "strength": 0.5,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 56,
+   "league": {
+    "key": "egypt",
+    "name": "Premier League",
+    "country": "Egito"
+   },
+   "home_team": {
+    "id": 8308,
+    "name": "El Gounah",
+    "position": 20,
+    "played": 12,
+    "points": 4.0,
+    "record": "0V 4E 8D",
+    "goals_for": 9,
+    "goals_against": 22,
+    "last5": "LDLLD",
+    "recent": [
+     {
+      "result": "L",
+      "score": "2-5",
+      "home": false,
+      "opponent": "Al Masry",
+      "date": "2026-12-23"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Abo Qir Semad",
+      "date": "2026-12-15"
+     },
+     {
+      "result": "L",
+      "score": "0-3",
+      "home": false,
+      "opponent": "National Bank Of Egypt",
+      "date": "2026-12-08"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": true,
+      "opponent": "Zamalek SC",
+      "date": "2026-11-23"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Petrol Asyut",
+      "date": "2026-10-30"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 8610,
+    "name": "Ghazl El-Mehalla",
+    "position": 13,
+    "played": 12,
+    "points": 12.0,
+    "record": "3V 3E 6D",
+    "goals_for": 10,
+    "goals_against": 16,
+    "last5": "DDLWW",
+    "recent": [
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Al Mokawloon Al Arab",
+      "date": "2026-12-22"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": false,
+      "opponent": "Al Masry",
+      "date": "2026-12-16"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": true,
+      "opponent": "Al Ahly SC",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Petrojet",
+      "date": "2026-11-25"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": false,
+      "opponent": "Abo Qir Semad",
+      "date": "2026-10-31"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-28T12:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  }
+ ]
+}
