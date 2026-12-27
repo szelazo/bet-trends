@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated_at": "2026-12-27T14:19:17.103720-03:00",
+ "generated_at": "2026-12-27T20:30:35.174348-03:00",
  "version": "0.1.0",
  "count": 3,
  "clear_count": 1,
@@ -675,23 +675,23 @@
     "expected_goals": 2.58,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.2811,
-     "DRAW": 0.2591,
-     "AWAY": 0.4598,
-     "1X": 0.5402,
-     "X2": 0.7189,
-     "12": 0.7409,
-     "OVER25": 0.4775,
-     "UNDER25": 0.5225,
-     "BTTS_YES": 0.5159,
-     "BTTS_NO": 0.4841
+     "HOME": 0.2819,
+     "DRAW": 0.2593,
+     "AWAY": 0.4589,
+     "1X": 0.5411,
+     "X2": 0.7181,
+     "12": 0.7407,
+     "OVER25": 0.4774,
+     "UNDER25": 0.5226,
+     "BTTS_YES": 0.516,
+     "BTTS_NO": 0.484
     }
    },
    "pick": {
     "selection": "X2",
     "family": "double_chance",
     "label": "Dupla chance: Ghazl El-Mehalla ou empate (X2)",
-    "model_prob": 0.7189,
+    "model_prob": 0.7181,
     "trend_alignment": 1.0,
     "confidence": 56,
     "eligible": true,
@@ -703,7 +703,7 @@
      "selection": "AWAY",
      "family": "1x2",
      "label": "Vitória do Ghazl El-Mehalla",
-     "model_prob": 0.4598,
+     "model_prob": 0.4589,
      "trend_alignment": 1.0,
      "confidence": 47,
      "eligible": false,
@@ -713,7 +713,7 @@
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.5159,
+     "model_prob": 0.516,
      "trend_alignment": 0.713,
      "confidence": 27,
      "eligible": false,
@@ -723,21 +723,21 @@
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.4775,
+     "model_prob": 0.4774,
      "trend_alignment": 0.713,
      "confidence": 25,
      "eligible": false,
-     "odd": 1.58
+     "odd": 1.63
     },
     {
      "selection": "UNDER25",
      "family": "over_under",
      "label": "Menos de 2.5 gols",
-     "model_prob": 0.5225,
+     "model_prob": 0.5226,
      "trend_alignment": 0.0,
      "confidence": 3,
      "eligible": false,
-     "odd": 2.27
+     "odd": 2.22
     }
    ],
    "trends": [

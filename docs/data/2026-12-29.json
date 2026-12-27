@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-27T14:19:17.843584-03:00",
+ "generated_at": "2026-12-27T20:30:35.926188-03:00",
  "version": "0.1.0",
  "count": 3,
  "clear_count": 1,
@@ -30,15 +30,15 @@
     "sample_factor": 1.0,
     "probs": {
      "HOME": 0.2425,
-     "DRAW": 0.2268,
-     "AWAY": 0.5307,
-     "1X": 0.4693,
+     "DRAW": 0.227,
+     "AWAY": 0.5305,
+     "1X": 0.4695,
      "X2": 0.7575,
-     "12": 0.7732,
-     "OVER25": 0.5866,
-     "UNDER25": 0.4134,
-     "BTTS_YES": 0.5863,
-     "BTTS_NO": 0.4137
+     "12": 0.773,
+     "OVER25": 0.5858,
+     "UNDER25": 0.4142,
+     "BTTS_YES": 0.5857,
+     "BTTS_NO": 0.4143
     }
    },
    "pick": {
@@ -49,7 +49,7 @@
     "trend_alignment": 1.0,
     "confidence": 61,
     "eligible": true,
-    "odd": 1.18,
+    "odd": 1.19,
     "low_conviction": false
    },
    "alt_markets": [
@@ -57,7 +57,7 @@
      "selection": "AWAY",
      "family": "1x2",
      "label": "Vitória do Manchester City",
-     "model_prob": 0.5307,
+     "model_prob": 0.5305,
      "trend_alignment": 1.0,
      "confidence": 54,
      "eligible": true,
@@ -67,7 +67,7 @@
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.5866,
+     "model_prob": 0.5858,
      "trend_alignment": 0.6,
      "confidence": 32,
      "eligible": false,
@@ -77,7 +77,7 @@
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.5863,
+     "model_prob": 0.5857,
      "trend_alignment": 0.6,
      "confidence": 32,
      "eligible": false,
@@ -365,14 +365,14 @@
     "expected_goals": 2.22,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.2284,
-     "DRAW": 0.2757,
-     "AWAY": 0.4959,
-     "1X": 0.5041,
-     "X2": 0.7716,
-     "12": 0.7243,
-     "OVER25": 0.3836,
-     "UNDER25": 0.6164,
+     "HOME": 0.2288,
+     "DRAW": 0.2759,
+     "AWAY": 0.4953,
+     "1X": 0.5047,
+     "X2": 0.7712,
+     "12": 0.7241,
+     "OVER25": 0.3834,
+     "UNDER25": 0.6166,
      "BTTS_YES": 0.4261,
      "BTTS_NO": 0.5739
     }
@@ -381,11 +381,11 @@
     "selection": "X2",
     "family": "double_chance",
     "label": "Dupla chance: Brighton ou empate (X2)",
-    "model_prob": 0.7716,
+    "model_prob": 0.7712,
     "trend_alignment": 1.0,
     "confidence": 63,
     "eligible": true,
-    "odd": 1.47,
+    "odd": 1.45,
     "low_conviction": false
    },
    "alt_markets": [
@@ -393,17 +393,17 @@
      "selection": "AWAY",
      "family": "1x2",
      "label": "Vitória do Brighton",
-     "model_prob": 0.4959,
+     "model_prob": 0.4953,
      "trend_alignment": 1.0,
      "confidence": 50,
      "eligible": true,
-     "odd": 2.44
+     "odd": 2.49
     },
     {
      "selection": "UNDER25",
      "family": "over_under",
      "label": "Menos de 2.5 gols",
-     "model_prob": 0.6164,
+     "model_prob": 0.6166,
      "trend_alignment": 0.627,
      "confidence": 37,
      "eligible": true,
@@ -423,11 +423,11 @@
      "selection": "HOME",
      "family": "1x2",
      "label": "Vitória do Tottenham",
-     "model_prob": 0.2284,
+     "model_prob": 0.2288,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 2.69
+     "odd": 2.79
     }
    ],
    "trends": [
