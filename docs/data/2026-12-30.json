@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated_at": "2026-12-28T23:46:27.450751-03:00",
+ "generated_at": "2026-12-29T15:41:55.281022-03:00",
  "version": "0.1.0",
  "count": 3,
  "clear_count": 2,
@@ -49,7 +49,7 @@
     "trend_alignment": 1.0,
     "confidence": 71,
     "eligible": true,
-    "odd": 1.5,
+    "odd": 1.48,
     "low_conviction": false
    },
    "alt_markets": [
@@ -61,7 +61,7 @@
      "trend_alignment": 1.0,
      "confidence": 71,
      "eligible": true,
-     "odd": 1.13
+     "odd": 1.11
     },
     {
      "selection": "OVER25",
@@ -71,7 +71,7 @@
      "trend_alignment": 0.6,
      "confidence": 26,
      "eligible": false,
-     "odd": 1.74
+     "odd": 1.81
     },
     {
      "selection": "BTTS_YES",
@@ -91,7 +91,7 @@
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 6.5
+     "odd": 7.0
     }
    ],
    "trends": [
@@ -403,7 +403,7 @@
     "trend_alignment": 1.0,
     "confidence": 67,
     "eligible": true,
-    "odd": 1.6,
+    "odd": 1.62,
     "low_conviction": false
    },
    "alt_markets": [
@@ -415,7 +415,7 @@
      "trend_alignment": 1.0,
      "confidence": 67,
      "eligible": true,
-     "odd": 1.18
+     "odd": 1.19
     },
     {
      "selection": "OVER25",
@@ -714,28 +714,28 @@
    "home_score": -1.0,
    "away_score": -1.0,
    "model": {
-    "lambda_home": 1.79,
+    "lambda_home": 1.8,
     "lambda_away": 0.77,
     "expected_goals": 2.57,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.6171,
-     "DRAW": 0.2263,
-     "AWAY": 0.1566,
-     "1X": 0.8434,
-     "X2": 0.3829,
-     "12": 0.7737,
-     "OVER25": 0.4731,
-     "UNDER25": 0.5269,
-     "BTTS_YES": 0.4486,
-     "BTTS_NO": 0.5514
+     "HOME": 0.6183,
+     "DRAW": 0.2259,
+     "AWAY": 0.1558,
+     "1X": 0.8442,
+     "X2": 0.3817,
+     "12": 0.7741,
+     "OVER25": 0.4735,
+     "UNDER25": 0.5265,
+     "BTTS_YES": 0.4483,
+     "BTTS_NO": 0.5517
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do Jazira Abu Dhabi",
-    "model_prob": 0.6171,
+    "model_prob": 0.6183,
     "trend_alignment": 1.0,
     "confidence": 73,
     "eligible": true,
@@ -747,7 +747,7 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: Jazira Abu Dhabi ou empate (1X)",
-     "model_prob": 0.8434,
+     "model_prob": 0.8442,
      "trend_alignment": 1.0,
      "confidence": 73,
      "eligible": true,
@@ -757,7 +757,7 @@
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.4731,
+     "model_prob": 0.4735,
      "trend_alignment": 0.487,
      "confidence": 17,
      "eligible": false,
@@ -767,7 +767,7 @@
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.4486,
+     "model_prob": 0.4483,
      "trend_alignment": 0.487,
      "confidence": 17,
      "eligible": false,
@@ -777,7 +777,7 @@
      "selection": "BTTS_NO",
      "family": "btts",
      "label": "Ambos marcam: não",
-     "model_prob": 0.5514,
+     "model_prob": 0.5517,
      "trend_alignment": 0.0,
      "confidence": 7,
      "eligible": false,

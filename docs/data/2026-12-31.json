@@ -1,0 +1,866 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-29T15:41:56.025021-03:00",
+ "version": "0.1.0",
+ "count": 3,
+ "clear_count": 1,
+ "day_total": 3,
+ "games": [
+  {
+   "id": 4789389,
+   "s365_competition_id": 649,
+   "competition_name": "Saudi League",
+   "start_time": "2026-12-31T15:10:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 55800,
+    "name": "Al-Kholood"
+   },
+   "away": {
+    "id": 14895,
+    "name": "Al Hazm"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 2.75,
+    "lambda_away": 1.5,
+    "expected_goals": 4.24,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.638,
+     "DRAW": 0.1705,
+     "AWAY": 0.1915,
+     "1X": 0.8085,
+     "X2": 0.362,
+     "12": 0.8295,
+     "OVER25": 0.7951,
+     "UNDER25": 0.2049,
+     "BTTS_YES": 0.7263,
+     "BTTS_NO": 0.2737
+    }
+   },
+   "pick": {
+    "selection": "1X",
+    "family": "double_chance",
+    "label": "Dupla chance: Al-Kholood ou empate (1X)",
+    "model_prob": 0.8085,
+    "trend_alignment": 1.0,
+    "confidence": 68,
+    "eligible": true,
+    "odd": 1.33,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.7951,
+     "trend_alignment": 0.873,
+     "confidence": 69,
+     "eligible": true,
+     "odd": 1.66
+    },
+    {
+     "selection": "HOME",
+     "family": "1x2",
+     "label": "Vitória do Al-Kholood",
+     "model_prob": 0.638,
+     "trend_alignment": 1.0,
+     "confidence": 64,
+     "eligible": true,
+     "odd": 1.97
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.7263,
+     "trend_alignment": 0.873,
+     "confidence": 60,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Al Hazm",
+     "model_prob": 0.1915,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 3.23
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "HOME",
+     "team": "Al Hazm",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Mais de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "OVER",
+     "team": "Al Hazm",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "over"
+    },
+    {
+     "label": "Invicto em 5 dos últimos 5",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Al-Kholood",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Ambos marcaram em 5 dos últimos 5",
+     "strength": 0.5,
+     "favors": "BTTS_YES",
+     "team": "Al-Kholood",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "btts"
+    },
+    {
+     "label": "Pior defesa da liga (2.0 sofridos/jogo)",
+     "strength": 0.34,
+     "favors": "OVER",
+     "team": "Al-Kholood",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_bottom"
+    },
+    {
+     "label": "Invicto há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Al-Kholood",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Al-Kholood é 8º · Al Hazm é 14º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Al-Kholood está 6 posições à frente",
+     "strength": 0.429,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "HOME",
+     "team": "Al Hazm",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Invicto em 5 dos últimos 5",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Al-Kholood",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Invicto há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Al-Kholood",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Al-Kholood está 6 posições à frente",
+     "strength": 0.429,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 68,
+   "league": {
+    "key": "saudi",
+    "name": "Saudi Pro League",
+    "country": "Arábia Saudita"
+   },
+   "home_team": {
+    "id": 55800,
+    "name": "Al-Kholood",
+    "position": 8,
+    "played": 16,
+    "points": 23.0,
+    "record": "6V 5E 5D",
+    "goals_for": 27,
+    "goals_against": 32,
+    "last5": "WDDWW",
+    "recent": [
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": false,
+      "opponent": "Al Fateh",
+      "date": "2026-12-16"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": true,
+      "opponent": "Al Hilal Riyadh",
+      "date": "2026-12-11"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Abha Club",
+      "date": "2026-12-07"
+     },
+     {
+      "result": "W",
+      "score": "3-1",
+      "home": false,
+      "opponent": "NEOM SC",
+      "date": "2026-12-04"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": true,
+      "opponent": "Al Khaleej Club",
+      "date": "2026-11-27"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 14895,
+    "name": "Al Hazm",
+    "position": 14,
+    "played": 16,
+    "points": 13.0,
+    "record": "3V 4E 9D",
+    "goals_for": 22,
+    "goals_against": 31,
+    "last5": "LLWLL",
+    "recent": [
+     {
+      "result": "L",
+      "score": "1-6",
+      "home": true,
+      "opponent": "Qadisiya",
+      "date": "2026-12-15"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": false,
+      "opponent": "Al Ettifaq",
+      "date": "2026-12-12"
+     },
+     {
+      "result": "W",
+      "score": "6-2",
+      "home": false,
+      "opponent": "Al Riyadh SC",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": true,
+      "opponent": "Al Nassr FC Riyadh",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "L",
+      "score": "2-4",
+      "home": false,
+      "opponent": "Al Khaleej Club",
+      "date": "2026-10-29"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-31T12:10:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": true
+  },
+  {
+   "id": 4789390,
+   "s365_competition_id": 649,
+   "competition_name": "Saudi League",
+   "start_time": "2026-12-31T17:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 8593,
+    "name": "Ittihad Jeddah"
+   },
+   "away": {
+    "id": 8941,
+    "name": "Al Taawoun"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.81,
+    "lambda_away": 0.84,
+    "expected_goals": 2.65,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.6045,
+     "DRAW": 0.2261,
+     "AWAY": 0.1694,
+     "1X": 0.8306,
+     "X2": 0.3955,
+     "12": 0.7739,
+     "OVER25": 0.4944,
+     "UNDER25": 0.5056,
+     "BTTS_YES": 0.475,
+     "BTTS_NO": 0.525
+    }
+   },
+   "pick": {
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do Ittihad Jeddah",
+    "model_prob": 0.6045,
+    "trend_alignment": 1.0,
+    "confidence": 71,
+    "eligible": true,
+    "odd": 1.5,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: Ittihad Jeddah ou empate (1X)",
+     "model_prob": 0.8306,
+     "trend_alignment": 1.0,
+     "confidence": 71,
+     "eligible": true,
+     "odd": 1.17
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.4944,
+     "trend_alignment": 0.2,
+     "confidence": 7,
+     "eligible": false,
+     "odd": 1.56
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.475,
+     "trend_alignment": 0.2,
+     "confidence": 7,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.525,
+     "trend_alignment": 0.0,
+     "confidence": 3,
+     "eligible": false,
+     "odd": null
+    }
+   ],
+   "trends": [
+    {
+     "label": "Invicto em 5 dos últimos 5",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Ittihad Jeddah",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Marcou em todos os últimos 5",
+     "strength": 0.3,
+     "favors": "OVER",
+     "team": "Ittihad Jeddah",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "always_score"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "Al Taawoun",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Só 1 derrota(s) em 16 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "HOME",
+     "team": "Ittihad Jeddah",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "Invicto há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Ittihad Jeddah",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Ittihad Jeddah é 5º · Al Taawoun é 16º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Ittihad Jeddah está 11 posições à frente",
+     "strength": 0.786,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Invicto em 5 dos últimos 5",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Ittihad Jeddah",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Só 1 derrota(s) em 16 jogos no campeonato",
+     "strength": 0.42,
+     "favors": "HOME",
+     "team": "Ittihad Jeddah",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "Invicto há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Ittihad Jeddah",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Ittihad Jeddah está 11 posições à frente",
+     "strength": 0.786,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 71,
+   "league": {
+    "key": "saudi",
+    "name": "Saudi Pro League",
+    "country": "Arábia Saudita"
+   },
+   "home_team": {
+    "id": 8593,
+    "name": "Ittihad Jeddah",
+    "position": 5,
+    "played": 16,
+    "points": 33.0,
+    "record": "9V 6E 1D",
+    "goals_for": 31,
+    "goals_against": 18,
+    "last5": "DWDDW",
+    "recent": [
+     {
+      "result": "D",
+      "score": "4-4",
+      "home": true,
+      "opponent": "Al Shabab Riyadh",
+      "date": "2026-12-21"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": false,
+      "opponent": "Al Riyadh SC",
+      "date": "2026-12-17"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Al Ahli Jeddah",
+      "date": "2026-12-11"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": false,
+      "opponent": "Al Khaleej Club",
+      "date": "2026-12-04"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "NEOM SC",
+      "date": "2026-11-27"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 8941,
+    "name": "Al Taawoun",
+    "position": 16,
+    "played": 16,
+    "points": 12.0,
+    "record": "2V 6E 8D",
+    "goals_for": 11,
+    "goals_against": 24,
+    "last5": "WDWLD",
+    "recent": [
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Al Faysaly",
+      "date": "2026-12-18"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": false,
+      "opponent": "NEOM SC",
+      "date": "2026-12-12"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": true,
+      "opponent": "Abha Club",
+      "date": "2026-12-03"
+     },
+     {
+      "result": "L",
+      "score": "1-3",
+      "home": false,
+      "opponent": "Al Ahli Jeddah",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Al Ettifaq",
+      "date": "2026-10-31"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-31T14:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  },
+  {
+   "id": 4789391,
+   "s365_competition_id": 649,
+   "competition_name": "Saudi League",
+   "start_time": "2026-12-31T13:10:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 8943,
+    "name": "Al Ettifaq"
+   },
+   "away": {
+    "id": 20733,
+    "name": "Al Feiha"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.62,
+    "lambda_away": 1.53,
+    "expected_goals": 3.15,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.4024,
+     "DRAW": 0.2361,
+     "AWAY": 0.3615,
+     "1X": 0.6385,
+     "X2": 0.5976,
+     "12": 0.7639,
+     "OVER25": 0.6094,
+     "UNDER25": 0.3906,
+     "BTTS_YES": 0.6282,
+     "BTTS_NO": 0.3718
+    }
+   },
+   "pick": {
+    "selection": "1X",
+    "family": "double_chance",
+    "label": "Dupla chance: Al Ettifaq ou empate (1X)",
+    "model_prob": 0.6385,
+    "trend_alignment": 0.0,
+    "confidence": 12,
+    "eligible": true,
+    "odd": 1.29,
+    "low_conviction": true
+   },
+   "alt_markets": [
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.6282,
+     "trend_alignment": 0.84,
+     "confidence": 46,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.6094,
+     "trend_alignment": 0.84,
+     "confidence": 44,
+     "eligible": true,
+     "odd": 1.72
+    },
+    {
+     "selection": "X2",
+     "family": "double_chance",
+     "label": "Dupla chance: Al Feiha ou empate (X2)",
+     "model_prob": 0.5976,
+     "trend_alignment": 0.347,
+     "confidence": 18,
+     "eligible": false,
+     "odd": 1.87
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Al Feiha",
+     "model_prob": 0.3615,
+     "trend_alignment": 0.347,
+     "confidence": 14,
+     "eligible": false,
+     "odd": 3.5
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "AWAY",
+     "team": "Al Ettifaq",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Ambos marcaram em 4 dos últimos 5",
+     "strength": 0.43,
+     "favors": "BTTS_YES",
+     "team": "Al Ettifaq",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "btts"
+    },
+    {
+     "label": "Ambos marcaram em 4 dos últimos 5",
+     "strength": 0.43,
+     "favors": "BTTS_YES",
+     "team": "Al Feiha",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "btts"
+    },
+    {
+     "label": "Sofreu gol em todos os últimos 5",
+     "strength": 0.4,
+     "favors": "OVER",
+     "team": "Al Feiha",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "always_concede"
+    },
+    {
+     "label": "Al Ettifaq é 9º · Al Feiha é 12º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    }
+   ],
+   "aligned_trends": [],
+   "confidence": 12,
+   "league": {
+    "key": "saudi",
+    "name": "Saudi Pro League",
+    "country": "Arábia Saudita"
+   },
+   "home_team": {
+    "id": 8943,
+    "name": "Al Ettifaq",
+    "position": 9,
+    "played": 16,
+    "points": 22.0,
+    "record": "6V 4E 6D",
+    "goals_for": 22,
+    "goals_against": 25,
+    "last5": "LWLLD",
+    "recent": [
+     {
+      "result": "L",
+      "score": "1-3",
+      "home": false,
+      "opponent": "Al Ahli Jeddah",
+      "date": "2026-12-15"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": true,
+      "opponent": "Al Hazm",
+      "date": "2026-12-12"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": false,
+      "opponent": "Al Shabab Riyadh",
+      "date": "2026-12-03"
+     },
+     {
+      "result": "L",
+      "score": "1-3",
+      "home": true,
+      "opponent": "Al Hilal Riyadh",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Al Taawoun",
+      "date": "2026-10-31"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 20733,
+    "name": "Al Feiha",
+    "position": 12,
+    "played": 16,
+    "points": 15.0,
+    "record": "3V 6E 7D",
+    "goals_for": 22,
+    "goals_against": 28,
+    "last5": "LDWLW",
+    "recent": [
+     {
+      "result": "L",
+      "score": "2-4",
+      "home": true,
+      "opponent": "Al Nassr FC Riyadh",
+      "date": "2026-12-16"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Diriyah",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "W",
+      "score": "3-1",
+      "home": true,
+      "opponent": "Al Fateh",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": false,
+      "opponent": "Qadisiya",
+      "date": "2026-11-27"
+     },
+     {
+      "result": "W",
+      "score": "4-1",
+      "home": true,
+      "opponent": "Al Faysaly",
+      "date": "2026-10-31"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-31T10:10:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  }
+ ]
+}
