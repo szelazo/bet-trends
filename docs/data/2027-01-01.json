@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated_at": "2026-12-30T15:21:56.851130-03:00",
+ "generated_at": "2026-12-30T21:53:53.189366-03:00",
  "version": "0.1.0",
  "count": 3,
  "clear_count": 1,
@@ -24,28 +24,28 @@
    "home_score": -1.0,
    "away_score": -1.0,
    "model": {
-    "lambda_home": 1.93,
+    "lambda_home": 1.92,
     "lambda_away": 0.64,
-    "expected_goals": 2.57,
+    "expected_goals": 2.56,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.6804,
-     "DRAW": 0.2047,
-     "AWAY": 0.1149,
-     "1X": 0.8851,
-     "X2": 0.3196,
-     "12": 0.7953,
-     "OVER25": 0.4743,
-     "UNDER25": 0.5257,
-     "BTTS_YES": 0.4047,
-     "BTTS_NO": 0.5953
+     "HOME": 0.6774,
+     "DRAW": 0.2061,
+     "AWAY": 0.1164,
+     "1X": 0.8836,
+     "X2": 0.3226,
+     "12": 0.7939,
+     "OVER25": 0.4722,
+     "UNDER25": 0.5278,
+     "BTTS_YES": 0.4051,
+     "BTTS_NO": 0.5949
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do Leeds United",
-    "model_prob": 0.6804,
+    "model_prob": 0.6774,
     "trend_alignment": 1.0,
     "confidence": 78,
     "eligible": true,
@@ -57,17 +57,17 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: Leeds United ou empate (1X)",
-     "model_prob": 0.8851,
+     "model_prob": 0.8836,
      "trend_alignment": 1.0,
      "confidence": 78,
      "eligible": true,
-     "odd": 1.21
+     "odd": 1.2
     },
     {
      "selection": "BTTS_NO",
      "family": "btts",
      "label": "Ambos marcam: não",
-     "model_prob": 0.5953,
+     "model_prob": 0.5949,
      "trend_alignment": 0.26,
      "confidence": 21,
      "eligible": false,
@@ -77,9 +77,9 @@
      "selection": "UNDER25",
      "family": "over_under",
      "label": "Menos de 2.5 gols",
-     "model_prob": 0.5257,
+     "model_prob": 0.5278,
      "trend_alignment": 0.26,
-     "confidence": 12,
+     "confidence": 13,
      "eligible": false,
      "odd": 1.72
     },
@@ -87,11 +87,11 @@
      "selection": "AWAY",
      "family": "1x2",
      "label": "Vitória do Everton",
-     "model_prob": 0.1149,
+     "model_prob": 0.1164,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 4.48
+     "odd": 4.72
     }
    ],
    "trends": [
@@ -141,7 +141,7 @@
      "kind": "winless_streak"
     },
     {
-     "label": "Leeds United é 4º · Everton é 13º",
+     "label": "Leeds United é 5º · Everton é 14º",
      "strength": 0.0,
      "favors": null,
      "team": null,
@@ -215,7 +215,7 @@
    "home_team": {
     "id": 36,
     "name": "Leeds United",
-    "position": 4,
+    "position": 5,
     "played": 18,
     "points": 30.0,
     "record": "8V 6E 4D",
@@ -263,7 +263,7 @@
    "away_team": {
     "id": 107,
     "name": "Everton",
-    "position": 13,
+    "position": 14,
     "played": 18,
     "points": 19.0,
     "record": "4V 7E 7D",
@@ -390,7 +390,7 @@
      "trend_alignment": 0.333,
      "confidence": 24,
      "eligible": false,
-     "odd": 1.61
+     "odd": 1.62
     },
     {
      "selection": "HOME",
