@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated_at": "2026-12-30T21:53:53.189366-03:00",
+ "generated_at": "2026-12-31T15:34:20.230013-03:00",
  "version": "0.1.0",
  "count": 3,
  "clear_count": 1,
@@ -81,7 +81,7 @@
      "trend_alignment": 0.26,
      "confidence": 13,
      "eligible": false,
-     "odd": 1.72
+     "odd": 1.79
     },
     {
      "selection": "AWAY",
@@ -344,10 +344,10 @@
      "1X": 0.494,
      "X2": 0.7356,
      "12": 0.7704,
-     "OVER25": 0.594,
-     "UNDER25": 0.406,
-     "BTTS_YES": 0.5997,
-     "BTTS_NO": 0.4003
+     "OVER25": 0.5941,
+     "UNDER25": 0.4059,
+     "BTTS_YES": 0.5998,
+     "BTTS_NO": 0.4002
     }
    },
    "pick": {
@@ -370,13 +370,13 @@
      "trend_alignment": 1.0,
      "confidence": 51,
      "eligible": true,
-     "odd": 2.02
+     "odd": 2.07
     },
     {
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.5997,
+     "model_prob": 0.5998,
      "trend_alignment": 0.333,
      "confidence": 25,
      "eligible": false,
@@ -386,11 +386,11 @@
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.594,
+     "model_prob": 0.5941,
      "trend_alignment": 0.333,
      "confidence": 24,
      "eligible": false,
-     "odd": 1.62
+     "odd": 1.71
     },
     {
      "selection": "HOME",
@@ -450,13 +450,22 @@
      "kind": "atk_rank"
     },
     {
-     "label": "NEOM SC é 7º · Al Ahli Jeddah é 4º",
+     "label": "NEOM SC é 8º · Al Ahli Jeddah é 4º",
      "strength": 0.0,
      "favors": null,
      "team": null,
      "side": null,
      "group": "confronto",
      "kind": "positions"
+    },
+    {
+     "label": "Al Ahli Jeddah está 4 posições à frente",
+     "strength": 0.286,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
     }
    ],
    "aligned_trends": [
@@ -495,6 +504,15 @@
      "side": "AWAY",
      "group": "temporada",
      "kind": "atk_rank"
+    },
+    {
+     "label": "Al Ahli Jeddah está 4 posições à frente",
+     "strength": 0.286,
+     "favors": "AWAY",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
     }
    ],
    "confidence": 58,
@@ -506,7 +524,7 @@
    "home_team": {
     "id": 55793,
     "name": "NEOM SC",
-    "position": 7,
+    "position": 8,
     "played": 16,
     "points": 23.0,
     "record": "7V 2E 7D",
@@ -636,8 +654,8 @@
      "1X": 0.7799,
      "X2": 0.4915,
      "12": 0.7286,
-     "OVER25": 0.3911,
-     "UNDER25": 0.6089,
+     "OVER25": 0.391,
+     "UNDER25": 0.609,
      "BTTS_YES": 0.4282,
      "BTTS_NO": 0.5718
     }
@@ -658,7 +676,7 @@
      "selection": "UNDER25",
      "family": "over_under",
      "label": "Menos de 2.5 gols",
-     "model_prob": 0.6089,
+     "model_prob": 0.609,
      "trend_alignment": 0.109,
      "confidence": 18,
      "eligible": true,

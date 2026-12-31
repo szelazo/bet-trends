@@ -1,51 +1,360 @@
 {
- "date": "2026-12-30",
- "generated_at": "2026-12-30T21:53:51.670932-03:00",
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T15:34:19.492022-03:00",
  "version": "0.1.0",
  "count": 3,
- "clear_count": 2,
- "day_total": 11,
+ "clear_count": 1,
+ "day_total": 3,
  "games": [
   {
-   "id": 4741927,
-   "s365_competition_id": 7,
-   "competition_name": "Premier League",
-   "start_time": "2026-12-30T19:30:00+00:00",
+   "id": 4789389,
+   "s365_competition_id": 649,
+   "competition_name": "Saudi League",
+   "start_time": "2026-12-31T15:10:00+00:00",
    "status_group": 2,
    "round": "Round",
    "home": {
-    "id": 120,
-    "name": "Fulham"
+    "id": 55800,
+    "name": "Al-Kholood"
    },
    "away": {
-    "id": 104,
-    "name": "Arsenal"
+    "id": 14895,
+    "name": "Al Hazm"
    },
    "home_score": 1.0,
-   "away_score": 2.0,
+   "away_score": 3.0,
    "model": {
-    "lambda_home": 0.89,
-    "lambda_away": 1.93,
-    "expected_goals": 2.83,
+    "lambda_home": 2.75,
+    "lambda_away": 1.5,
+    "expected_goals": 4.24,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.1682,
-     "DRAW": 0.2154,
-     "AWAY": 0.6164,
-     "1X": 0.3836,
-     "X2": 0.8318,
-     "12": 0.7846,
-     "OVER25": 0.5366,
-     "UNDER25": 0.4634,
-     "BTTS_YES": 0.5055,
-     "BTTS_NO": 0.4945
+     "HOME": 0.638,
+     "DRAW": 0.1705,
+     "AWAY": 0.1915,
+     "1X": 0.8085,
+     "X2": 0.362,
+     "12": 0.8295,
+     "OVER25": 0.7951,
+     "UNDER25": 0.2049,
+     "BTTS_YES": 0.7263,
+     "BTTS_NO": 0.2737
     }
    },
    "pick": {
-    "selection": "AWAY",
+    "selection": "1X",
+    "family": "double_chance",
+    "label": "Dupla chance: Al-Kholood ou empate (1X)",
+    "model_prob": 0.8085,
+    "trend_alignment": 1.0,
+    "confidence": 68,
+    "eligible": true,
+    "odd": 1.31,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.7951,
+     "trend_alignment": 0.873,
+     "confidence": 69,
+     "eligible": true,
+     "odd": 1.66
+    },
+    {
+     "selection": "HOME",
+     "family": "1x2",
+     "label": "Vitória do Al-Kholood",
+     "model_prob": 0.638,
+     "trend_alignment": 1.0,
+     "confidence": 64,
+     "eligible": true,
+     "odd": 1.92
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.7263,
+     "trend_alignment": 0.873,
+     "confidence": 60,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Al Hazm",
+     "model_prob": 0.1915,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 3.33
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "HOME",
+     "team": "Al Hazm",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Mais de 2.5 gols em 4 dos últimos 5",
+     "strength": 0.47,
+     "favors": "OVER",
+     "team": "Al Hazm",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "over"
+    },
+    {
+     "label": "Invicto em 5 dos últimos 5",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Al-Kholood",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Ambos marcaram em 5 dos últimos 5",
+     "strength": 0.5,
+     "favors": "BTTS_YES",
+     "team": "Al-Kholood",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "btts"
+    },
+    {
+     "label": "Pior defesa da liga (2.0 sofridos/jogo)",
+     "strength": 0.34,
+     "favors": "OVER",
+     "team": "Al-Kholood",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_bottom"
+    },
+    {
+     "label": "Invicto há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Al-Kholood",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Al-Kholood é 8º · Al Hazm é 14º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Al-Kholood está 6 posições à frente",
+     "strength": 0.429,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Perdeu 4 dos últimos 5",
+     "strength": 0.61,
+     "favors": "HOME",
+     "team": "Al Hazm",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Invicto em 5 dos últimos 5",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Al-Kholood",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Invicto há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Al-Kholood",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Al-Kholood está 6 posições à frente",
+     "strength": 0.429,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 68,
+   "league": {
+    "key": "saudi",
+    "name": "Saudi Pro League",
+    "country": "Arábia Saudita"
+   },
+   "home_team": {
+    "id": 55800,
+    "name": "Al-Kholood",
+    "position": 8,
+    "played": 16,
+    "points": 23.0,
+    "record": "6V 5E 5D",
+    "goals_for": 27,
+    "goals_against": 32,
+    "last5": "WDDWW",
+    "recent": [
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": false,
+      "opponent": "Al Fateh",
+      "date": "2026-12-16"
+     },
+     {
+      "result": "D",
+      "score": "2-2",
+      "home": true,
+      "opponent": "Al Hilal Riyadh",
+      "date": "2026-12-11"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Abha Club",
+      "date": "2026-12-07"
+     },
+     {
+      "result": "W",
+      "score": "3-1",
+      "home": false,
+      "opponent": "NEOM SC",
+      "date": "2026-12-04"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": true,
+      "opponent": "Al Khaleej Club",
+      "date": "2026-11-27"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 14895,
+    "name": "Al Hazm",
+    "position": 14,
+    "played": 16,
+    "points": 13.0,
+    "record": "3V 4E 9D",
+    "goals_for": 22,
+    "goals_against": 31,
+    "last5": "LLWLL",
+    "recent": [
+     {
+      "result": "L",
+      "score": "1-6",
+      "home": true,
+      "opponent": "Qadisiya",
+      "date": "2026-12-15"
+     },
+     {
+      "result": "L",
+      "score": "1-2",
+      "home": false,
+      "opponent": "Al Ettifaq",
+      "date": "2026-12-12"
+     },
+     {
+      "result": "W",
+      "score": "6-2",
+      "home": false,
+      "opponent": "Al Riyadh SC",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": true,
+      "opponent": "Al Nassr FC Riyadh",
+      "date": "2026-11-28"
+     },
+     {
+      "result": "L",
+      "score": "2-4",
+      "home": false,
+      "opponent": "Al Khaleej Club",
+      "date": "2026-10-29"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-31T12:10:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "miss",
+   "clear": true
+  },
+  {
+   "id": 4789390,
+   "s365_competition_id": 649,
+   "competition_name": "Saudi League",
+   "start_time": "2026-12-31T17:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 8593,
+    "name": "Ittihad Jeddah"
+   },
+   "away": {
+    "id": 8941,
+    "name": "Al Taawoun"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.81,
+    "lambda_away": 0.84,
+    "expected_goals": 2.65,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.6045,
+     "DRAW": 0.2261,
+     "AWAY": 0.1694,
+     "1X": 0.8306,
+     "X2": 0.3955,
+     "12": 0.7739,
+     "OVER25": 0.4944,
+     "UNDER25": 0.5056,
+     "BTTS_YES": 0.475,
+     "BTTS_NO": 0.525
+    }
+   },
+   "pick": {
+    "selection": "HOME",
     "family": "1x2",
-    "label": "Vitória do Arsenal",
-    "model_prob": 0.6164,
+    "label": "Vitória do Ittihad Jeddah",
+    "model_prob": 0.6045,
     "trend_alignment": 1.0,
     "confidence": 71,
     "eligible": true,
@@ -54,121 +363,94 @@
    },
    "alt_markets": [
     {
-     "selection": "X2",
+     "selection": "1X",
      "family": "double_chance",
-     "label": "Dupla chance: Arsenal ou empate (X2)",
-     "model_prob": 0.8318,
+     "label": "Dupla chance: Ittihad Jeddah ou empate (1X)",
+     "model_prob": 0.8306,
      "trend_alignment": 1.0,
      "confidence": 71,
      "eligible": true,
-     "odd": 1.12
+     "odd": 1.17
     },
     {
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.5366,
-     "trend_alignment": 0.6,
-     "confidence": 26,
+     "model_prob": 0.4944,
+     "trend_alignment": 0.2,
+     "confidence": 7,
      "eligible": false,
-     "odd": 1.92
+     "odd": 1.56
     },
     {
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.5055,
-     "trend_alignment": 0.6,
-     "confidence": 22,
+     "model_prob": 0.475,
+     "trend_alignment": 0.2,
+     "confidence": 7,
      "eligible": false,
      "odd": null
     },
     {
-     "selection": "HOME",
-     "family": "1x2",
-     "label": "Vitória do Fulham",
-     "model_prob": 0.1682,
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.525,
      "trend_alignment": 0.0,
-     "confidence": 0,
+     "confidence": 3,
      "eligible": false,
-     "odd": 6.75
+     "odd": null
     }
    ],
    "trends": [
     {
      "label": "Invicto em 5 dos últimos 5",
      "strength": 0.55,
+     "favors": "HOME",
+     "team": "Ittihad Jeddah",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Marcou em todos os últimos 5",
+     "strength": 0.3,
+     "favors": "OVER",
+     "team": "Ittihad Jeddah",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "always_score"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
      "favors": "AWAY",
-     "team": "Arsenal",
+     "team": "Al Taawoun",
      "side": "AWAY",
      "group": "geral",
      "kind": "unbeaten"
     },
     {
-     "label": "Ambos marcaram em 5 dos últimos 5",
-     "strength": 0.5,
-     "favors": "BTTS_YES",
-     "team": "Arsenal",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "btts"
-    },
-    {
-     "label": "Perdeu 3 dos últimos 5",
-     "strength": 0.52,
-     "favors": "AWAY",
-     "team": "Fulham",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Sofreu gol em todos os últimos 5",
-     "strength": 0.4,
-     "favors": "OVER",
-     "team": "Fulham",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "always_concede"
-    },
-    {
-     "label": "Só 1 derrota(s) em 17 jogos no campeonato",
+     "label": "Só 1 derrota(s) em 16 jogos no campeonato",
      "strength": 0.42,
-     "favors": "AWAY",
-     "team": "Arsenal",
-     "side": "AWAY",
+     "favors": "HOME",
+     "team": "Ittihad Jeddah",
+     "side": "HOME",
      "group": "temporada",
      "kind": "few_losses"
     },
     {
-     "label": "3ª melhor defesa da liga (0.9 sofridos/jogo)",
-     "strength": 0.36,
-     "favors": "AWAY",
-     "team": "Arsenal",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "def_rank"
-    },
-    {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
-     "favors": "AWAY",
-     "team": "Fulham",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "winless_streak"
-    },
-    {
      "label": "Invicto há 5+ jogos",
      "strength": 0.333,
-     "favors": "AWAY",
-     "team": "Arsenal",
-     "side": "AWAY",
+     "favors": "HOME",
+     "team": "Ittihad Jeddah",
+     "side": "HOME",
      "group": "sequencia",
      "kind": "unbeaten_streak"
     },
     {
-     "label": "Fulham é 18º · Arsenal é 1º",
+     "label": "Ittihad Jeddah é 5º · Al Taawoun é 16º",
      "strength": 0.0,
      "favors": null,
      "team": null,
@@ -177,9 +459,9 @@
      "kind": "positions"
     },
     {
-     "label": "Arsenal está 17 posições à frente",
-     "strength": 0.8,
-     "favors": "AWAY",
+     "label": "Ittihad Jeddah está 11 posições à frente",
+     "strength": 0.786,
+     "favors": "HOME",
      "team": null,
      "side": null,
      "group": "confronto",
@@ -190,61 +472,34 @@
     {
      "label": "Invicto em 5 dos últimos 5",
      "strength": 0.55,
-     "favors": "AWAY",
-     "team": "Arsenal",
-     "side": "AWAY",
+     "favors": "HOME",
+     "team": "Ittihad Jeddah",
+     "side": "HOME",
      "group": "geral",
      "kind": "unbeaten"
     },
     {
-     "label": "Perdeu 3 dos últimos 5",
-     "strength": 0.52,
-     "favors": "AWAY",
-     "team": "Fulham",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Só 1 derrota(s) em 17 jogos no campeonato",
+     "label": "Só 1 derrota(s) em 16 jogos no campeonato",
      "strength": 0.42,
-     "favors": "AWAY",
-     "team": "Arsenal",
-     "side": "AWAY",
+     "favors": "HOME",
+     "team": "Ittihad Jeddah",
+     "side": "HOME",
      "group": "temporada",
      "kind": "few_losses"
     },
     {
-     "label": "3ª melhor defesa da liga (0.9 sofridos/jogo)",
-     "strength": 0.36,
-     "favors": "AWAY",
-     "team": "Arsenal",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "def_rank"
-    },
-    {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
-     "favors": "AWAY",
-     "team": "Fulham",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "winless_streak"
-    },
-    {
      "label": "Invicto há 5+ jogos",
      "strength": 0.333,
-     "favors": "AWAY",
-     "team": "Arsenal",
-     "side": "AWAY",
+     "favors": "HOME",
+     "team": "Ittihad Jeddah",
+     "side": "HOME",
      "group": "sequencia",
      "kind": "unbeaten_streak"
     },
     {
-     "label": "Arsenal está 17 posições à frente",
-     "strength": 0.8,
-     "favors": "AWAY",
+     "label": "Ittihad Jeddah está 11 posições à frente",
+     "strength": 0.786,
+     "favors": "HOME",
      "team": null,
      "side": null,
      "group": "confronto",
@@ -253,770 +508,353 @@
    ],
    "confidence": 71,
    "league": {
-    "key": "epl",
-    "name": "Premier League",
-    "country": "Inglaterra"
+    "key": "saudi",
+    "name": "Saudi Pro League",
+    "country": "Arábia Saudita"
    },
    "home_team": {
-    "id": 120,
-    "name": "Fulham",
-    "position": 18,
-    "played": 17,
-    "points": 13.0,
-    "record": "2V 7E 8D",
-    "goals_for": 15,
-    "goals_against": 27,
-    "last5": "LLLDD",
+    "id": 8593,
+    "name": "Ittihad Jeddah",
+    "position": 5,
+    "played": 16,
+    "points": 33.0,
+    "record": "9V 6E 1D",
+    "goals_for": 31,
+    "goals_against": 18,
+    "last5": "DWDDW",
     "recent": [
      {
-      "result": "L",
-      "score": "0-4",
+      "result": "D",
+      "score": "4-4",
       "home": true,
-      "opponent": "Brighton",
-      "date": "2026-12-26"
+      "opponent": "Al Shabab Riyadh",
+      "date": "2026-12-21"
      },
      {
-      "result": "L",
-      "score": "0-3",
+      "result": "W",
+      "score": "2-0",
       "home": false,
-      "opponent": "Leeds United",
-      "date": "2026-12-19"
+      "opponent": "Al Riyadh SC",
+      "date": "2026-12-17"
      },
      {
-      "result": "L",
-      "score": "0-2",
+      "result": "D",
+      "score": "1-1",
       "home": true,
-      "opponent": "Brentford",
-      "date": "2026-12-12"
+      "opponent": "Al Ahli Jeddah",
+      "date": "2026-12-11"
      },
      {
       "result": "D",
       "score": "2-2",
       "home": false,
-      "opponent": "Everton",
-      "date": "2026-12-06"
+      "opponent": "Al Khaleej Club",
+      "date": "2026-12-04"
      },
      {
-      "result": "D",
-      "score": "1-1",
-      "home": false,
-      "opponent": "Tottenham",
-      "date": "2026-12-03"
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "NEOM SC",
+      "date": "2026-11-27"
      }
     ]
    },
    "away_team": {
-    "id": 104,
-    "name": "Arsenal",
-    "position": 1,
-    "played": 17,
-    "points": 38.0,
-    "record": "11V 5E 1D",
-    "goals_for": 29,
-    "goals_against": 15,
-    "last5": "DWWDD",
-    "recent": [
-     {
-      "result": "D",
-      "score": "1-1",
-      "home": false,
-      "opponent": "Crystal Palace",
-      "date": "2026-12-27"
-     },
-     {
-      "result": "W",
-      "score": "3-2",
-      "home": true,
-      "opponent": "Manchester United",
-      "date": "2026-12-20"
-     },
-     {
-      "result": "W",
-      "score": "4-1",
-      "home": true,
-      "opponent": "Bournemouth",
-      "date": "2026-12-13"
-     },
-     {
-      "result": "D",
-      "score": "1-1",
-      "home": false,
-      "opponent": "Tottenham",
-      "date": "2026-12-06"
-     },
-     {
-      "result": "D",
-      "score": "1-1",
-      "home": false,
-      "opponent": "Brentford",
-      "date": "2026-12-02"
-     }
-    ]
-   },
-   "kickoff_local": "2026-12-30T16:30:00-03:00",
-   "has_odds": true,
-   "odds_bookmaker": "365Scores",
-   "is_cup": false,
-   "result": "hit",
-   "clear": true
-  },
-  {
-   "id": 4741925,
-   "s365_competition_id": 7,
-   "competition_name": "Premier League",
-   "start_time": "2026-12-30T20:15:00+00:00",
-   "status_group": 2,
-   "round": "Round",
-   "home": {
-    "id": 9,
-    "name": "Ipswich"
-   },
-   "away": {
-    "id": 106,
-    "name": "Chelsea"
-   },
-   "home_score": 0.0,
-   "away_score": 4.0,
-   "model": {
-    "lambda_home": 1.22,
-    "lambda_away": 2.22,
-    "expected_goals": 3.44,
-    "sample_factor": 1.0,
-    "probs": {
-     "HOME": 0.2,
-     "DRAW": 0.1985,
-     "AWAY": 0.6015,
-     "1X": 0.3985,
-     "X2": 0.8,
-     "12": 0.8015,
-     "OVER25": 0.6675,
-     "UNDER25": 0.3325,
-     "BTTS_YES": 0.6273,
-     "BTTS_NO": 0.3727
-    }
-   },
-   "pick": {
-    "selection": "AWAY",
-    "family": "1x2",
-    "label": "Vitória do Chelsea",
-    "model_prob": 0.6015,
-    "trend_alignment": 1.0,
-    "confidence": 67,
-    "eligible": true,
-    "odd": 1.67,
-    "low_conviction": false
-   },
-   "alt_markets": [
-    {
-     "selection": "X2",
-     "family": "double_chance",
-     "label": "Dupla chance: Chelsea ou empate (X2)",
-     "model_prob": 0.8,
-     "trend_alignment": 1.0,
-     "confidence": 67,
-     "eligible": true,
-     "odd": 1.18
-    },
-    {
-     "selection": "OVER25",
-     "family": "over_under",
-     "label": "Mais de 2.5 gols",
-     "model_prob": 0.6675,
-     "trend_alignment": 0.54,
-     "confidence": 41,
-     "eligible": true,
-     "odd": 1.81
-    },
-    {
-     "selection": "BTTS_YES",
-     "family": "btts",
-     "label": "Ambos os times marcam",
-     "model_prob": 0.6273,
-     "trend_alignment": 0.54,
-     "confidence": 35,
-     "eligible": true,
-     "odd": null
-    },
-    {
-     "selection": "HOME",
-     "family": "1x2",
-     "label": "Vitória do Ipswich",
-     "model_prob": 0.2,
-     "trend_alignment": 0.0,
-     "confidence": 0,
-     "eligible": false,
-     "odd": 5.01
-    }
-   ],
-   "trends": [
-    {
-     "label": "Perdeu 4 dos últimos 5",
-     "strength": 0.61,
-     "favors": "AWAY",
-     "team": "Ipswich",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Não marcou em 4 dos últimos 5",
-     "strength": 0.44,
-     "favors": "AWAY",
-     "team": "Ipswich",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "no_score"
-    },
-    {
-     "label": "Invicto em 4 dos últimos 5",
-     "strength": 0.48,
-     "favors": "AWAY",
-     "team": "Chelsea",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "unbeaten"
-    },
-    {
-     "label": "Mais de 2.5 gols em 4 dos últimos 5",
-     "strength": 0.47,
-     "favors": "OVER",
-     "team": "Chelsea",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "over"
-    },
-    {
-     "label": "Pior defesa da liga (2.1 sofridos/jogo)",
-     "strength": 0.34,
-     "favors": "OVER",
-     "team": "Ipswich",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "def_bottom"
-    },
-    {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
-     "favors": "AWAY",
-     "team": "Ipswich",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "winless_streak"
-    },
-    {
-     "label": "2º melhor ataque da liga (1.9 marcados/jogo)",
-     "strength": 0.32,
-     "favors": "AWAY",
-     "team": "Chelsea",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "atk_rank"
-    },
-    {
-     "label": "Ipswich é 20º · Chelsea é 8º",
-     "strength": 0.0,
-     "favors": null,
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "positions"
-    },
-    {
-     "label": "Chelsea está 12 posições à frente",
-     "strength": 0.8,
-     "favors": "AWAY",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "aligned_trends": [
-    {
-     "label": "Perdeu 4 dos últimos 5",
-     "strength": 0.61,
-     "favors": "AWAY",
-     "team": "Ipswich",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "losses"
-    },
-    {
-     "label": "Não marcou em 4 dos últimos 5",
-     "strength": 0.44,
-     "favors": "AWAY",
-     "team": "Ipswich",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "no_score"
-    },
-    {
-     "label": "Invicto em 4 dos últimos 5",
-     "strength": 0.48,
-     "favors": "AWAY",
-     "team": "Chelsea",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "unbeaten"
-    },
-    {
-     "label": "Não vence há 5+ jogos",
-     "strength": 0.333,
-     "favors": "AWAY",
-     "team": "Ipswich",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "winless_streak"
-    },
-    {
-     "label": "2º melhor ataque da liga (1.9 marcados/jogo)",
-     "strength": 0.32,
-     "favors": "AWAY",
-     "team": "Chelsea",
-     "side": "AWAY",
-     "group": "temporada",
-     "kind": "atk_rank"
-    },
-    {
-     "label": "Chelsea está 12 posições à frente",
-     "strength": 0.8,
-     "favors": "AWAY",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "confidence": 67,
-   "league": {
-    "key": "epl",
-    "name": "Premier League",
-    "country": "Inglaterra"
-   },
-   "home_team": {
-    "id": 9,
-    "name": "Ipswich",
-    "position": 20,
-    "played": 17,
-    "points": 13.0,
-    "record": "3V 4E 10D",
-    "goals_for": 18,
-    "goals_against": 35,
-    "last5": "DLLLL",
-    "recent": [
-     {
-      "result": "D",
-      "score": "0-0",
-      "home": true,
-      "opponent": "Brentford",
-      "date": "2026-12-26"
-     },
-     {
-      "result": "L",
-      "score": "0-4",
-      "home": false,
-      "opponent": "Brighton",
-      "date": "2026-12-20"
-     },
-     {
-      "result": "L",
-      "score": "0-3",
-      "home": true,
-      "opponent": "Newcastle United",
-      "date": "2026-12-12"
-     },
-     {
-      "result": "L",
-      "score": "1-2",
-      "home": false,
-      "opponent": "Leeds United",
-      "date": "2026-12-05"
-     },
-     {
-      "result": "L",
-      "score": "0-2",
-      "home": false,
-      "opponent": "Coventry",
-      "date": "2026-12-01"
-     }
-    ]
-   },
-   "away_team": {
-    "id": 106,
-    "name": "Chelsea",
-    "position": 8,
-    "played": 17,
-    "points": 26.0,
-    "record": "8V 2E 7D",
-    "goals_for": 33,
-    "goals_against": 30,
-    "last5": "WLDWW",
-    "recent": [
-     {
-      "result": "W",
-      "score": "3-1",
-      "home": false,
-      "opponent": "Coventry",
-      "date": "2026-12-27"
-     },
-     {
-      "result": "L",
-      "score": "0-2",
-      "home": true,
-      "opponent": "Aston Villa",
-      "date": "2026-12-21"
-     },
-     {
-      "result": "D",
-      "score": "3-3",
-      "home": false,
-      "opponent": "Manchester City",
-      "date": "2026-12-12"
-     },
-     {
-      "result": "W",
-      "score": "3-0",
-      "home": true,
-      "opponent": "Liverpool",
-      "date": "2026-12-05"
-     },
-     {
-      "result": "W",
-      "score": "2-1",
-      "home": true,
-      "opponent": "Crystal Palace",
-      "date": "2026-12-02"
-     }
-    ]
-   },
-   "kickoff_local": "2026-12-30T17:15:00-03:00",
-   "has_odds": true,
-   "odds_bookmaker": "365Scores",
-   "is_cup": false,
-   "result": "hit",
-   "clear": true
-  },
-  {
-   "id": 4866917,
-   "s365_competition_id": 549,
-   "competition_name": "UAE Pro League",
-   "start_time": "2026-12-30T15:45:00+00:00",
-   "status_group": 2,
-   "round": "Round",
-   "home": {
-    "id": 8344,
-    "name": "Jazira Abu Dhabi"
-   },
-   "away": {
-    "id": 8345,
-    "name": "Baniyas"
-   },
-   "home_score": 4.0,
-   "away_score": 1.0,
-   "model": {
-    "lambda_home": 1.8,
-    "lambda_away": 0.77,
-    "expected_goals": 2.57,
-    "sample_factor": 1.0,
-    "probs": {
-     "HOME": 0.6183,
-     "DRAW": 0.2259,
-     "AWAY": 0.1558,
-     "1X": 0.8442,
-     "X2": 0.3817,
-     "12": 0.7741,
-     "OVER25": 0.4735,
-     "UNDER25": 0.5265,
-     "BTTS_YES": 0.4483,
-     "BTTS_NO": 0.5517
-    }
-   },
-   "pick": {
-    "selection": "HOME",
-    "family": "1x2",
-    "label": "Vitória do Jazira Abu Dhabi",
-    "model_prob": 0.6183,
-    "trend_alignment": 1.0,
-    "confidence": 73,
-    "eligible": true,
-    "odd": 1.37,
-    "low_conviction": false
-   },
-   "alt_markets": [
-    {
-     "selection": "1X",
-     "family": "double_chance",
-     "label": "Dupla chance: Jazira Abu Dhabi ou empate (1X)",
-     "model_prob": 0.8442,
-     "trend_alignment": 1.0,
-     "confidence": 73,
-     "eligible": true,
-     "odd": 1.1
-    },
-    {
-     "selection": "OVER25",
-     "family": "over_under",
-     "label": "Mais de 2.5 gols",
-     "model_prob": 0.4735,
-     "trend_alignment": 0.487,
-     "confidence": 17,
-     "eligible": false,
-     "odd": 1.68
-    },
-    {
-     "selection": "BTTS_YES",
-     "family": "btts",
-     "label": "Ambos os times marcam",
-     "model_prob": 0.4483,
-     "trend_alignment": 0.487,
-     "confidence": 17,
-     "eligible": false,
-     "odd": null
-    },
-    {
-     "selection": "BTTS_NO",
-     "family": "btts",
-     "label": "Ambos marcam: não",
-     "model_prob": 0.5517,
-     "trend_alignment": 0.0,
-     "confidence": 7,
-     "eligible": false,
-     "odd": null
-    }
-   ],
-   "trends": [
-    {
-     "label": "Venceu 4 dos últimos 5",
-     "strength": 0.65,
-     "favors": "HOME",
-     "team": "Jazira Abu Dhabi",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "wins"
-    },
-    {
-     "label": "Marcou em todos os últimos 5",
-     "strength": 0.3,
-     "favors": "OVER",
-     "team": "Jazira Abu Dhabi",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "always_score"
-    },
-    {
-     "label": "3 vitórias seguidas",
-     "strength": 0.5,
-     "favors": "HOME",
-     "team": "Jazira Abu Dhabi",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "win_streak"
-    },
-    {
-     "label": "Melhor defesa da liga (0.6 sofridos/jogo)",
-     "strength": 0.5,
-     "favors": "HOME",
-     "team": "Jazira Abu Dhabi",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "def_rank"
-    },
-    {
-     "label": "Só 0 derrota(s) em 11 jogos no campeonato",
-     "strength": 0.5,
-     "favors": "HOME",
-     "team": "Jazira Abu Dhabi",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "few_losses"
-    },
-    {
-     "label": "Invicto em 4 dos últimos 5",
-     "strength": 0.48,
-     "favors": "AWAY",
-     "team": "Baniyas",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "unbeaten"
-    },
-    {
-     "label": "Ambos marcaram em 4 dos últimos 5",
-     "strength": 0.43,
-     "favors": "BTTS_YES",
-     "team": "Baniyas",
-     "side": "AWAY",
-     "group": "geral",
-     "kind": "btts"
-    },
-    {
-     "label": "Jazira Abu Dhabi é 1º · Baniyas é 13º",
-     "strength": 0.0,
-     "favors": null,
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "positions"
-    },
-    {
-     "label": "Jazira Abu Dhabi está 12 posições à frente",
-     "strength": 0.8,
-     "favors": "HOME",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "aligned_trends": [
-    {
-     "label": "Venceu 4 dos últimos 5",
-     "strength": 0.65,
-     "favors": "HOME",
-     "team": "Jazira Abu Dhabi",
-     "side": "HOME",
-     "group": "geral",
-     "kind": "wins"
-    },
-    {
-     "label": "3 vitórias seguidas",
-     "strength": 0.5,
-     "favors": "HOME",
-     "team": "Jazira Abu Dhabi",
-     "side": "HOME",
-     "group": "sequencia",
-     "kind": "win_streak"
-    },
-    {
-     "label": "Melhor defesa da liga (0.6 sofridos/jogo)",
-     "strength": 0.5,
-     "favors": "HOME",
-     "team": "Jazira Abu Dhabi",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "def_rank"
-    },
-    {
-     "label": "Só 0 derrota(s) em 11 jogos no campeonato",
-     "strength": 0.5,
-     "favors": "HOME",
-     "team": "Jazira Abu Dhabi",
-     "side": "HOME",
-     "group": "temporada",
-     "kind": "few_losses"
-    },
-    {
-     "label": "Jazira Abu Dhabi está 12 posições à frente",
-     "strength": 0.8,
-     "favors": "HOME",
-     "team": null,
-     "side": null,
-     "group": "confronto",
-     "kind": "table_gap"
-    }
-   ],
-   "confidence": 73,
-   "league": {
-    "key": "uae",
-    "name": "UAE Pro League",
-    "country": "Emirados Árabes"
-   },
-   "home_team": {
-    "id": 8344,
-    "name": "Jazira Abu Dhabi",
-    "position": 1,
-    "played": 11,
-    "points": 27.0,
-    "record": "8V 3E 0D",
-    "goals_for": 21,
-    "goals_against": 7,
-    "last5": "WWWDW",
+    "id": 8941,
+    "name": "Al Taawoun",
+    "position": 16,
+    "played": 16,
+    "points": 12.0,
+    "record": "2V 6E 8D",
+    "goals_for": 11,
+    "goals_against": 24,
+    "last5": "WDWLD",
     "recent": [
      {
       "result": "W",
       "score": "2-0",
       "home": true,
-      "opponent": "Al Dhafra",
-      "date": "2026-12-25"
+      "opponent": "Al Faysaly",
+      "date": "2026-12-18"
      },
      {
-      "result": "W",
-      "score": "1-0",
+      "result": "D",
+      "score": "0-0",
       "home": false,
-      "opponent": "Dubai United",
-      "date": "2026-12-13"
+      "opponent": "NEOM SC",
+      "date": "2026-12-12"
      },
      {
       "result": "W",
       "score": "2-1",
       "home": true,
-      "opponent": "Al Ain",
+      "opponent": "Abha Club",
       "date": "2026-12-03"
      },
      {
+      "result": "L",
+      "score": "1-3",
+      "home": false,
+      "opponent": "Al Ahli Jeddah",
+      "date": "2026-11-28"
+     },
+     {
       "result": "D",
       "score": "1-1",
+      "home": true,
+      "opponent": "Al Ettifaq",
+      "date": "2026-10-31"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-31T14:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  },
+  {
+   "id": 4789391,
+   "s365_competition_id": 649,
+   "competition_name": "Saudi League",
+   "start_time": "2026-12-31T13:10:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 8943,
+    "name": "Al Ettifaq"
+   },
+   "away": {
+    "id": 20733,
+    "name": "Al Feiha"
+   },
+   "home_score": 2.0,
+   "away_score": 1.0,
+   "model": {
+    "lambda_home": 1.62,
+    "lambda_away": 1.53,
+    "expected_goals": 3.15,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.4024,
+     "DRAW": 0.2361,
+     "AWAY": 0.3615,
+     "1X": 0.6385,
+     "X2": 0.5976,
+     "12": 0.7639,
+     "OVER25": 0.6094,
+     "UNDER25": 0.3906,
+     "BTTS_YES": 0.6282,
+     "BTTS_NO": 0.3718
+    }
+   },
+   "pick": {
+    "selection": "1X",
+    "family": "double_chance",
+    "label": "Dupla chance: Al Ettifaq ou empate (1X)",
+    "model_prob": 0.6385,
+    "trend_alignment": 0.0,
+    "confidence": 12,
+    "eligible": true,
+    "odd": 1.29,
+    "low_conviction": true
+   },
+   "alt_markets": [
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.6282,
+     "trend_alignment": 0.84,
+     "confidence": 46,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.6094,
+     "trend_alignment": 0.84,
+     "confidence": 44,
+     "eligible": true,
+     "odd": 1.66
+    },
+    {
+     "selection": "X2",
+     "family": "double_chance",
+     "label": "Dupla chance: Al Feiha ou empate (X2)",
+     "model_prob": 0.5976,
+     "trend_alignment": 0.347,
+     "confidence": 18,
+     "eligible": false,
+     "odd": 1.87
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Al Feiha",
+     "model_prob": 0.3615,
+     "trend_alignment": 0.347,
+     "confidence": 14,
+     "eligible": false,
+     "odd": 3.5
+    }
+   ],
+   "trends": [
+    {
+     "label": "Perdeu 3 dos últimos 5",
+     "strength": 0.52,
+     "favors": "AWAY",
+     "team": "Al Ettifaq",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "losses"
+    },
+    {
+     "label": "Ambos marcaram em 4 dos últimos 5",
+     "strength": 0.43,
+     "favors": "BTTS_YES",
+     "team": "Al Ettifaq",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "btts"
+    },
+    {
+     "label": "Ambos marcaram em 4 dos últimos 5",
+     "strength": 0.43,
+     "favors": "BTTS_YES",
+     "team": "Al Feiha",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "btts"
+    },
+    {
+     "label": "Sofreu gol em todos os últimos 5",
+     "strength": 0.4,
+     "favors": "OVER",
+     "team": "Al Feiha",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "always_concede"
+    },
+    {
+     "label": "Al Ettifaq é 9º · Al Feiha é 12º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    }
+   ],
+   "aligned_trends": [],
+   "confidence": 12,
+   "league": {
+    "key": "saudi",
+    "name": "Saudi Pro League",
+    "country": "Arábia Saudita"
+   },
+   "home_team": {
+    "id": 8943,
+    "name": "Al Ettifaq",
+    "position": 9,
+    "played": 16,
+    "points": 22.0,
+    "record": "6V 4E 6D",
+    "goals_for": 22,
+    "goals_against": 25,
+    "last5": "LWLLD",
+    "recent": [
+     {
+      "result": "L",
+      "score": "1-3",
       "home": false,
-      "opponent": "Khor Fakkan",
-      "date": "2026-11-21"
+      "opponent": "Al Ahli Jeddah",
+      "date": "2026-12-15"
      },
      {
       "result": "W",
       "score": "2-1",
       "home": true,
-      "opponent": "Al Wasl",
-      "date": "2026-11-08"
-     }
-    ]
-   },
-   "away_team": {
-    "id": 8345,
-    "name": "Baniyas",
-    "position": 13,
-    "played": 11,
-    "points": 9.0,
-    "record": "2V 3E 6D",
-    "goals_for": 11,
-    "goals_against": 18,
-    "last5": "DLWWD",
-    "recent": [
+      "opponent": "Al Hazm",
+      "date": "2026-12-12"
+     },
      {
-      "result": "D",
-      "score": "1-1",
+      "result": "L",
+      "score": "0-1",
       "home": false,
-      "opponent": "Kalba",
-      "date": "2026-12-23"
+      "opponent": "Al Shabab Riyadh",
+      "date": "2026-12-03"
      },
      {
       "result": "L",
       "score": "1-3",
       "home": true,
-      "opponent": "Shabab Al Ahly",
-      "date": "2026-12-12"
-     },
-     {
-      "result": "W",
-      "score": "1-0",
-      "home": false,
-      "opponent": "Al Dhafra",
-      "date": "2026-12-05"
-     },
-     {
-      "result": "W",
-      "score": "2-1",
-      "home": true,
-      "opponent": "Al Nasr Dubai",
-      "date": "2026-11-21"
+      "opponent": "Al Hilal Riyadh",
+      "date": "2026-11-28"
      },
      {
       "result": "D",
       "score": "1-1",
       "home": false,
-      "opponent": "Ajman Club",
-      "date": "2026-11-08"
+      "opponent": "Al Taawoun",
+      "date": "2026-10-31"
      }
     ]
    },
-   "kickoff_local": "2026-12-30T12:45:00-03:00",
+   "away_team": {
+    "id": 20733,
+    "name": "Al Feiha",
+    "position": 12,
+    "played": 16,
+    "points": 15.0,
+    "record": "3V 6E 7D",
+    "goals_for": 22,
+    "goals_against": 28,
+    "last5": "LDWLW",
+    "recent": [
+     {
+      "result": "L",
+      "score": "2-4",
+      "home": true,
+      "opponent": "Al Nassr FC Riyadh",
+      "date": "2026-12-16"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Diriyah",
+      "date": "2026-12-10"
+     },
+     {
+      "result": "W",
+      "score": "3-1",
+      "home": true,
+      "opponent": "Al Fateh",
+      "date": "2026-12-05"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": false,
+      "opponent": "Qadisiya",
+      "date": "2026-11-27"
+     },
+     {
+      "result": "W",
+      "score": "4-1",
+      "home": true,
+      "opponent": "Al Faysaly",
+      "date": "2026-10-31"
+     }
+    ]
+   },
+   "kickoff_local": "2026-12-31T10:10:00-03:00",
    "has_odds": true,
    "odds_bookmaker": "365Scores",
    "is_cup": false,
