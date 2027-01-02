@@ -1,0 +1,922 @@
+{
+ "date": "2027-01-04",
+ "generated_at": "2027-01-02T14:20:28.115232-03:00",
+ "version": "0.1.0",
+ "count": 3,
+ "clear_count": 0,
+ "day_total": 8,
+ "games": [
+  {
+   "id": 4804923,
+   "s365_competition_id": 552,
+   "competition_name": "Premier League",
+   "start_time": "2027-01-04T15:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 22143,
+    "name": "Pyramids"
+   },
+   "away": {
+    "id": 8310,
+    "name": "Al Mokawloon Al Arab"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.59,
+    "lambda_away": 0.69,
+    "expected_goals": 2.28,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.591,
+     "DRAW": 0.249,
+     "AWAY": 0.16,
+     "1X": 0.84,
+     "X2": 0.409,
+     "12": 0.751,
+     "OVER25": 0.3991,
+     "UNDER25": 0.6009,
+     "BTTS_YES": 0.3969,
+     "BTTS_NO": 0.6031
+    }
+   },
+   "pick": {
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do Pyramids",
+    "model_prob": 0.591,
+    "trend_alignment": 1.0,
+    "confidence": 72,
+    "eligible": true,
+    "odd": 1.44,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: Pyramids ou empate (1X)",
+     "model_prob": 0.84,
+     "trend_alignment": 1.0,
+     "confidence": 72,
+     "eligible": true,
+     "odd": 1.1
+    },
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.6009,
+     "trend_alignment": 0.367,
+     "confidence": 26,
+     "eligible": true,
+     "odd": 1.69
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.6031,
+     "trend_alignment": 0.367,
+     "confidence": 26,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Al Mokawloon Al Arab",
+     "model_prob": 0.16,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 7.0
+    }
+   ],
+   "trends": [
+    {
+     "label": "Invicto em 6 dos últimos 6",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Menos de 2.5 gols em 6 dos últimos 6",
+     "strength": 0.55,
+     "favors": "UNDER",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "under"
+    },
+    {
+     "label": "Invicto há 6+ jogos",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Melhor defesa da liga (0.3 sofridos/jogo)",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Só 0 derrota(s) em 13 jogos no campeonato",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "Melhor ataque da liga (2.0 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "HOME",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Invicto em 4 dos últimos 5",
+     "strength": 0.48,
+     "favors": "AWAY",
+     "team": "Al Mokawloon Al Arab",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Pyramids é 1º · Al Mokawloon Al Arab é 9º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Pyramids está 8 posições à frente",
+     "strength": 0.571,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Invicto em 6 dos últimos 6",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "geral",
+     "kind": "unbeaten"
+    },
+    {
+     "label": "Invicto há 6+ jogos",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Melhor defesa da liga (0.3 sofridos/jogo)",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Só 0 derrota(s) em 13 jogos no campeonato",
+     "strength": 0.5,
+     "favors": "HOME",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "Melhor ataque da liga (2.0 marcados/jogo)",
+     "strength": 0.44,
+     "favors": "HOME",
+     "team": "Pyramids",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Pyramids está 8 posições à frente",
+     "strength": 0.571,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 72,
+   "league": {
+    "key": "egypt",
+    "name": "Premier League",
+    "country": "Egito"
+   },
+   "home_team": {
+    "id": 22143,
+    "name": "Pyramids",
+    "position": 1,
+    "played": 13,
+    "points": 37.0,
+    "record": "12V 1E 0D",
+    "goals_for": 26,
+    "goals_against": 4,
+    "last5": "WDDWW",
+    "recent": [
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Zamalek SC",
+      "date": "2026-12-27"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": false,
+      "opponent": "Smouha",
+      "date": "2026-12-23"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Al Hilal Omdurman",
+      "date": "2026-12-18"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "National Bank Of Egypt",
+      "date": "2026-12-14"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": false,
+      "opponent": "Petrojet",
+      "date": "2026-12-10"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 8310,
+    "name": "Al Mokawloon Al Arab",
+    "position": 9,
+    "played": 13,
+    "points": 19.0,
+    "record": "5V 4E 4D",
+    "goals_for": 16,
+    "goals_against": 13,
+    "last5": "WDLDW",
+    "recent": [
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Abo Qir Semad",
+      "date": "2026-12-28"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "Ghazl El-Mehalla",
+      "date": "2026-12-22"
+     },
+     {
+      "result": "L",
+      "score": "1-3",
+      "home": true,
+      "opponent": "Modern Sport FC",
+      "date": "2026-12-16"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": false,
+      "opponent": "Ceramica Cleopatra",
+      "date": "2026-12-08"
+     },
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": true,
+      "opponent": "El Qanah FC",
+      "date": "2026-11-24"
+     }
+    ]
+   },
+   "kickoff_local": "2027-01-04T12:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  },
+  {
+   "id": 4735462,
+   "s365_competition_id": 36,
+   "competition_name": "Ligue 2",
+   "start_time": "2027-01-04T19:45:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 499,
+    "name": "Reims"
+   },
+   "away": {
+    "id": 5434,
+    "name": "Laval"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 2.2,
+    "lambda_away": 1.02,
+    "expected_goals": 3.22,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.6415,
+     "DRAW": 0.1944,
+     "AWAY": 0.1642,
+     "1X": 0.8358,
+     "X2": 0.3585,
+     "12": 0.8056,
+     "OVER25": 0.6247,
+     "UNDER25": 0.3753,
+     "BTTS_YES": 0.5691,
+     "BTTS_NO": 0.4309
+    }
+   },
+   "pick": {
+    "selection": "HOME",
+    "family": "1x2",
+    "label": "Vitória do Reims",
+    "model_prob": 0.6415,
+    "trend_alignment": 0.973,
+    "confidence": 71,
+    "eligible": true,
+    "odd": 1.66,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "1X",
+     "family": "double_chance",
+     "label": "Dupla chance: Reims ou empate (1X)",
+     "model_prob": 0.8358,
+     "trend_alignment": 0.973,
+     "confidence": 71,
+     "eligible": true,
+     "odd": 1.21
+    },
+    {
+     "selection": "OVER25",
+     "family": "over_under",
+     "label": "Mais de 2.5 gols",
+     "model_prob": 0.6247,
+     "trend_alignment": 0.227,
+     "confidence": 24,
+     "eligible": true,
+     "odd": 1.72
+    },
+    {
+     "selection": "BTTS_YES",
+     "family": "btts",
+     "label": "Ambos os times marcam",
+     "model_prob": 0.5691,
+     "trend_alignment": 0.227,
+     "confidence": 17,
+     "eligible": false,
+     "odd": null
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Laval",
+     "model_prob": 0.1642,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 4.32
+    }
+   ],
+   "trends": [
+    {
+     "label": "Só 2 derrota(s) em 15 jogos no campeonato",
+     "strength": 0.34,
+     "favors": "HOME",
+     "team": "Reims",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "2º melhor ataque da liga (1.8 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "HOME",
+     "team": "Reims",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Pior defesa da liga (2.0 sofridos/jogo)",
+     "strength": 0.34,
+     "favors": "OVER",
+     "team": "Laval",
+     "side": "AWAY",
+     "group": "temporada",
+     "kind": "def_bottom"
+    },
+    {
+     "label": "Reims é 3º · Laval é 16º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Reims está 13 posições à frente",
+     "strength": 0.8,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Só 2 derrota(s) em 15 jogos no campeonato",
+     "strength": 0.34,
+     "favors": "HOME",
+     "team": "Reims",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "few_losses"
+    },
+    {
+     "label": "2º melhor ataque da liga (1.8 marcados/jogo)",
+     "strength": 0.32,
+     "favors": "HOME",
+     "team": "Reims",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "atk_rank"
+    },
+    {
+     "label": "Reims está 13 posições à frente",
+     "strength": 0.8,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 71,
+   "league": {
+    "key": "ligue2",
+    "name": "Ligue 2",
+    "country": "França"
+   },
+   "home_team": {
+    "id": 499,
+    "name": "Reims",
+    "position": 3,
+    "played": 15,
+    "points": 27.0,
+    "record": "7V 6E 2D",
+    "goals_for": 27,
+    "goals_against": 17,
+    "last5": "WWLLW",
+    "recent": [
+     {
+      "result": "W",
+      "score": "2-1",
+      "home": false,
+      "opponent": "Metz",
+      "date": "2026-12-12"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": false,
+      "opponent": "Rodez",
+      "date": "2026-12-07"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": true,
+      "opponent": "Saint-Étienne",
+      "date": "2026-11-21"
+     },
+     {
+      "result": "L",
+      "score": "2-3",
+      "home": false,
+      "opponent": "Grenoble",
+      "date": "2026-11-06"
+     },
+     {
+      "result": "W",
+      "score": "2-0",
+      "home": true,
+      "opponent": "Sochaux",
+      "date": "2026-11-02"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 5434,
+    "name": "Laval",
+    "position": 16,
+    "played": 15,
+    "points": 13.0,
+    "record": "3V 4E 8D",
+    "goals_for": 20,
+    "goals_against": 30,
+    "last5": "LDWLW",
+    "recent": [
+     {
+      "result": "L",
+      "score": "2-4",
+      "home": true,
+      "opponent": "Dunkerque",
+      "date": "2026-12-11"
+     },
+     {
+      "result": "D",
+      "score": "3-3",
+      "home": false,
+      "opponent": "FC Annecy",
+      "date": "2026-12-04"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Montpellier",
+      "date": "2026-11-21"
+     },
+     {
+      "result": "L",
+      "score": "0-2",
+      "home": false,
+      "opponent": "Saint-Étienne",
+      "date": "2026-11-07"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "Boulogne",
+      "date": "2026-10-30"
+     }
+    ]
+   },
+   "kickoff_local": "2027-01-04T16:45:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  },
+  {
+   "id": 4804921,
+   "s365_competition_id": 552,
+   "competition_name": "Premier League",
+   "start_time": "2027-01-04T18:00:00+00:00",
+   "status_group": 2,
+   "round": "Round",
+   "home": {
+    "id": 8201,
+    "name": "Zamalek SC"
+   },
+   "away": {
+    "id": 8311,
+    "name": "Wadi Degla"
+   },
+   "home_score": -1.0,
+   "away_score": -1.0,
+   "model": {
+    "lambda_home": 1.04,
+    "lambda_away": 0.62,
+    "expected_goals": 1.66,
+    "sample_factor": 1.0,
+    "probs": {
+     "HOME": 0.4512,
+     "DRAW": 0.3342,
+     "AWAY": 0.2146,
+     "1X": 0.7854,
+     "X2": 0.5488,
+     "12": 0.6658,
+     "OVER25": 0.2314,
+     "UNDER25": 0.7686,
+     "BTTS_YES": 0.2976,
+     "BTTS_NO": 0.7024
+    }
+   },
+   "pick": {
+    "selection": "1X",
+    "family": "double_chance",
+    "label": "Dupla chance: Zamalek SC ou empate (1X)",
+    "model_prob": 0.7854,
+    "trend_alignment": 1.0,
+    "confidence": 65,
+    "eligible": true,
+    "odd": 1.21,
+    "low_conviction": false
+   },
+   "alt_markets": [
+    {
+     "selection": "UNDER25",
+     "family": "over_under",
+     "label": "Menos de 2.5 gols",
+     "model_prob": 0.7686,
+     "trend_alignment": 0.367,
+     "confidence": 48,
+     "eligible": true,
+     "odd": 1.6
+    },
+    {
+     "selection": "HOME",
+     "family": "1x2",
+     "label": "Vitória do Zamalek SC",
+     "model_prob": 0.4512,
+     "trend_alignment": 1.0,
+     "confidence": 46,
+     "eligible": false,
+     "odd": 1.75
+    },
+    {
+     "selection": "BTTS_NO",
+     "family": "btts",
+     "label": "Ambos marcam: não",
+     "model_prob": 0.7024,
+     "trend_alignment": 0.367,
+     "confidence": 39,
+     "eligible": true,
+     "odd": null
+    },
+    {
+     "selection": "AWAY",
+     "family": "1x2",
+     "label": "Vitória do Wadi Degla",
+     "model_prob": 0.2146,
+     "trend_alignment": 0.0,
+     "confidence": 0,
+     "eligible": false,
+     "odd": 4.33
+    }
+   ],
+   "trends": [
+    {
+     "label": "Não venceu nenhum dos últimos 5",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Wadi Degla",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "winless"
+    },
+    {
+     "label": "Menos de 2.5 gols em 5 dos últimos 5",
+     "strength": 0.55,
+     "favors": "UNDER",
+     "team": "Wadi Degla",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "under"
+    },
+    {
+     "label": "2ª melhor defesa da liga (0.6 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "HOME",
+     "team": "Zamalek SC",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Invicto há 5+ jogos",
+     "strength": 0.333,
+     "favors": "AWAY",
+     "team": "Wadi Degla",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "unbeaten_streak"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Wadi Degla",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Zamalek SC é 3º · Wadi Degla é 14º",
+     "strength": 0.0,
+     "favors": null,
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "positions"
+    },
+    {
+     "label": "Zamalek SC está 11 posições à frente",
+     "strength": 0.786,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "aligned_trends": [
+    {
+     "label": "Não venceu nenhum dos últimos 5",
+     "strength": 0.55,
+     "favors": "HOME",
+     "team": "Wadi Degla",
+     "side": "AWAY",
+     "group": "geral",
+     "kind": "winless"
+    },
+    {
+     "label": "2ª melhor defesa da liga (0.6 sofridos/jogo)",
+     "strength": 0.36,
+     "favors": "HOME",
+     "team": "Zamalek SC",
+     "side": "HOME",
+     "group": "temporada",
+     "kind": "def_rank"
+    },
+    {
+     "label": "Não vence há 5+ jogos",
+     "strength": 0.333,
+     "favors": "HOME",
+     "team": "Wadi Degla",
+     "side": "AWAY",
+     "group": "sequencia",
+     "kind": "winless_streak"
+    },
+    {
+     "label": "Zamalek SC está 11 posições à frente",
+     "strength": 0.786,
+     "favors": "HOME",
+     "team": null,
+     "side": null,
+     "group": "confronto",
+     "kind": "table_gap"
+    }
+   ],
+   "confidence": 65,
+   "league": {
+    "key": "egypt",
+    "name": "Premier League",
+    "country": "Egito"
+   },
+   "home_team": {
+    "id": 8201,
+    "name": "Zamalek SC",
+    "position": 3,
+    "played": 13,
+    "points": 26.0,
+    "record": "8V 2E 3D",
+    "goals_for": 15,
+    "goals_against": 8,
+    "last5": "LWWLD",
+    "recent": [
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": false,
+      "opponent": "Pyramids",
+      "date": "2026-12-27"
+     },
+     {
+      "result": "W",
+      "score": "1-0",
+      "home": true,
+      "opponent": "El Geish",
+      "date": "2026-12-23"
+     },
+     {
+      "result": "W",
+      "score": "3-1",
+      "home": true,
+      "opponent": "Young Africans",
+      "date": "2026-12-19"
+     },
+     {
+      "result": "L",
+      "score": "0-1",
+      "home": false,
+      "opponent": "Smouha",
+      "date": "2026-12-14"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Al Masry",
+      "date": "2026-12-09"
+     }
+    ]
+   },
+   "away_team": {
+    "id": 8311,
+    "name": "Wadi Degla",
+    "position": 14,
+    "played": 13,
+    "points": 12.0,
+    "record": "1V 9E 3D",
+    "goals_for": 12,
+    "goals_against": 14,
+    "last5": "DDDDD",
+    "recent": [
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Petrol Asyut",
+      "date": "2026-12-29"
+     },
+     {
+      "result": "D",
+      "score": "0-0",
+      "home": false,
+      "opponent": "Abo Qir Semad",
+      "date": "2026-12-22"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Ceramica Cleopatra",
+      "date": "2026-12-15"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": false,
+      "opponent": "El Geish",
+      "date": "2026-12-08"
+     },
+     {
+      "result": "D",
+      "score": "1-1",
+      "home": true,
+      "opponent": "Al Ittehad",
+      "date": "2026-11-23"
+     }
+    ]
+   },
+   "kickoff_local": "2027-01-04T15:00:00-03:00",
+   "has_odds": true,
+   "odds_bookmaker": "365Scores",
+   "is_cup": false,
+   "result": "pending",
+   "clear": false,
+   "below_bar": true
+  }
+ ]
+}
