@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "generated_at": "2027-01-01T15:47:51.320184-03:00",
+ "generated_at": "2027-01-01T22:05:09.595665-03:00",
  "version": "0.1.0",
  "count": 5,
  "clear_count": 5,
@@ -29,23 +29,23 @@
     "expected_goals": 3.6,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.819,
+     "HOME": 0.8189,
      "DRAW": 0.1187,
-     "AWAY": 0.0623,
-     "1X": 0.9377,
-     "X2": 0.181,
+     "AWAY": 0.0624,
+     "1X": 0.9376,
+     "X2": 0.1811,
      "12": 0.8813,
-     "OVER25": 0.6967,
-     "UNDER25": 0.3033,
-     "BTTS_YES": 0.4765,
-     "BTTS_NO": 0.5235
+     "OVER25": 0.6968,
+     "UNDER25": 0.3032,
+     "BTTS_YES": 0.4768,
+     "BTTS_NO": 0.5232
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do Arsenal",
-    "model_prob": 0.819,
+    "model_prob": 0.8189,
     "trend_alignment": 1.0,
     "confidence": 86,
     "eligible": true,
@@ -57,7 +57,7 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: Arsenal ou empate (1X)",
-     "model_prob": 0.9377,
+     "model_prob": 0.9376,
      "trend_alignment": 1.0,
      "confidence": 86,
      "eligible": true,
@@ -67,7 +67,7 @@
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.6967,
+     "model_prob": 0.6968,
      "trend_alignment": 0.873,
      "confidence": 56,
      "eligible": true,
@@ -77,7 +77,7 @@
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.4765,
+     "model_prob": 0.4768,
      "trend_alignment": 0.873,
      "confidence": 31,
      "eligible": false,
@@ -87,7 +87,7 @@
      "selection": "BTTS_NO",
      "family": "btts",
      "label": "Ambos marcam: não",
-     "model_prob": 0.5235,
+     "model_prob": 0.5232,
      "trend_alignment": 0.0,
      "confidence": 3,
      "eligible": false,
@@ -697,27 +697,27 @@
    "away_score": -1.0,
    "model": {
     "lambda_home": 2.63,
-    "lambda_away": 0.85,
+    "lambda_away": 0.84,
     "expected_goals": 3.47,
     "sample_factor": 1.0,
     "probs": {
-     "HOME": 0.7538,
-     "DRAW": 0.1493,
-     "AWAY": 0.0969,
-     "1X": 0.9031,
-     "X2": 0.2462,
-     "12": 0.8507,
-     "OVER25": 0.6737,
-     "UNDER25": 0.3263,
-     "BTTS_YES": 0.5294,
-     "BTTS_NO": 0.4706
+     "HOME": 0.7542,
+     "DRAW": 0.1491,
+     "AWAY": 0.0967,
+     "1X": 0.9033,
+     "X2": 0.2458,
+     "12": 0.8509,
+     "OVER25": 0.6739,
+     "UNDER25": 0.3261,
+     "BTTS_YES": 0.5292,
+     "BTTS_NO": 0.4708
     }
    },
    "pick": {
     "selection": "HOME",
     "family": "1x2",
     "label": "Vitória do Liverpool",
-    "model_prob": 0.7538,
+    "model_prob": 0.7542,
     "trend_alignment": 1.0,
     "confidence": 81,
     "eligible": true,
@@ -729,7 +729,7 @@
      "selection": "1X",
      "family": "double_chance",
      "label": "Dupla chance: Liverpool ou empate (1X)",
-     "model_prob": 0.9031,
+     "model_prob": 0.9033,
      "trend_alignment": 1.0,
      "confidence": 81,
      "eligible": true,
@@ -739,9 +739,9 @@
      "selection": "OVER25",
      "family": "over_under",
      "label": "Mais de 2.5 gols",
-     "model_prob": 0.6737,
+     "model_prob": 0.6739,
      "trend_alignment": 0.54,
-     "confidence": 41,
+     "confidence": 42,
      "eligible": true,
      "odd": 1.92
     },
@@ -749,7 +749,7 @@
      "selection": "BTTS_YES",
      "family": "btts",
      "label": "Ambos os times marcam",
-     "model_prob": 0.5294,
+     "model_prob": 0.5292,
      "trend_alignment": 0.54,
      "confidence": 23,
      "eligible": false,
@@ -759,7 +759,7 @@
      "selection": "AWAY",
      "family": "1x2",
      "label": "Vitória do Coventry",
-     "model_prob": 0.0969,
+     "model_prob": 0.0967,
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
@@ -813,7 +813,7 @@
      "kind": "winless_streak"
     },
     {
-     "label": "Liverpool é 4º · Coventry é 17º",
+     "label": "Liverpool é 5º · Coventry é 17º",
      "strength": 0.0,
      "favors": null,
      "team": null,
@@ -822,7 +822,7 @@
      "kind": "positions"
     },
     {
-     "label": "Liverpool está 13 posições à frente",
+     "label": "Liverpool está 12 posições à frente",
      "strength": 0.8,
      "favors": "HOME",
      "team": null,
@@ -860,7 +860,7 @@
      "kind": "winless_streak"
     },
     {
-     "label": "Liverpool está 13 posições à frente",
+     "label": "Liverpool está 12 posições à frente",
      "strength": 0.8,
      "favors": "HOME",
      "team": null,
@@ -878,7 +878,7 @@
    "home_team": {
     "id": 108,
     "name": "Liverpool",
-    "position": 4,
+    "position": 5,
     "played": 18,
     "points": 33.0,
     "record": "9V 6E 3D",
@@ -1021,7 +1021,7 @@
     "trend_alignment": 1.0,
     "confidence": 75,
     "eligible": true,
-    "odd": 1.53,
+    "odd": 1.49,
     "low_conviction": false
    },
    "alt_markets": [
@@ -1033,7 +1033,7 @@
      "trend_alignment": 1.0,
      "confidence": 75,
      "eligible": true,
-     "odd": 1.2
+     "odd": 1.18
     },
     {
      "selection": "OVER25",
@@ -1063,7 +1063,7 @@
      "trend_alignment": 0.0,
      "confidence": 0,
      "eligible": false,
-     "odd": 4.48
+     "odd": 4.73
     }
    ],
    "trends": [
